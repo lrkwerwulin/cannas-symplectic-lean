@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27TransformedNormal
+#print axioms CannasHarness.Smooth.Ch27TransformedNormal.transported_normal_nondegenerate

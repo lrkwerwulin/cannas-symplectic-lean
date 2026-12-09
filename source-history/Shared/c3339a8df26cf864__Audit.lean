@@ -1,0 +1,3 @@
+import CannasHarness.SingularFiberNeighborhood
+#print axioms CannasHarness.SingularFiberNeighborhood.exists_separating_tube
+#print axioms CannasHarness.SingularFiberNeighborhood.preconnected_fiber_of_crossing_sets

@@ -1,0 +1,67 @@
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchOneChartBasis
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchOneChartInverse
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchOneSmoothAtlas
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchOneSqrtBridge
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchOneDiffeomorph
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchOneEmbedded
+
+open CannasHarness.Delzant.Ch29Hirzebruch
+
+#print axioms hirzTwoHom_nonzero_coordinate
+#print axioms hirzOneAffineHom_zero_zero
+#print axioms hirzOneAffineHom_zero_one
+#print axioms hirzOneAffineHom_one_zero
+#print axioms hirzOneAffineHom_one_one
+#print axioms hirzBlowupTriple
+#print axioms hirzBlowupTriple_ne_zero
+#print axioms hirzBlowupParam
+#print axioms hirzBlowupAmbientPivot
+#print axioms hirzBlowupAmbientNumerator
+#print axioms hirzBlowupDomain
+#print axioms hirzBlowupDomain_isOpen
+#print axioms hirzBlowupTriple_castSucc
+#print axioms hirzBlowupParam_mem
+#print axioms hirzBlowupRatio
+#print axioms hirzBlowupRatio_mk
+#print axioms hirzBlowupRead
+#print axioms hirzBlowupRead_param
+#print axioms hirzBlowupRatio_rep
+#print axioms hirzOneIncidence_proportional
+#print axioms hirzBlowupBaseHom_rep
+#print axioms hirzBlowupFiberHom_rep
+#print axioms hirzBlowupParam_read
+#print axioms hirzBlowupDomains_cover
+#print axioms hirzBlowupTriple_contDiff
+#print axioms hirzBlowupParam_continuous
+#print axioms hirzBlowupRatio_continuousOn
+#print axioms hirzBlowupRead_continuousOn
+#print axioms hirzBlowupChart
+#print axioms hirzBlowupCharts_cover
+#print axioms hirzBlowupChanges_contDiffOn
+#print axioms hirzOneIncidenceChartedSpace
+#print axioms hirzBlowupChart_mem_atlas
+#print axioms hirzOneIncidenceIsManifold
+#print axioms hirzBlowupRead_contMDiffOn
+#print axioms hirzBlowupParam_contMDiff
+#print axioms hirzOnePivotScale
+#print axioms hirzOnePivotScale_pos
+#print axioms hirzOnePivotScale_section
+#print axioms hirzOnePivotScale_sqrt
+#print axioms hirzOnePivotScale_contDiff
+#print axioms hirzOnePivotFactor
+#print axioms hirzOnePivotFactor_ne_zero
+#print axioms hirzOnePivotFactor_contDiff
+#print axioms hirzOnePivotBridge
+#print axioms hirzOnePivotBridge_contDiff
+#print axioms hirzOnePivotBridge_symm_contDiff
+#print axioms hirzOneIncidenceHomeomorph_pivotBridge
+#print axioms hirzOneIncidenceHomeomorph_contMDiff
+#print axioms hirzOneIncidenceHomeomorph_symm_contMDiff
+#print axioms hirzOneIncidenceDiffeomorph
+#print axioms hirzBlowupInclusion_contMDiff
+#print axioms hirzBlowupAmbientDomain
+#print axioms hirzBlowupAmbientDomain_isOpen
+#print axioms hirzBlowupAmbientRead
+#print axioms hirzBlowupAmbientRead_contMDiffOn
+#print axioms hirzBlowupInclusion_isEmbedding
+#print axioms hirzBlowupInclusion_mfderiv_injective

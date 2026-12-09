@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27AveragedNormalForm
+#print axioms CannasHarness.Smooth.Ch27AveragedNormalForm.normalAverage
+#print axioms CannasHarness.Smooth.Ch27AveragedNormalForm.unit_weight_integral
+#print axioms CannasHarness.Smooth.Ch27AveragedNormalForm.normalAverage_at_zero

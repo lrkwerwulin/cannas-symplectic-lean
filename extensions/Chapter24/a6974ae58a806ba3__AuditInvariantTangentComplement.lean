@@ -1,0 +1,30 @@
+import CannasHarness.CodexAIGCChapter24NativeTangentSliceComplement
+
+open CannasHarness.Smooth.Ch24FiniteSlice
+
+#print axioms CannasHarness.Smooth.Ch23MomentImage.orbitLinear
+#print axioms CannasHarness.Smooth.Ch23MomentImage.momentLinear
+#print axioms CannasHarness.Smooth.Ch23MomentImage.moment_surjective_iff_orbit_injective
+#print axioms CannasHarness.Smooth.Ch24FiniteStabilizer.stabilizer_finite_of_moment_regular
+#print axioms CannasHarness.Smooth.Ch24FiniteStabilizer.commMomentLevel_stabilizer_eq
+#print axioms CannasHarness.Smooth.Ch24FiniteStabilizer.momentValue_preserved_comm
+#print axioms reynoldsRetraction
+#print axioms reynoldsRetraction_apply
+#print axioms reynoldsRetraction_invariant
+#print axioms reynoldsRetraction_is_retraction
+#print axioms exists_finiteInvariantComplement
+#print axioms fixedElement_contMDiff
+#print axioms stabilizerTangent
+#print axioms stabilizerTangent_one
+#print axioms stabilizerTangent_mul
+#print axioms stabilizerTangent_fix_orbit
+#print axioms momentKernel
+#print axioms stabilizerTangent_preserves_momentDifferential
+#print axioms orbitRange_le_momentKernel
+#print axioms orbitInMomentKernel
+#print axioms momentKernelStabilizer
+#print axioms momentKernelStabilizer_one
+#print axioms momentKernelStabilizer_mul
+#print axioms momentKernelStabilizer_fix_orbit
+#print axioms momentRegular_exists_stabilizerInvariant_tangentSlice
+#print axioms commMomentLevel_has_stabilizerInvariant_tangentSlice

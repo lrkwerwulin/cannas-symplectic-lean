@@ -1,0 +1,2 @@
+import CannasHarness.CannasSix.Ch18.CompleteActionCommutesFromLocal
+#print axioms CannasHarness.Smooth.Ch18CompleteActionGrid.two_real_actions_commute_of_local

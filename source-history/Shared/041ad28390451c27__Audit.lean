@@ -1,0 +1,3 @@
+import NativeDHMomentTranslationBootstrap
+set_option format.width 1000
+#print axioms NativeDHMomentTranslationBootstrap.translates_of_deriv_one_in_band

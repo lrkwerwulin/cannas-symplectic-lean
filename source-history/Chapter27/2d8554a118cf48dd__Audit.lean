@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27SignedSectionChart
+
+#print axioms CannasHarness.Chapter27SignedSectionChart.signedChart_exists_open_section_and_slices

@@ -1,0 +1,3 @@
+import CannasHarness.CanonicalLevelEvenMorse
+#print axioms CannasHarness.Smooth.Ch27CanonicalLevelEvenMorse.normalBilinear
+#print axioms CannasHarness.Smooth.Ch27CanonicalLevelEvenMorse.actual_corrected_partial_level_morse_even

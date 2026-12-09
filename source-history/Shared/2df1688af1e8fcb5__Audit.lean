@@ -1,0 +1,3 @@
+import CannasHarness.EvenQuadraticChartSlices
+set_option format.width 2000
+#print axioms CannasHarness.Topology.Ch27EvenQuadraticChartSlices.evenQuadraticChart_slices

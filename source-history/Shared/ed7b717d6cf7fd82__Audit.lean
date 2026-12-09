@@ -1,0 +1,6 @@
+import CannasHarness.NativeFreeMomentLagrangian
+#print axioms CannasHarness.NativeDelzant.exists_actualAngleTarget_of_free
+#print axioms CannasHarness.NativeDelzant.actualAngleCoords_fst_eq_moment
+#print axioms CannasHarness.NativeDelzant.fderiv_standardMoment_eq_chart_fst
+#print axioms CannasHarness.NativeDelzant.fderiv_standardMoment_surjective_of_free
+#print axioms CannasHarness.NativeDelzant.standardMoment_vertical_eq_annihilator

@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27CofinalProductChart
+#print axioms CannasHarness.Smooth.Ch27CofinalProductChart.exists_restrict_target_product

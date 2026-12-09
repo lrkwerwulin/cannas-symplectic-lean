@@ -1,0 +1,3 @@
+import CannasHarness.NativeFixedPointFiniteWeights
+#print axioms CannasHarness.NativeDelzant.unitaryCore_finite_nonzeroJointScalarLabels
+#print axioms CannasHarness.NativeDelzant.torusFixedPointRepresentation_finiteIntegerWeights

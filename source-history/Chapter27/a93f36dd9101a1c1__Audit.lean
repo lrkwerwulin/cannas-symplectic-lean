@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27MomentConnectedHeightGerms
+#print axioms CannasHarness.Smooth.Ch27MomentConnectedHeightGerms.actualMomentComponent_intrinsicSides_constantOnPreconnectedLevel

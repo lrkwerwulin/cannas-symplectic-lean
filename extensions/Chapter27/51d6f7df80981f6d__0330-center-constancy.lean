@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27CriticalSliceConstancy
+#print axioms CannasHarness.Smooth.Ch27CriticalSliceConstancy.eventually_eq_center_of_critical_slice

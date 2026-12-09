@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27ChartDerivative
+#print axioms CannasHarness.Smooth.Ch27ChartDerivative.fderiv_chart_left_right

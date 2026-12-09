@@ -1,0 +1,3 @@
+import CannasHarness.CannasSix.Ch18.ActualCompleteArnoldLiouville1811
+#print axioms CannasHarness.Smooth.Ch18FullRegularLevelHomogeneous.actualCompleteCoordinateFlowsCommute
+#print axioms CannasHarness.Smooth.Ch18FullRegularLevelHomogeneous.original_lemma18_11

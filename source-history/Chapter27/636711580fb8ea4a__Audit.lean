@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27FixedFlowContractionGerms
+#print axioms CannasHarness.Smooth.Ch27FixedFlowContractionGerms.isConnected_attainedFiber_of_fixed_flow_contraction_germs

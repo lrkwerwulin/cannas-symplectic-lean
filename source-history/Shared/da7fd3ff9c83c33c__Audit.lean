@@ -1,0 +1,4 @@
+import CannasHarness.JointRegularCoordinate
+set_option format.width 2000
+#print axioms CannasHarness.Smooth.Ch27JointRegularCoordinate.joint_surjective
+#print axioms CannasHarness.Smooth.Ch27JointRegularCoordinate.joint_open_linear_coordinate

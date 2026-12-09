@@ -1,0 +1,8 @@
+import CannasHarness.Chapter04LengthPartition
+
+#print axioms CannasHarness.Smooth.Ch04LengthPartition.knotsNat_eq
+#print axioms CannasHarness.Smooth.Ch04LengthPartition.speed_restrict_interior
+#print axioms CannasHarness.Smooth.Ch04LengthPartition.integral_speed_over_piece
+#print axioms CannasHarness.Smooth.Ch04LengthPartition.piece_speed_continuous
+#print axioms CannasHarness.Smooth.Ch04LengthPartition.ambient_speed_intervalIntegrable
+#print axioms CannasHarness.Smooth.Ch04LengthPartition.intervalArcLength_fin_partition

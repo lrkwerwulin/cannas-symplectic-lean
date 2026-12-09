@@ -1,0 +1,60 @@
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchResidualAction
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchResidualSmooth
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchResidualAmbient
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchUniversalReducedPullback
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchResidualDescent
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchResidualHamiltonPivots
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchResidualMomentMap
+
+open CannasHarness.Delzant.Ch29Hirzebruch
+
+#print axioms hirzResidualScale
+#print axioms hirzResidualScale_one
+#print axioms hirzResidualScale_mul
+#print axioms hirzResidualScale_commutes
+#print axioms hirzResidualScale_preserves_constraint
+#print axioms hirzResidualLevel
+#print axioms hirzResidualLevel_sameOrbit
+#print axioms hirzResidualAction
+#print axioms hirzResidualAction_class
+#print axioms hirzResidualAction_one
+#print axioms hirzResidualAction_mul
+#print axioms hirzResidualMulAction
+#print axioms hirzResidualWitness
+#print axioms hirzResidualWitness_coords
+#print axioms hirzResidual_stabilizer_witness
+#print axioms hirzResidual_effective
+#print axioms hirzResidualScale_contMDiff
+#print axioms hirzResidual_on_pivot_contMDiff
+#print axioms hirzResidualAction_contMDiff
+#print axioms hirzResidualNativeAction
+#print axioms hirzResidualAmbientCoords
+#print axioms hirzResidualAmbientCoords_contDiff
+#print axioms hirzQuotientMoment_contMDiff
+#print axioms hirzQuotientMoment_residual_invariant
+#print axioms hirzResidualCLM
+#print axioms hirzResidualCLM_apply
+#print axioms hirzResidualFixed_contMDiff
+#print axioms hirzResidualAmbient_pairing
+#print axioms hirzResidualAmbient_pullback
+#print axioms hirzResidualInfinitesimal
+#print axioms hirzResidualOrbit_hasDerivAt
+#print axioms hirzResidualAmbientComponent
+#print axioms hirzResidualAmbient_hamiltonian
+#print axioms hirzIntrinsic_pullback_levelFamily
+#print axioms hirzPivotDerivative_right
+#print axioms hirzForms_eq_of_pivot_pullbacks
+#print axioms hirzPullback_comp_through_quotient
+#print axioms hirzResidualNativeAction_symplectic
+#print axioms hirzResidualMoment
+#print axioms hirzResidualMoment_contMDiff
+#print axioms hirzResidualMoment_class_component
+#print axioms hirzResidualMoment_invariant
+#print axioms hirzResidual_fundamental_angle
+#print axioms hirzResidualHamilton_pairing_pivot
+#print axioms hirzResidual_hamiltonian_on_pivot
+#print axioms hirzResidual_isMomentMap
+#print axioms hirzResidual_isHamiltonian
+#print axioms hirzResidualPrintedCoords
+#print axioms hirzResidualPrintedCoords_eq
+#print axioms hirzResidualPrintedCoords_range

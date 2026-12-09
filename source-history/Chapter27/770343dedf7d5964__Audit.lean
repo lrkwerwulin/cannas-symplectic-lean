@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27FixedFlowFiber
+#print axioms CannasHarness.Smooth.Ch27FixedFlowFiber.isConnected_attainedFiber_of_fixed_flow_charts

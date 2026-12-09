@@ -1,0 +1,6 @@
+import CannasHarness.CannasSix.Ch16.BanyagaAffineKahlerPath
+#print axioms CannasHarness.Smooth.Ch16Banyaga.segment_smoothFamily
+#print axioms CannasHarness.Smooth.Ch16Banyaga.segment_cohomologous_start
+#print axioms CannasHarness.Smooth.Ch16Banyaga.compatible_segment_isSymplectic
+#print axioms CannasHarness.Smooth.Ch16Banyaga.banyaga_formsIsotopic
+#print axioms CannasHarness.Smooth.Ch16Banyaga.banyaga_of_moserLinear

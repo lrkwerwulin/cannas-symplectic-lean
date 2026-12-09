@@ -1,0 +1,3 @@
+import CannasHarness.CannasSix.Ch18.GenuineLevelCoordinateFlowSmooth
+#print axioms CannasHarness.Smooth.Ch18RegularCoordinateFlow.genuineCoordinateFlow_contMDiffAt_zero
+#print axioms CannasHarness.Smooth.Ch18RegularCoordinateFlow.nativeRegularComponent_hasLinearFlowCoordinates_of_commutation

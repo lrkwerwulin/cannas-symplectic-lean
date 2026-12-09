@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27SignedSpectralParity
+#print axioms CannasHarness.Chapter27SignedSpectralParity.commutes_of_form_invariant
+#print axioms CannasHarness.Chapter27SignedSpectralParity.spectralSpan_invariant
+#print axioms CannasHarness.Chapter27SignedSpectralParity.even_spectralSpan

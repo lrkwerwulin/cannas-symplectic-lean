@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27QuadraticPositiveSlice
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.zeroSlice_pathConnected
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.scalePositive_bounds
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.positiveRadial_mem

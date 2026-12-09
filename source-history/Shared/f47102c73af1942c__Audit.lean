@@ -1,0 +1,3 @@
+import CannasHarness.NativeJointActionChartAdapter
+#print axioms CannasHarness.NativeDelzant.joint_action_chart_contDiffOn
+#print axioms CannasHarness.NativeDelzant.joint_action_chart_continuousOn_spatial

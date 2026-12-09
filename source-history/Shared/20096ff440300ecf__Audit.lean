@@ -1,0 +1,4 @@
+import CannasHarness.ClosedAddGroupLine
+set_option format.width 2000
+#print axioms CannasHarness.ClosedAddGroupLine.exists_real_line_of_nonzero_sequence
+#print axioms CannasHarness.ClosedAddGroupLine.discrete_of_no_real_line

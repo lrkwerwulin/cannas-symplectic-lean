@@ -1,0 +1,8 @@
+import CannasHarness.NativeStabilizerTangent
+#print axioms CannasHarness.NativeStabilizerTangent.actionDerivative_one
+#print axioms CannasHarness.NativeStabilizerTangent.actionDerivative_mul
+#print axioms CannasHarness.NativeStabilizerTangent.tangentActionEquiv
+#print axioms CannasHarness.NativeStabilizerTangent.tangentRepresentation
+#print axioms CannasHarness.NativeStabilizerTangent.tangentRepresentation_fixes_orbit
+#print axioms CannasHarness.NativeStabilizerTangent.tangentRepresentation_preserves_form
+#print axioms CannasHarness.NativeStabilizerTangent.orbitTangent_isotropic_of_invariant_momentum

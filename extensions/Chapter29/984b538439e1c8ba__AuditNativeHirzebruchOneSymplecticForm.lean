@@ -1,0 +1,29 @@
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchOnePhaseCurvature
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchOneHopfDescent
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchOneSymplecticComparison
+
+open CannasHarness.Delzant.Ch29Hirzebruch
+
+#print axioms hirzComplexMetricPairing
+#print axioms hirzPhaseDerivative_eq
+#print axioms hirzComplexPairing_unitMul
+#print axioms hirzNormSq_fderiv_eval
+#print axioms hirzComplexCurvature_pullback_eval
+#print axioms hirzComplexCurvature_phase_germ
+#print axioms hirzHopfRawAffineSection
+#print axioms hirzHopfRawAffineSection_contDiff
+#print axioms hirzHopfSphereComplex_unit
+#print axioms hirzHopfCanonicalSection
+#print axioms hirzHopfCanonicalSection_unit
+#print axioms hirzHopfCanonicalSection_pivot_ne_zero
+#print axioms hirzHopfCanonicalSection_ne_zero
+#print axioms hirzHopfCanonicalSection_projects
+#print axioms hirzHopfCanonicalSection_contMDiffOn
+#print axioms hirzHopfProjectiveCurvature
+#print axioms hirzHopfProjectiveCurvature_pullback_lift
+#print axioms hirzOneIncidenceFst
+#print axioms hirzOneIncidenceSnd
+#print axioms hirzOneIncidenceFst_contMDiff
+#print axioms hirzOneIncidenceSnd_contMDiff
+#print axioms hirzOneIncidenceCurvatureForm
+#print axioms hirzOneIncidence_pullback_form

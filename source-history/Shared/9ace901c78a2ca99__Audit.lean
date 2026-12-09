@@ -1,0 +1,8 @@
+import CannasHarness.NativeTorusOrbitOrthant
+#print axioms CannasHarness.NativeDelzant.continuous_standardMomentOrthant
+#print axioms CannasHarness.NativeDelzant.continuous_positiveRealSection
+#print axioms CannasHarness.NativeDelzant.standardMoment_section
+#print axioms CannasHarness.NativeDelzant.standardMoment_eq_iff_orbit
+#print axioms CannasHarness.NativeDelzant.standardTorusOrbitSetoid_rel
+#print axioms CannasHarness.NativeDelzant.standardTorusOrbitHomeomorph
+#print axioms CannasHarness.NativeDelzant.standardTorusOrbitHomeomorph_mk

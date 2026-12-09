@@ -1,0 +1,5 @@
+import NativeDelzantFacetExhaustion
+set_option format.width 1000
+#print axioms NativeDelzantVertexCone.extreme_eq_of_mem_interior
+#print axioms NativeDelzantVertexCone.exists_row_eq_nonemptyFacet
+#print axioms NativeDelzantVertexCone.finite_nonemptyFacets_of_rows

@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27RayData
+#print axioms CannasHarness.Smooth.Ch27RayData.coordinate_segment_derivatives

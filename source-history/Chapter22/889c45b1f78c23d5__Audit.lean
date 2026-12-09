@@ -1,0 +1,18 @@
+import CannasHarness.Ch22LiePoissonJacobi
+#print axioms CannasHarness.Smooth.Ch22LiePoissonJacobi.jacobiator
+#print axioms CannasHarness.Smooth.Ch22LiePoissonJacobi.jacobiator_smooth
+#print axioms CannasHarness.Smooth.Ch22LiePoissonJacobi.jacobiator_cyclic
+#print axioms CannasHarness.Smooth.Ch22LiePoissonJacobi.poisson_fderiv
+#print axioms CannasHarness.Smooth.Ch22LiePoissonJacobi.dualFunctionalPoint
+#print axioms CannasHarness.Smooth.Ch22LiePoissonJacobi.eval_dualFunctionalPoint
+#print axioms CannasHarness.Smooth.Ch22LiePoissonJacobi.bracketDirection
+#print axioms CannasHarness.Smooth.Ch22LiePoissonJacobi.eval_bracketDirection
+#print axioms CannasHarness.Smooth.Ch22LiePoissonJacobi.poisson_nested
+#print axioms CannasHarness.Smooth.Ch22LiePoissonJacobi.jacobiator_first_order
+#print axioms CannasHarness.Smooth.Ch22LiePoissonJacobi.jacobiator_swap_first_two
+#print axioms CannasHarness.Smooth.Ch22LiePoissonJacobi.jacobiator_add_first
+#print axioms CannasHarness.Smooth.Ch22LiePoissonJacobi.jacobiator_smul_first
+#print axioms CannasHarness.Smooth.Ch22LiePoissonJacobi.jacobiator_mul_first
+#print axioms CannasHarness.Smooth.Ch22LiePoissonJacobi.jacobiator_zero
+#print axioms CannasHarness.Smooth.Ch22LiePoissonJacobi.jacobiator_mul_second
+#print axioms CannasHarness.Smooth.Ch22LiePoissonJacobi.jacobiator_mul_third

@@ -1,0 +1,6 @@
+import CannasHarness.CodexAIGCChapter06SlabEndpointJets
+
+#print axioms CannasHarness.Smooth.Ch06SlabEndpointJets.repeatedWithin_eq_iteratedDerivWithin_slice
+#print axioms CannasHarness.Smooth.Ch06SlabEndpointJets.timeEndpointJet_smooth
+#print axioms CannasHarness.Smooth.Ch06SlabEndpointJets.timeEndpointJet_hasCompactSupport
+#print axioms CannasHarness.Smooth.Ch06SlabEndpointJets.smooth_normal_jet_eq_iteratedDeriv

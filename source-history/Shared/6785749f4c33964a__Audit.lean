@@ -1,0 +1,8 @@
+import NativeDelzantVertexCone
+set_option format.width 1000
+#print axioms NativeDelzantVertexCone.convex_positiveCone
+#print axioms NativeDelzantVertexCone.exists_vertexHeight
+#print axioms NativeDelzantVertexCone.height_one_on_section
+#print axioms NativeDelzantVertexCone.sub_mem_positiveCone_normalized
+#print axioms NativeDelzantVertexCone.normalize_nonzero_vertex_direction
+#print axioms NativeDelzantVertexCone.normalizedSection_eq_convexHull_extremePoints

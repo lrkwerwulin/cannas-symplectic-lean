@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27MomentActualAllSlices
+#print axioms CannasHarness.Smooth.Ch27MomentActualAllSlices.actualMomentHessian_flat_nonDegenerate_even
+#print axioms CannasHarness.Smooth.Ch27MomentActualAllSlices.actualMomentComponent_open_pathConnected_slices

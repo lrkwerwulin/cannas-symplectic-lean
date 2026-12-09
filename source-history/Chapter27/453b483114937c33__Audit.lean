@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27FlatMorseLemma
+
+#print axioms CannasHarness.Smooth.Ch27FlatMorseLemma.normalDualEquiv
+#print axioms CannasHarness.Smooth.Ch27FlatMorseLemma.flat_morse_lemma

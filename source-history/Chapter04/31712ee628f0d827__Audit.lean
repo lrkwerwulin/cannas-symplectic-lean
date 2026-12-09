@@ -1,0 +1,5 @@
+import CannasHarness.Chapter04MetricSpeed
+
+#print axioms CannasHarness.Smooth.Ch04MetricSpeed.metricSquare_along
+#print axioms CannasHarness.Smooth.Ch04MetricSpeed.intervalMetricSquare_smooth
+#print axioms CannasHarness.Smooth.Ch04MetricSpeed.intervalSpeed_smooth

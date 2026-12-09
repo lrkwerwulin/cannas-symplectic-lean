@@ -1,0 +1,5 @@
+import CannasHarness.NativeConicSparse
+
+#print axioms CannasHarness.NativeConicSparse.exists_independent_conic_support
+#print axioms CannasHarness.NativeConicSparse.eventually_small_conic_coefficients
+#print axioms CannasHarness.NativeConicSparse.finiteWeightCone_isClosed

@@ -1,0 +1,7 @@
+import CannasHarness.NativeMomentMinimum
+
+#print axioms CannasHarness.NativeMomentMinimum.flat_chart_derivative_zero
+#print axioms CannasHarness.NativeMomentMinimum.eventually_not_localMin_of_regular
+#print axioms CannasHarness.NativeMomentMinimum.closed_localMin_of_flat_critical_charts
+#print axioms CannasHarness.NativeMomentMinimum.scalar_global_min_of_flat_critical_charts
+#print axioms CannasHarness.NativeMomentMinimum.convex_and_open_of_flat_scalar_moments_and_cones

@@ -1,0 +1,49 @@
+import CannasHarness.CodexAIGCChapter30NativeCartanPointForms
+import CannasHarness.CodexAIGCChapter30NativeCartanPointCohomology
+import CannasHarness.CodexAIGCChapter30NativeCartanPointProduct
+
+open CannasHarness.Smooth.Ch30CartanPoint
+
+#print axioms PointForm
+#print axioms pointForm_isSmooth
+#print axioms pointForm_succ_eq_zero
+#print axioms pointZeroFormOfValue
+#print axioms pointZeroFormEquiv
+#print axioms pointCircleAction
+#print axioms pointCircle_forms_invariant
+#print axioms pointExteriorDerivative_zero
+#print axioms pointCircleGenerator_zero
+#print axioms pointCircleOrbitCurve_velocity
+#print axioms pointCircleContraction_eval
+#print axioms PointCartanTensor
+#print axioms pointCartanTensorEquiv
+#print axioms pointCartanTensorEquiv_tmul
+#print axioms pointCartanWeight
+#print axioms pointCartanWeight_monomial
+#print axioms pointCartan_X_has_degree_two
+#print axioms pointCartanWeight_mul
+#print axioms pointCartanDifferential
+#print axioms pointCartan_diff_tmul_exterior
+#print axioms pointCartanDiff_squared
+#print axioms pointCartanCycles
+#print axioms pointCartanCycles_eq_top
+#print axioms pointCartanBoundaries
+#print axioms pointCartanBoundaryMap
+#print axioms pointCartanBoundaries_range
+#print axioms pointCartanCochainBoundaries
+#print axioms pointCartanCochainBoundaries_range
+#print axioms PointCartanH
+#print axioms pointCartanHEquivWeight
+#print axioms pointCartanWeight_even_equiv
+#print axioms pointCartanWeight_odd_eq_zero
+#print axioms pointCartanH_even_equiv
+#print axioms pointCartanH_odd_eq_zero
+#print axioms pointCartanPolynomialEmbedding
+#print axioms pointCartanPolynomialEmbedding_injective
+#print axioms pointCartanCup
+#print axioms pointCartanCup_toPolynomial
+#print axioms pointCartanMonomialClass
+#print axioms pointCartanMonomialClass_toPolynomial
+#print axioms pointCartanMonomialClass_product
+#print axioms pointCartanDegreeTwo_generator
+#print axioms pointCartanPolynomial_decomposes

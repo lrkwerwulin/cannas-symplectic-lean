@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27NormalWeightRescale
+#print axioms CannasHarness.Smooth.Ch27NormalWeightRescale.exists_linearEquiv_signed_rescale

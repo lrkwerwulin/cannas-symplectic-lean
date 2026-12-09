@@ -1,0 +1,4 @@
+import CannasHarness.NativeCriticalPartialRank
+#print axioms CannasHarness.Smooth.Ch27NativeCriticalPartialRank.competing_generator_in_critical_kernel
+#print axioms CannasHarness.Smooth.Ch27NativeCriticalPartialRank.independent_of_surjective_pairing
+#print axioms CannasHarness.Smooth.Ch27NativeCriticalPartialRank.actual_partial_differentials_surjective_on_critical_kernel

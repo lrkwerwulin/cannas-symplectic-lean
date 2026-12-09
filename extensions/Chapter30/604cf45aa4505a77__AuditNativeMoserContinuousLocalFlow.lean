@@ -1,0 +1,7 @@
+import CannasHarness.CodexAIGCChapter30NativeMoserContinuousLocalFlow
+
+open CannasHarness.Smooth.Ch30CartanPrincipal
+
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeManifoldActualContinuousLocalFlow
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserContinuousLocalFlow
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserContinuousLocalFlow

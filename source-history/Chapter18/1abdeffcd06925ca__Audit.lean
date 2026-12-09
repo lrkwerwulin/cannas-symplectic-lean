@@ -1,0 +1,2 @@
+import CannasHarness.CannasSix.Ch18.ActualElapsedPicardGerm
+#print axioms CannasHarness.Smooth.Ch18ActualElapsedPicard.exists_actualElapsedPicardGerm

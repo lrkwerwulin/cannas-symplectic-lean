@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27SkewPositiveDet
+#print axioms CannasHarness.Smooth.Ch27SkewPositiveDet.det_pos_of_inner_eq_zero

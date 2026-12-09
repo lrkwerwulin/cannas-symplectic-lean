@@ -1,0 +1,6 @@
+import CannasHarness.NativeTransverseShear
+#print axioms CannasHarness.NativeTransverseShear.correction_pairing
+#print axioms CannasHarness.NativeTransverseShear.shear_isotropic
+#print axioms CannasHarness.NativeTransverseShear.shear_preserves_differential
+#print axioms CannasHarness.NativeTransverseShear.shear_preserves_slice_orthogonality
+#print axioms CannasHarness.NativeTransverseShear.shear_range_isCompl

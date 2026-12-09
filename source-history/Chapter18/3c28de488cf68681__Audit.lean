@@ -1,0 +1,3 @@
+import CannasHarness.CannasSix.Ch18.CompleteFlowAndClosedSegment
+#print axioms CannasHarness.Smooth.Ch18CompleteFlowSegment.integralCurve_comp_timeMul
+#print axioms CannasHarness.Smooth.Ch18CompleteFlowSegment.closedSegment_eq_completeCurve

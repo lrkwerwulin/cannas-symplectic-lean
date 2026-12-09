@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27FiniteCriticalSliceUnion
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.exists_concentrated_finite_union

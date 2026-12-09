@@ -1,0 +1,14 @@
+import CannasHarness.CodexAIGCChapter30NativeMoserCompactTime
+
+open CannasHarness.Smooth.Ch30CartanPrincipal
+
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserRelativePatch
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserRelativePatch.solves_at_le
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserRelativePatch_exists
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserRelativePatch_compact_uniform
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserCompactLevel
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserCompactLevel_isCompact
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserCompactLevel_uniform
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserJointLevelTangent
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserSolvedOn_preserves_level
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoser_continuation_Icc

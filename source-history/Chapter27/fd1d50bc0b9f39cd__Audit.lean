@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27SmoothParameterIntegral
+#print axioms CannasHarness.Smooth.Ch27SmoothParameterIntegral.parameterDeriv_contDiffOn
+#print axioms CannasHarness.Smooth.Ch27SmoothParameterIntegral.hasFDerivAt_parameterSlice
+#print axioms CannasHarness.Smooth.Ch27SmoothParameterIntegral.parameterIntegral_contDiffOn

@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27OpenBandGroupSaturation
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.nearby_band_groups_fiberwise_clopen
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.nearby_band_groups_saturated

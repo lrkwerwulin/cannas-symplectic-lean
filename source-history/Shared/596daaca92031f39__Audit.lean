@@ -1,0 +1,3 @@
+import CannasHarness.NativeSymplecticTangentRepresentation
+#print axioms CannasHarness.NativeDelzant.torusFixedPointRepresentation_preserves_form
+#print axioms CannasHarness.NativeDelzant.torusFixedPointRepresentation_continuous

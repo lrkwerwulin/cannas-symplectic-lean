@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27NormalSegmentDerivatives
+#print axioms CannasHarness.Smooth.Ch27NormalSegmentDerivatives.line_hasDerivAt
+#print axioms CannasHarness.Smooth.Ch27NormalSegmentDerivatives.normal_segment_derivatives

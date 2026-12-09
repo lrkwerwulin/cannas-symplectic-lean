@@ -1,0 +1,5 @@
+import NativeDelzantVertexExtremeRay
+set_option format.width 1000
+#print axioms NativeDelzantVertexCone.convex_rayCut
+#print axioms NativeDelzantVertexCone.isExtreme_rayCut
+#print axioms NativeDelzantVertexCone.rayCut_vectorSpan_eq

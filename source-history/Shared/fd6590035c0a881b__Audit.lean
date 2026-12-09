@@ -1,0 +1,7 @@
+import CannasHarness.NativeStabilizerContinuous
+#print axioms CannasHarness.NativeStabilizerContinuous.stabilizer_compact
+#print axioms CannasHarness.NativeStabilizerContinuous.slice_mdifferentiableAt
+#print axioms CannasHarness.NativeStabilizerContinuous.tangentMap_action_vertical
+#print axioms CannasHarness.NativeStabilizerContinuous.continuous_actionDerivative
+#print axioms CannasHarness.NativeStabilizerContinuous.tangentRepresentation_orbit_continuous
+#print axioms CannasHarness.NativeStabilizerContinuous.exists_stabilizer_equivariant_slice

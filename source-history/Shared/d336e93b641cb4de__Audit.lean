@@ -1,0 +1,2 @@
+import CannasHarness.CorrectedPartialRadical
+#print axioms CannasHarness.Smooth.Ch27CorrectedPartialRadical.corrected_regular_partial_moment_restricted_radical

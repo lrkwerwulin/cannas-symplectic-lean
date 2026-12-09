@@ -1,0 +1,3 @@
+import CannasHarness.Ch22NativeRegularFiber
+#print axioms CannasHarness.Smooth.Ch22NativeRegularFiber.LocalFiberPatch
+#print axioms CannasHarness.Smooth.Ch22NativeRegularFiber.exists_localFiberPatch

@@ -1,0 +1,4 @@
+import CannasHarness.NativeMomentNormalQuotient
+#print axioms CannasHarness.NativeDelzant.momentNormalReadout_ker_iff
+#print axioms CannasHarness.NativeDelzant.momentNormalReadout_surjective
+#print axioms CannasHarness.NativeDelzant.momentNormalQuotientEquiv

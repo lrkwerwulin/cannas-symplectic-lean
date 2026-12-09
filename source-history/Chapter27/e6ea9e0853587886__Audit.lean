@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27MomentLocalHeightSection
+
+#print axioms CannasHarness.Smooth.Ch27MomentLocalHeightSection.actualMomentComponent_open_local_height_section

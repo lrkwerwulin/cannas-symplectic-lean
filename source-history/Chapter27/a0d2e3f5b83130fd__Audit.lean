@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27QuotientCenteredHeightChart
+#print axioms CannasHarness.Chapter27QuotientCenteredHeightChart.open_heightChart_of_centered_box

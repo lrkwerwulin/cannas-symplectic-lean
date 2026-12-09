@@ -1,0 +1,4 @@
+import CannasHarness.NativeCompactFiberGerm
+#print axioms CannasHarness.NativeCompactFiberGerm.neighborhood_preimage_subset
+#print axioms CannasHarness.NativeCompactFiberGerm.finite_fiber_image_germ
+#print axioms CannasHarness.NativeCompactFiberGerm.fibers_respect_two_open_pieces

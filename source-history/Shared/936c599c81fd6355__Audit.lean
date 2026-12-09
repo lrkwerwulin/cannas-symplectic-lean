@@ -1,0 +1,5 @@
+import CannasHarness.NativeMomentFaceDifferential
+#print axioms CannasHarness.NativeDelzant.standardMoment_differentiable
+#print axioms CannasHarness.NativeDelzant.fderiv_standardMoment_at_coordinate
+#print axioms CannasHarness.NativeDelzant.fderiv_standardMoment_range
+#print axioms CannasHarness.NativeDelzant.fderiv_standardMoment_surjective_iff_free

@@ -1,0 +1,5 @@
+import CannasHarness.CodexAIGCChapter27DenseRegularMoment
+
+#print axioms CannasHarness.Smooth.Ch27DenseRegularMoment.periodOneTorus_moment_surjective_and_rank_of_free
+#print axioms CannasHarness.Smooth.Ch27DenseRegularMoment.effective_periodOneTorus_dense_regular_moment
+#print axioms CannasHarness.Smooth.Ch27DenseRegularMoment.compact_effective_periodOneTorus_moment_range_eq_closure_interior

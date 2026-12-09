@@ -1,0 +1,8 @@
+import CannasHarness.NativeWeightedSingularChart
+
+#print axioms CannasHarness.NativeWeightedSingularChart.weightedMoment_chart_formula
+#print axioms CannasHarness.NativeWeightedSingularChart.weightedChart_continuousOn
+#print axioms CannasHarness.NativeWeightedSingularChart.weightedChart_fiber_isPathConnected
+#print axioms CannasHarness.NativeWeightedSingularChart.radialBox_isOpen
+#print axioms CannasHarness.NativeWeightedSingularChart.weightedChart_image_isOpen
+#print axioms CannasHarness.NativeWeightedSingularChart.weightedChart_image_germ

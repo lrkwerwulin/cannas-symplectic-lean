@@ -1,0 +1,5 @@
+import CannasHarness.CodexAIGCChapter06SlabMixedJets
+
+#print axioms CannasHarness.Smooth.Ch06SlabMixedJets.directionalWithin_spatial_slice
+#print axioms CannasHarness.Smooth.Ch06SlabMixedJets.derivativeField_normal_jets_match
+#print axioms CannasHarness.Smooth.Ch06SlabMixedJets.slab_iteratedFDerivWithin_match_of_normal

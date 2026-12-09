@@ -1,0 +1,7 @@
+import NativeRelativeFormHomotopy
+set_option format.width 1000
+#print axioms NativeRelativeFormHomotopy.oneForm_eq_zero_of_fixed
+#print axioms NativeRelativeFormHomotopy.derivativeIntegrand_apply
+#print axioms NativeRelativeFormHomotopy.hasFDerivAt_integrand
+#print axioms NativeRelativeFormHomotopy.continuous_derivativeIntegrand
+#print axioms NativeRelativeFormHomotopy.hasFDerivAt_oneForm

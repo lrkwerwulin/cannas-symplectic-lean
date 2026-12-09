@@ -1,0 +1,9 @@
+import CannasHarness.NativeWeightedRadialFiber
+
+#print axioms CannasHarness.NativeWeightedRadialFiber.positiveSection_continuous
+#print axioms CannasHarness.NativeWeightedRadialFiber.normSq_positiveSection
+#print axioms CannasHarness.NativeWeightedRadialFiber.coefficientSlice_convex
+#print axioms CannasHarness.NativeWeightedRadialFiber.coeffProjection_mem
+#print axioms CannasHarness.NativeWeightedRadialFiber.positiveSection_mem
+#print axioms CannasHarness.NativeWeightedRadialFiber.to_positive_section
+#print axioms CannasHarness.NativeWeightedRadialFiber.radialSlice_isPathConnected

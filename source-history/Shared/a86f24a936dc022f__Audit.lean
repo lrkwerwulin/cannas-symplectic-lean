@@ -1,0 +1,4 @@
+import CannasHarness.BookCompatibleMetricFromRawForm
+
+#print axioms CannasHarness.Smooth.BookCompatibleMetricFromRawForm.smoothQuadratic_of_rawForm
+#print axioms CannasHarness.Smooth.BookCompatibleMetricFromRawForm.smoothCompatibleMetric_of_rawForm

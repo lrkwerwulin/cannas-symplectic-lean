@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter10ContactDarbouxArbitraryLocalModel
+#print axioms CannasHarness.Smooth.Ch10ContactDarbouxArbitraryLocalModel.local_covector_positive_darboux

@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27SmoothQuadraticCoordinates
+#print axioms CannasHarness.Chapter27SmoothQuadraticCoordinates.smooth_quadratic_coordinates_of_coefficient

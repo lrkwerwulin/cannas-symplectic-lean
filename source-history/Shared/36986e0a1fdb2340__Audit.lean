@@ -1,0 +1,4 @@
+import CannasHarness.BookTangentSymplecticBundle
+
+#print axioms CannasHarness.Smooth.BookTangentSymplecticBundle.tangentFormInTrivialization_eq
+#print axioms CannasHarness.Smooth.BookTangentSymplecticBundle.tangentSymplecticBundle

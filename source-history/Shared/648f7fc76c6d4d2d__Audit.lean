@@ -1,0 +1,5 @@
+import CannasHarness.NativeActionAngleBranchInverse
+#print axioms CannasHarness.NativeDelzant.positiveAnglePatch_isOpen
+#print axioms CannasHarness.NativeDelzant.liftActualFreeProduct
+#print axioms CannasHarness.NativeDelzant.liftActualFreeProduct_on_patch
+#print axioms CannasHarness.NativeDelzant.actionAngleLocalInverse_eventually_actual

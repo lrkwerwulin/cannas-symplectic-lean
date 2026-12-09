@@ -1,0 +1,19 @@
+import CannasHarness.Ch22LiePoissonFinite
+#print axioms CannasHarness.Smooth.Ch22LiePoissonFinite.transportedBracket
+#print axioms CannasHarness.Smooth.Ch22LiePoissonFinite.transportedBracket_apply
+#print axioms CannasHarness.Smooth.Ch22LiePoissonFinite.transportedBracket_skew
+#print axioms CannasHarness.Smooth.Ch22LiePoissonFinite.transportedBracket_jacobi
+#print axioms CannasHarness.Smooth.Ch22LiePoissonFinite.coordinatesToDual
+#print axioms CannasHarness.Smooth.Ch22LiePoissonFinite.coordinatesToDual_apply
+#print axioms CannasHarness.Smooth.Ch22LiePoissonFinite.coordinateCotangent
+#print axioms CannasHarness.Smooth.Ch22LiePoissonFinite.algebraicDualPoint
+#print axioms CannasHarness.Smooth.Ch22LiePoissonFinite.derivativeInLie
+#print axioms CannasHarness.Smooth.Ch22LiePoissonFinite.liePoisson
+#print axioms CannasHarness.Smooth.Ch22LiePoissonFinite.lieJacobiator
+#print axioms CannasHarness.Smooth.Ch22LiePoissonFinite.liePoisson_formula
+#print axioms CannasHarness.Smooth.Ch22LiePoissonFinite.liePoisson_smooth
+#print axioms CannasHarness.Smooth.Ch22LiePoissonFinite.liePoisson_leibniz
+#print axioms CannasHarness.Smooth.Ch22LiePoissonFinite.liePoisson_skew
+#print axioms CannasHarness.Smooth.Ch22LiePoissonFinite.lieJacobiator_trivector
+#print axioms CannasHarness.Smooth.Ch22LiePoissonFinite.lieJacobiator_zero
+#print axioms CannasHarness.Smooth.Ch22LiePoissonFinite.derivativeInLie_evaluation

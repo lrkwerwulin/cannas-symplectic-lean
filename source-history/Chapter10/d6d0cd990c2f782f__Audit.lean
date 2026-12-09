@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter10GraySingleExtensionProvider
+
+#print axioms CannasHarness.Smooth.Ch10GraySingleExtensionProvider.native_localProductGerms
+#print axioms CannasHarness.Smooth.Ch10GraySingleExtensionProvider.grayStability_of_closedTimeSectionExtension

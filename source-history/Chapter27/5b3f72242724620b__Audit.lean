@@ -1,0 +1,6 @@
+import CannasHarness.CodexAIGCChapter27NormalCoefficient
+#print axioms CannasHarness.Smooth.Ch27NormalCoefficient.weightedRayHessian_continuousOn
+#print axioms CannasHarness.Smooth.Ch27NormalCoefficient.normalBilinearCoefficient_apply
+#print axioms CannasHarness.Smooth.Ch27NormalCoefficient.normalBilinearCoefficient_recovers_scalar
+#print axioms CannasHarness.Smooth.Ch27NormalCoefficient.normalBilinearCoefficient_symmetric
+#print axioms CannasHarness.Smooth.Ch27NormalCoefficient.normalBilinearCoefficient_at_center

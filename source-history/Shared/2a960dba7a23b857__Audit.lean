@@ -1,0 +1,3 @@
+import NativeDHSmoothAmbientPartialCollar
+set_option format.width 1000
+#print axioms NativeDHSmoothAmbientPartialCollar.exists_smooth_partial_collar_of_normalized_isotopy

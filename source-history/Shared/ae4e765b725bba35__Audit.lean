@@ -1,0 +1,3 @@
+import CannasHarness.NativeFixedPointJointSplit
+#print axioms CannasHarness.NativeDelzant.unitaryCore_jointSpan
+#print axioms CannasHarness.NativeDelzant.torusFixedPointRepresentation_jointSpan

@@ -1,0 +1,69 @@
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchRegular
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchOrbitVelocity
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchHamiltonian
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchAmbientForm
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchSymplecticAction
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchReductionKernel
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchReducedLinear
+
+open CannasHarness.Delzant.Ch29Hirzebruch
+
+#print axioms firstCoord
+#print axioms secondCoord
+#print axioms sqNormDifferential
+#print axioms sqNormDifferential_apply
+#print axioms hirzConstraintLinear
+#print axioms hirzConstraint_hasFDerivAt
+#print axioms sqNormDifferential_smul
+#print axioms sqNormDifferential_zero
+#print axioms hirzConstraint_regular
+#print axioms hirzTorusCurve
+#print axioms hirzComplexPairing
+#print axioms hirzStandardPairing
+#print axioms hirzInfinitesimal
+#print axioms hirzOrbit_hasDerivAt_zero
+#print axioms hirzOrbit_deriv_zero
+#print axioms hirzRealDot
+#print axioms hirzJointMoment
+#print axioms hirzPairingDual
+#print axioms hirzMomentComponent
+#print axioms hirzJointMoment_eq_zero_iff
+#print axioms hirzJointMoment_invariant
+#print axioms hirzJointMoment_hasFDerivAt
+#print axioms hirzJointMoment_regular
+#print axioms hirzConstraintLinear_eval
+#print axioms hirzPairing_infinitesimal
+#print axioms hirzMomentComponent_hamiltonian
+#print axioms hirzAmbientAlt
+#print axioms hirzAmbientAlt_eval
+#print axioms hirzStandardPairing_nondegenerate
+#print axioms hirzAmbientForm
+#print axioms hirzAmbientForm_eval
+#print axioms hirzAmbientSymplectic
+#print axioms hirzScaleCLM
+#print axioms hirzScaleCLM_apply
+#print axioms hirzScale_hasFDerivAt
+#print axioms hirzScale_preserves_pairing
+#print axioms hirzScale_pullback
+#print axioms hirzJointMoment_contDiff
+#print axioms hirzMomentD
+#print axioms hirzMomentKernel
+#print axioms hirzPairingDual_apply
+#print axioms hirzPairingInfinitesimal_eq_momentD
+#print axioms hirzInfinitesimal_mem_momentKernel
+#print axioms hirzPairing_horizontal
+#print axioms hirzPairing_add_right
+#print axioms hirzPairing_smul_right
+#print axioms hirzPairing_kernel_radical_iff
+#print axioms hirzPairing_swap
+#print axioms hirzPairing_self
+#print axioms HirzMomentTangent
+#print axioms hirzTangentPairing
+#print axioms hirzTangentPairing_apply
+#print axioms hirzTangentRadical
+#print axioms hirzTangentRadical_iff
+#print axioms HirzReducedLinear
+#print axioms hirzReducedLinearPairing
+#print axioms hirzReducedLinearPairing_mk
+#print axioms hirzReducedLinearPairing_alternating
+#print axioms hirzReducedLinearPairing_nondegenerate

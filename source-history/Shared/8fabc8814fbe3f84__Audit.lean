@@ -1,0 +1,8 @@
+import CannasHarness.NativeTangentSlice
+#print axioms CannasHarness.NativeTangentSlice.differential_kernel
+#print axioms CannasHarness.NativeTangentSlice.orbit_isotropic
+#print axioms CannasHarness.NativeTangentSlice.slice_mapsTo
+#print axioms CannasHarness.NativeTangentSlice.orbit_sup_slice
+#print axioms CannasHarness.NativeTangentSlice.orbit_disjoint_slice
+#print axioms CannasHarness.NativeTangentSlice.slice_nondegenerate
+#print axioms CannasHarness.NativeTangentSlice.tangent_slice_of_momentum

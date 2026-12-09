@@ -1,0 +1,39 @@
+import CannasHarness.CodexAIGCChapter24NativeRegularAtlasDimension
+import CannasHarness.CodexAIGCChapter24NativeLinearDiskQuotientChart
+import CannasHarness.CodexAIGCChapter24NativeRegularLevelQuotientChart
+set_option autoImplicit false
+open CannasHarness.Smooth.Ch24FiniteSlice
+#print axioms nativeChartOverlap
+#print axioms isOpen_nativeChartOverlap
+#print axioms nativeChartTransitionAt
+#print axioms nativeChartTransitionAt_project
+#print axioms nativeChartTransitionAt_mem_reverse
+#print axioms nativeChartTransitionAt_inverse
+#print axioms nativeChartOverlapHomeomorph
+#print axioms nativeChartOverlapHomeomorph_apply_val
+#print axioms nativeChartTransitionAt_id
+#print axioms nativeChartTransitionAt_cocycle
+#print axioms nativeMomentLevel_continuousSMul
+#print axioms isOpenQuotientMap_nativeLiteralMomentClass
+#print axioms nativeLiteralMomentOrbit_t2
+#print axioms nativeLiteralMomentOrbit_secondCountable
+#print axioms NativeRegularMomentValue
+#print axioms NativeRegularDiskChart
+#print axioms exists_nativeRegularDiskChart_for
+#print axioms nativeRegularDiskChart_covers
+#print axioms NativeRegularDiskCommonRefinement
+#print axioms exists_nativeRegularDiskCommonRefinement
+#print axioms NativeRegularDiskAtlas
+#print axioms nativeRegularDiskAtlas_of_regular
+#print axioms NativeRegularDiskChart.overlap
+#print axioms NativeRegularDiskCommonRefinement.realizes_transition
+#print axioms NativeRegularDiskChart.overlap_cocycle
+#print axioms NativeSmoothOverlapDisk.dimension
+#print axioms NativeRegularDiskChart.finrank_model
+#print axioms NativeRegularDiskChart.euclideanModel
+#print axioms isClosed_transporter_of_isClosed
+#print axioms momentRegular_exists_nativeSmoothOverlapDisk
+#print axioms exists_nativeDiskQuotientChartRecord
+#print axioms exists_nativeCommonDiskRefinement_at_overlap
+#print axioms exists_nativeOverlapEquivariantSmoothEquivalence
+#print axioms momentRegular_exists_linearDiskQuotientChart

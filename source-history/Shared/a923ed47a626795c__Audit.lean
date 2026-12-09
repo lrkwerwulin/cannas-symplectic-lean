@@ -1,0 +1,3 @@
+import CannasHarness.IntegralLineWitness
+set_option format.width 2000
+#print axioms CannasHarness.IntegralLineWitness.exists_integral_line

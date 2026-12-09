@@ -1,0 +1,5 @@
+import CannasHarness.NativeFiniteTorus
+#print axioms CannasHarness.NativeDelzant.zeroTorusAtlas
+#print axioms CannasHarness.NativeDelzant.NativeTorusAtlas.succ
+#print axioms CannasHarness.NativeDelzant.nativeFiniteTorusAtlas
+#print axioms CannasHarness.NativeDelzant.NativeTorusAtlas.modelEquiv

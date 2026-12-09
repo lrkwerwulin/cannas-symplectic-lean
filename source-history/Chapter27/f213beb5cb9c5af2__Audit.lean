@@ -1,0 +1,6 @@
+import CannasHarness.CodexAIGCChapter27ChosenSquareBranch
+#print axioms CannasHarness.Smooth.Ch27ChosenSquareBranch.branch
+#print axioms CannasHarness.Smooth.Ch27ChosenSquareBranch.branch_mem_target
+#print axioms CannasHarness.Smooth.Ch27ChosenSquareBranch.branch_symm_center
+#print axioms CannasHarness.Smooth.Ch27ChosenSquareBranch.branch_root_spec
+#print axioms CannasHarness.Smooth.Ch27ChosenSquareBranch.branch_norm_sub_le

@@ -1,0 +1,4 @@
+import CannasHarness.NativeDualMomentAssembly
+#print axioms CannasHarness.NativeDualMomentAssembly.scalarOnStrongDual_exists_direction
+#print axioms CannasHarness.NativeDualMomentAssembly.scalar_preconnected_levels_of_directions
+#print axioms CannasHarness.NativeDualMomentAssembly.polytope_and_fibers_of_moment_direction_levels

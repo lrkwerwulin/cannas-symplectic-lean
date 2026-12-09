@@ -1,0 +1,4 @@
+import CannasHarness.NativeUnitaryContinuity
+#print axioms CannasHarness.NativeDelzant.liftedHermitianCompare
+#print axioms CannasHarness.NativeDelzant.liftedHermitianOperator_continuous
+#print axioms CannasHarness.NativeDelzant.torusFixedPointRepresentation_unitaryContinuous

@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27CriticalHessianTransport
+#print axioms CannasHarness.Smooth.Ch27CriticalHessianTransport.fderiv_fderiv_comp_apply_of_critical

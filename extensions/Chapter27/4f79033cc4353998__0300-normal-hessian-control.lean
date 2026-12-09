@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27CoordinateNormalHessianControl
+#print axioms CannasHarness.Smooth.Ch27CoordinateNormalHessianControl.normalHessian_norm_sub_le
+#print axioms CannasHarness.Smooth.Ch27CoordinateNormalHessianControl.exists_ball_normalHessian_control

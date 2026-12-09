@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27FlatChartTangentRadical
+#print axioms CannasHarness.Smooth.Ch27FlatChartTangentRadical.chartHessian_tangent_eq_zero

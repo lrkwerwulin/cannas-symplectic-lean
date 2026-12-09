@@ -1,0 +1,3 @@
+import CannasHarness.ActualRegularPrefixFiberConnected
+set_option format.width 2000
+#print axioms CannasHarness.Smooth.Ch27ActualRegularPrefixFiberConnected.actual_regular_prefix_connected_last_fiber

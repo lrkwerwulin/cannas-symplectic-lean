@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27LipschitzActionChart
+#print axioms CannasHarness.Smooth.Ch27LipschitzActionChart.vertical_remainder_bound
+#print axioms CannasHarness.Smooth.Ch27LipschitzActionChart.actionChart_hasStrictFDerivAt

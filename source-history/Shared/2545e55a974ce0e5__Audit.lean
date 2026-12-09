@@ -1,0 +1,5 @@
+import CannasHarness.ActualRegularPartialSlices
+set_option format.width 2000
+#print axioms CannasHarness.Smooth.Ch27ActualRegularPartialSlices.actual_partialLevel_linearHeight
+#print axioms CannasHarness.Smooth.Ch27ActualRegularPartialSlices.linearHeight_section_through_point
+#print axioms CannasHarness.Smooth.Ch27ActualRegularPartialSlices.actual_partialLevel_open_section_and_slices

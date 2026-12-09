@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27HamiltonianSignedRankMatrix
+#print axioms CannasHarness.Smooth.Ch27HamiltonianSignedRankMatrix.even_ranks_of_hamiltonian_normal_factorization

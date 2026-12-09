@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27FiniteMorseChart
+#print axioms CannasHarness.Smooth.Ch27FiniteMorseChart.exists_frechet_quadratic_chart_of_nondegenerate

@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27NativeInertiaFromSpectral
+#print axioms CannasHarness.Chapter27NativeInertiaFromSpectral.intrinsic_inertia_eq_spectral

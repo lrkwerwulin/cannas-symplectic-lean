@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27DualJordanBounded
+#print axioms CannasHarness.Smooth.Ch27DualJordanBounded.mixed_norm_bound
+#print axioms CannasHarness.Smooth.Ch27DualJordanBounded.jordan_bounded
+#print axioms CannasHarness.Smooth.Ch27DualJordanBounded.q

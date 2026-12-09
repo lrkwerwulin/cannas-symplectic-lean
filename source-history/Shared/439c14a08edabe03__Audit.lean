@@ -1,0 +1,3 @@
+import CannasHarness.RechartedRestrictedHessian
+#print axioms CannasHarness.Smooth.Ch27RechartedRestrictedHessian.hessian_linear_restriction
+#print axioms CannasHarness.Smooth.Ch27RechartedRestrictedHessian.actual_recharted_level_hessian

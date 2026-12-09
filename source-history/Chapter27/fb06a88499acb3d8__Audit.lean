@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27CanonicalExistsSign
+#print axioms CannasHarness.Smooth.Ch27CanonicalExistsSign.exists_even_signed_splitting_on_generator_image

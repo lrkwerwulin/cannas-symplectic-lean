@@ -1,0 +1,5 @@
+import CannasHarness.NativeWeightedTransfer
+#print axioms CannasHarness.NativeWeightedTransfer.DiagonalChartAt.neighborhoods
+#print axioms CannasHarness.NativeWeightedTransfer.hasFiberChartBasis_range_of_diagonalCharts
+#print axioms CannasHarness.NativeWeightedTransfer.coneNeighborhoodImage_of_diagonalCharts
+#print axioms CannasHarness.NativeWeightedTransfer.eventually_mem_cone_of_diagonalCharts

@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27ChartDerivativeEquivalence
+#print axioms CannasHarness.Smooth.Ch27ChartDerivativeEquivalence.inverseChartDerivative
+#print axioms CannasHarness.Smooth.Ch27ChartDerivativeEquivalence.inverseChartDerivative_apply

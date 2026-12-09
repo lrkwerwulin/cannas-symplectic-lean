@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27CriticalSlicePullbackNative
+#print axioms CannasHarness.Smooth.Ch27CriticalSlicePullbackNative.fderiv_coordinate_height_eq_zero_of_critical

@@ -1,0 +1,3 @@
+import CannasHarness.NativeRankTwoConvexImage
+#print axioms CannasHarness.NativeRankTwoConvexImage.convex_range_of_scalar_fibers
+#print axioms CannasHarness.NativeRankTwoConvexImage.convex_dual_range_of_scalar_fibers

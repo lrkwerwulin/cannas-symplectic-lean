@@ -1,0 +1,2 @@
+import CannasHarness.SmoothPartialLevelCoordinate
+#print axioms CannasHarness.Chapter27SmoothPartialLevelCoordinate.regularVector_smooth_coordinate_preserving_normal

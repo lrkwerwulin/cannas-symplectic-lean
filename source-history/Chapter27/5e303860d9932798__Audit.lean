@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27MomentGluedLevelSlices
+#print axioms CannasHarness.Smooth.Ch27MomentGluedLevelSlices.actualMomentComponent_glue_boxes_at_compact_connected_level

@@ -1,0 +1,19 @@
+import CannasHarness.CodexAIGCChapter24NativeCommutativeLevelStabilizer
+
+open CannasHarness.Smooth.Ch24FiniteStabilizer
+
+#print axioms CannasHarness.Smooth.Ch23MomentImage.orbitLinear
+#print axioms CannasHarness.Smooth.Ch23MomentImage.momentLinear
+#print axioms CannasHarness.Smooth.Ch23MomentImage.moment_surjective_iff_orbit_injective
+#print axioms CannasHarness.Smooth.SmoothAction.stabilizer
+#print axioms adjointAtOne_comm_apply
+#print axioms momentValue_preserved_comm
+#print axioms NativeMomentLevel
+#print axioms commMomentLevelAction
+#print axioms commMomentLevel_stabilizer_eq
+#print axioms commMomentLevel_stabilizers_finite
+#print axioms orbitMap_contMDiff
+#print axioms stabilizer_discrete_of_orbit_injective
+#print axioms stabilizer_closed
+#print axioms stabilizer_finite_of_moment_regular
+#print axioms exists_open_injOn_of_injective_mfderiv

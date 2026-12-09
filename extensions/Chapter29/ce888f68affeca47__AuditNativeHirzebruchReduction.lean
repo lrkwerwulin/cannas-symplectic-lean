@@ -1,0 +1,73 @@
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchLieAction
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchCircleDifferential
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchTorusDifferential
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchCovectorMoment
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchRegularReduction
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchReducedAtlas
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchFreeDisks
+
+open CannasHarness.Delzant.Ch29Hirzebruch
+
+#print axioms HirzCircleModel
+#print axioms HirzLieModel
+#print axioms hirzTorusChartedSpace
+#print axioms hirzLie_model_prod
+#print axioms hirzTorusLieGroup
+#print axioms hirzTorusIsManifold
+#print axioms hirzCircleCoe_contMDiff
+#print axioms hirzScale_contMDiff
+#print axioms hirzNativeAction
+#print axioms hirzNativeAction_symplectic
+#print axioms hirzCircleAngleD
+#print axioms hirzCircleCoeD_angle
+#print axioms hirzCircleAngleD_one_ne
+#print axioms hirzCircleAngleD_smul
+#print axioms hirzCircleAngleD_injective
+#print axioms hirzCircleAngleD_surjective
+#print axioms hirzCircleAngleEquiv
+#print axioms hirzCircleAngleEquiv_apply
+#print axioms hirzTorusAngleEquiv
+#print axioms hirzTorusAngleEquiv_apply
+#print axioms hirzTorusCurve_angle
+#print axioms hirzTorusCurve_contMDiff
+#print axioms hirzTorusCurve_zero
+#print axioms hirzNativeOrbit_contMDiff
+#print axioms hirzNativeFundamental_angle
+#print axioms HirzLieDual
+#print axioms hirzLieCovectorCLM
+#print axioms hirzLieCovector_angle
+#print axioms hirzLieCovector_injective
+#print axioms hirzLieCovector_surjective
+#print axioms hirzNativeMoment
+#print axioms hirzNativeMoment_zero_iff
+#print axioms hirzNativeMoment_contDiff
+#print axioms hirzNativeMoment_comp_angle
+#print axioms hirzTorus_adjoint_trivial
+#print axioms hirzNative_isMomentMap
+#print axioms HirzCovectorLevel
+#print axioms HirzNativeOrbit
+#print axioms hirzLevelNativeHomeomorph
+#print axioms hirzLevelNativeHomeomorph_val
+#print axioms hirzMomentLinear_comp
+#print axioms hirzNativeMoment_regular
+#print axioms hirzNativeStabilizer_bot
+#print axioms hirzNativeOrbitRel
+#print axioms hirzNativeOrbitRel_iff
+#print axioms hirzNativeQuotientHomeomorph
+#print axioms hirzNativeQuotientHomeomorph_class
+#print axioms HirzReducedChart
+#print axioms HirzReducedFamily
+#print axioms hirzAmbient_finrank
+#print axioms hirzLieModel_finrank
+#print axioms hirzReducedChart_finrank
+#print axioms hirzNativeReducedAtlas
+#print axioms hirzNativeReducedFamily
+#print axioms hirzReducedChartTarget
+#print axioms hirzReducedChartTarget_open
+#print axioms hirzReducedChartHomeomorph
+#print axioms hirzReducedChartHomeomorph_class
+#print axioms hirzReducedChartTargets_cover
+#print axioms hirzNativeReducedFamily_coefficients
+#print axioms hirzNativeReducedFamily_common
+#print axioms hirzChartModelQuotientHomeomorph
+#print axioms hirzReducedDiskHomeomorph

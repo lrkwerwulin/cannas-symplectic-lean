@@ -1,0 +1,2 @@
+import CannasHarness.PartialLevelCmCoordinate
+#print axioms CannasHarness.Chapter27PartialLevelCmCoordinate.regularVector_cm_coordinate_preserving_normal

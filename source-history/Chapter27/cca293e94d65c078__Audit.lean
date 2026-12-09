@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27ActualMomentScalarFiberConnected
+#print axioms CannasHarness.Smooth.Ch27ActualMomentScalarFiberConnected.actualMomentComponent_connected_nonempty_fiber

@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27SegmentTaylor
+#print axioms CannasHarness.Smooth.Ch27SegmentTaylor.unitSegment_quadratic_remainder

@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27MomentNativeIndex
+#print axioms CannasHarness.Smooth.Ch27MomentNativeIndex.normalQuadratic_apply
+#print axioms CannasHarness.Smooth.Ch27MomentNativeIndex.actualMomentHessian_native_index_coindex_even

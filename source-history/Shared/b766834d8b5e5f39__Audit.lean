@@ -1,0 +1,2 @@
+import CannasHarness.CorrectedNormalDescent
+#print axioms CannasHarness.Smooth.Ch27CorrectedNormalDescent.corrected_regular_partial_moment_normal_descent

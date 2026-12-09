@@ -1,0 +1,6 @@
+import CannasHarness.Chapter04MetricIdentification
+#print axioms CannasHarness.Smooth.Ch04MetricIdentification.metricCovector_bijective
+#print axioms CannasHarness.Smooth.Ch04MetricIdentification.metricFiberEquiv
+#print axioms CannasHarness.Smooth.Ch04MetricIdentification.metricBundleEquiv
+#print axioms CannasHarness.Smooth.Ch04MetricIdentification.timeOneReadout
+#print axioms CannasHarness.Smooth.Ch04MetricIdentification.metricEndpointPair_eq_lowered_states

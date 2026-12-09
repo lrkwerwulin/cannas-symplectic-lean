@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27SpectralSpanSupport
+#print axioms CannasHarness.Chapter27SpectralSpanSupport.spectral_span_map_basis
+#print axioms CannasHarness.Chapter27SpectralSpanSupport.spectral_span_finrank

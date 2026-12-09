@@ -1,0 +1,7 @@
+import NativeDelzantEffectiveInterior
+set_option format.width 1000
+#print axioms NativeDelzantEffectiveInterior.exists_strict_slack_at_basis_vertex
+#print axioms NativeDelzantEffectiveInterior.exists_strict_slack_of_primitive_vertex
+#print axioms NativeDelzantEffectiveInterior.lift_no_zero_coordinate
+#print axioms NativeDelzantEffectiveInterior.diagonal_action_injective_at_nonzero
+#print axioms NativeDelzantEffectiveInterior.projected_identity_of_lift_orbit_eq

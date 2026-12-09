@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27AveragedDiagonalTaylor
+#print axioms CannasHarness.Smooth.Ch27AveragedDiagonalTaylor.diagonal_normalAverage_eq

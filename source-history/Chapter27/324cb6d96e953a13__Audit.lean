@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27SkewInvariantParity
+#print axioms CannasHarness.Chapter27SkewInvariantParity.even_finrank_of_skew_injective
+#print axioms CannasHarness.Chapter27SkewInvariantParity.even_finrank_invariant

@@ -1,0 +1,20 @@
+import CannasHarness.CodexAIGCChapter30NativeMoserLocalFlowOverlap
+
+open CannasHarness.Smooth.Ch30CartanPrincipal
+
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserSolvedOn
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserSolvedOn.mono
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserSolvedOn.continuousOn
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserSolvedOn.at_open
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserSolvedOn_glue
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserFlowBox
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserFlowBox.interval
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserFlowBox.mem_initialTime
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserFlowBox.continuous_evaluation
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserFlowBox_exists
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserSolvedOn_eqOn
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserFlowBox.restart
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserFlowBox.glueRestart
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserFlowBox.backward_forward
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserFlowBox.reversibleTransition
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserFlowBox_exists

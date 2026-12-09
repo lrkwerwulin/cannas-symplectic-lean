@@ -1,0 +1,47 @@
+import CannasHarness.CodexAIGCChapter24NativeOverlapIsotropy
+import CannasHarness.CodexAIGCChapter24NativeOverlapQuotient
+import CannasHarness.CodexAIGCChapter24NativeLinearDiskQuotientChart
+import CannasHarness.CodexAIGCChapter24NativeRegularLevelQuotientChart
+
+set_option autoImplicit false
+open CannasHarness.Smooth.Ch23MomentImage
+open CannasHarness.Smooth.Ch24FiniteStabilizer
+open CannasHarness.Smooth.Ch24FiniteSlice
+#print axioms exists_nativeSmoothInverse_of_bijective_mfderiv
+#print axioms NativeSmoothGaugeCorrection
+#print axioms NativeSmoothGaugeCorrection.identity_on_zero
+#print axioms NativeSmoothGaugeCorrection.smooth_corrected
+#print axioms NativeSmoothGaugeCorrection.move_invariant
+#print axioms exists_nativeSmoothGaugeCorrection
+#print axioms NativeSmoothOverlapDisk
+#print axioms NativeSmoothOverlapDisk.param
+#print axioms NativeSmoothOverlapDisk.read
+#print axioms NativeSmoothOverlapDisk.smooth_param
+#print axioms NativeSmoothOverlapDisk.smooth_read
+#print axioms NativeSmoothOverlapDisk.visible
+#print axioms NativeSmoothOverlapDisk.open_visible
+#print axioms NativeSmoothOverlapDisk.param_visible
+#print axioms NativeSmoothOverlapDisk.read_param
+#print axioms NativeSmoothOverlapDisk.level_and_zero
+#print axioms NativeSmoothOverlapDisk.param_read
+#print axioms NativeSmoothOverlapDisk.param_injective
+#print axioms momentRegular_exists_nativeSmoothOverlapDisk
+#print axioms nativeOverlapInput
+#print axioms nativeOverlapCorrected
+#print axioms nativeOverlapLift
+#print axioms NativeOverlapLiftPatch
+#print axioms exists_nativeOverlapLiftPatch
+#print axioms nativeOverlap_stabilizer_eq
+#print axioms exists_nativeOverlapEquivariantLiftPatch
+#print axioms NativeSmoothOverlapDisk.toLevel
+#print axioms NativeSmoothOverlapDisk.modelAction
+#print axioms NativeSmoothOverlapDisk.exists_nativeQuotientChart
+#print axioms nativeOverlapLift_quotient_eq
+#print axioms exists_nativeOverlapLift_of_quotient_eq
+#print axioms nativeOverlapLift_represents_quotient_transition
+#print axioms exists_nativeLocalGaugeCorrection
+#print axioms exists_nativeEquivariantMomentCutChart
+#print axioms finiteAveragedInner_pos
+#print axioms exists_nativeIdentifyingGaugeSlice_of_projection
+#print axioms momentRegular_exists_nativeSliceQuotientChart
+#print axioms momentRegular_exists_linearDiskQuotientChart

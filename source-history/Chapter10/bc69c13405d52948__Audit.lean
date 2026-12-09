@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter10GrayEndpointScalar
+
+#print axioms CannasHarness.Smooth.Ch10GrayEndpointScalar.scalar_ODE_closed_from_interior

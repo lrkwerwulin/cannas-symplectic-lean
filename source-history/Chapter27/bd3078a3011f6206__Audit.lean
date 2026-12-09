@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27NormalInertiaCongruence
+#print axioms CannasHarness.Chapter27NormalInertiaCongruence.equivalent_along_radical
+#print axioms CannasHarness.Chapter27NormalInertiaCongruence.equivalent_pos_smul

@@ -1,0 +1,5 @@
+import NativeDelzantFinitePrimitiveRows
+set_option format.width 1000
+#print axioms NativeDelzantVertexCone.actualIntegralEdge_incidence
+#print axioms NativeDelzantVertexCone.intersection_actualRows_eq_hull
+#print axioms NativeDelzantVertexCone.finitePrimitiveRows_of_actual_edges

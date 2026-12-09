@@ -1,0 +1,6 @@
+import NativeDHNormalizedTransverse
+set_option format.width 1000
+#print axioms NativeDHNormalizedTransverse.normalize_derivative
+#print axioms NativeDHNormalizedTransverse.normalize_C1
+#print axioms NativeDHNormalizedTransverse.exists_normalized_near_regular
+#print axioms NativeDHNormalizedTransverse.trajectory_translates_moment

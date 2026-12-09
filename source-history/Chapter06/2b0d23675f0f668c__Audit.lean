@@ -1,0 +1,6 @@
+import CannasHarness.CodexAIGCChapter06SuspendedFlowReadout
+
+#print axioms CannasHarness.Smooth.Ch06SuspendedFlowReadout.fst_curve
+#print axioms CannasHarness.Smooth.Ch06SuspendedFlowReadout.snd_curve_velocity
+#print axioms CannasHarness.Smooth.Ch06SuspendedFlowReadout.project_isotopy
+#print axioms CannasHarness.Smooth.Ch06SuspendedFlowReadout.timeDependentIsotopy_of_suspendedFlow

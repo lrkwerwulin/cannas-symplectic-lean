@@ -1,0 +1,3 @@
+import CannasHarness.NativeJointTangentContinuity
+#print axioms CannasHarness.NativeDelzant.continuous_tangent_evaluation_of_joint_contMDiff
+#print axioms CannasHarness.NativeDelzant.jointly_smooth_torus_tangent_fiber_action_injective

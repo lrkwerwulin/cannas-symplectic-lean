@@ -1,0 +1,3 @@
+import CannasHarness.ActualNormalDescent
+#print axioms CannasHarness.Smooth.Ch27ActualNormalDescent.hasNormalDescent_of_ambient
+#print axioms CannasHarness.Smooth.Ch27ActualNormalDescent.actual_regular_partial_moment_normal_descent

@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27ActualSignedComponentBand
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.chartGroup_slice_at_center_eq_component
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.actual_signed_components_on_one_band

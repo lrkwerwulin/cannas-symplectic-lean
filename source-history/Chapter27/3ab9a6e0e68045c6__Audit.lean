@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27EvenQuadraticSection
+
+#print axioms CannasHarness.Chapter27EvenQuadraticSection.evenQuadraticChart_exists_open_section_and_slices

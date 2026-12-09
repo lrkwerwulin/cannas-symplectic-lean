@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27MomentHeightBoxAll
+
+#print axioms CannasHarness.Smooth.Ch27MomentHeightBoxAll.actualMomentComponent_every_point_has_height_box

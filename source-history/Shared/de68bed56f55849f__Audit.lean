@@ -1,0 +1,3 @@
+import CannasHarness.NativeAbstractFacetPresentation
+#print axioms CannasHarness.Delzant.nativeAbstractDelzant_vectorSpan_top
+#print axioms CannasHarness.Delzant.nativeAbstractDelzant_nonempty_facet_presentation

@@ -1,0 +1,7 @@
+import CannasHarness.MomentDirectionCoordinates
+set_option format.width 2000
+#print axioms CannasHarness.Smooth.Ch27MomentDirectionCoordinates.pivotSplit
+#print axioms CannasHarness.Smooth.Ch27MomentDirectionCoordinates.pivotSplit_apply
+#print axioms CannasHarness.Smooth.Ch27MomentDirectionCoordinates.integralLines
+#print axioms CannasHarness.Smooth.Ch27MomentDirectionCoordinates.integralLines_dense
+#print axioms CannasHarness.Smooth.Ch27MomentDirectionCoordinates.hasFDerivAt_in_chart_of_mdifferentiable

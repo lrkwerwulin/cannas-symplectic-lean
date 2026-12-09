@@ -1,0 +1,29 @@
+import CannasHarness.CodexAIGCChapter24NativeRegularLevelQuotientChart
+set_option autoImplicit false
+open CannasHarness.Smooth.Ch23MomentImage
+open CannasHarness.Smooth.Ch24FiniteStabilizer
+open CannasHarness.Smooth.Ch24FiniteSlice
+#print axioms isClosed_transporter_of_isClosed
+#print axioms exists_open_transporter_subset
+#print axioms exists_open_invariant_core
+#print axioms exists_invariant_transporter_shrink
+#print axioms nativeGauge
+#print axioms nativeGauge_at_center
+#print axioms nativeGauge_smoothAt
+#print axioms nativeGauge_mfderiv_apply
+#print axioms nativeGauge_mfderiv_bijective
+#print axioms exists_nativeGauge_injOn_open_rectangle
+#print axioms exists_nativeGauge_no_small_motion
+#print axioms exists_nativeIdentifyingGaugeSlice_of_projection
+#print axioms momentRegular_exists_identifying_nonLinearSlice
+#print axioms exists_openPartialHomeomorph_of_bijective_mfderiv
+#print axioms exists_nativeLocalGaugeCorrection
+#print axioms sliceRestrictedAction
+#print axioms exists_sliceQuotient_openEmbedding
+#print axioms momentRegular_exists_nativeSliceQuotientChart
+#print axioms stabilizer_finite_of_moment_regular
+#print axioms commMomentLevelAction
+#print axioms momentRegular_exists_stabilizerInvariant_tangentSlice
+#print axioms exists_nativeFiniteEquivariantChart
+#print axioms exists_nativeMomentCutChart
+#print axioms momentRegular_exists_nonlinearInvariantSlice

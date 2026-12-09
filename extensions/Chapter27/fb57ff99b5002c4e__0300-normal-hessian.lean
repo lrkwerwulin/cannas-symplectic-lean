@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27CoordinateNormalHessian
+#print axioms CannasHarness.Smooth.Ch27CoordinateNormalHessian.restrictNormal_eq
+#print axioms CannasHarness.Smooth.Ch27CoordinateNormalHessian.normalBilinear_symm
+#print axioms CannasHarness.Smooth.Ch27CoordinateNormalHessian.coe_normalHessian

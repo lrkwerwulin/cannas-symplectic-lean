@@ -1,0 +1,10 @@
+import CannasHarness.Ch22EmbeddedSubgroupAtlas
+#print axioms CannasHarness.Smooth.Ch22EmbeddedSubgroupAtlas.subgroup_orbit_eq
+#print axioms CannasHarness.Smooth.Ch22EmbeddedSubgroupAtlas.translatedPatch
+#print axioms CannasHarness.Smooth.Ch22EmbeddedSubgroupAtlas.subgroupOrbitHomeo
+#print axioms CannasHarness.Smooth.Ch22EmbeddedSubgroupAtlas.subgroupAtlas
+#print axioms CannasHarness.Smooth.Ch22EmbeddedSubgroupAtlas.subgroupAtlas_manifold
+#print axioms CannasHarness.Smooth.Ch22EmbeddedSubgroupAtlas.subgroup_inclusion_smooth
+#print axioms CannasHarness.Smooth.Ch22EmbeddedSubgroupAtlas.subgroup_inclusion_derivative_injective
+#print axioms CannasHarness.Smooth.Ch22EmbeddedSubgroupAtlas.smooth_into_subgroup_at
+#print axioms CannasHarness.Smooth.Ch22EmbeddedSubgroupAtlas.subgroupAtlas_lieGroup

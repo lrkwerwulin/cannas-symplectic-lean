@@ -1,0 +1,6 @@
+import CannasHarness.NativeMixedPolarAdapter
+#print axioms CannasHarness.NativeMixedPolarAdapter.mixedPolar
+#print axioms CannasHarness.NativeMixedPolarAdapter.mixedPolar_source
+#print axioms CannasHarness.NativeMixedPolarAdapter.standardMoment_lift_on_branch
+#print axioms CannasHarness.NativeMixedPolarAdapter.mixedPolar_weighted
+#print axioms CannasHarness.NativeMixedPolarAdapter.diagonalChartAt_of_mixed

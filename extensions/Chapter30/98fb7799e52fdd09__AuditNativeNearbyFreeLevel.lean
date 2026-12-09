@@ -1,0 +1,18 @@
+import CannasHarness.CodexAIGCChapter30NativeNearbyFreeLevel
+
+open CannasHarness.Smooth.Ch30CartanPrincipal
+
+#print axioms CannasHarness.Smooth.Ch30NearbyFree.actionFreeSet
+#print axioms CannasHarness.Smooth.Ch30NearbyFree.nonfreeSet_eq_projection
+#print axioms CannasHarness.Smooth.Ch30NearbyFree.actionFreeSet_isOpen_of_power
+#print axioms CannasHarness.Smooth.Ch30NearbyFree.freeFiber_openNeighborhood_of_isOpen
+#print axioms CannasHarness.Smooth.Ch30NearbyFree.torusDetectingNeighborhood
+#print axioms CannasHarness.Smooth.Ch30NearbyFree.torusDetectingNeighborhood_open
+#print axioms CannasHarness.Smooth.Ch30NearbyFree.one_mem_torusDetectingNeighborhood
+#print axioms CannasHarness.Smooth.Ch30NearbyFree.torus_eq_one_of_pow_mem
+#print axioms CannasHarness.Smooth.Ch30NearbyFree.torusActionFreeSet_isOpen
+#print axioms CannasHarness.Smooth.Ch30NearbyFree.torusActionFreeSet_stable
+#print axioms CannasHarness.Smooth.Ch30NearbyFree.torusNonfreeValue_isClosed
+#print axioms CannasHarness.Smooth.Ch30NearbyFree.torusFreeFiber_openNeighborhood
+#print axioms CannasHarness.Smooth.Ch30NearbyFree.torusFreeZero_exists_ball
+#print axioms CannasHarness.Smooth.Ch30NearbyFree.nativeCircleFreeZero_exists_interval

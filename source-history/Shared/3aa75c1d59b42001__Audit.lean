@@ -1,0 +1,4 @@
+import NativeCommutingOrbitFixedVelocity
+set_option format.width 1000
+#print axioms CannasHarness.NativeCommutingOrbitFixedVelocity.lowerOrbitVelocity_fixed_by_stabilizer
+#print axioms CannasHarness.NativeCommutingOrbitFixedVelocity.generator_kills_lowerOrbitVelocities

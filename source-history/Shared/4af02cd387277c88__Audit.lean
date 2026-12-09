@@ -1,0 +1,4 @@
+import CannasHarness.NativeCompatibleComplex
+#print axioms CannasHarness.NativeDelzant.positiveBilinear_spectralRoot
+#print axioms CannasHarness.NativeDelzant.skewPolar_compatibleComplex
+#print axioms CannasHarness.NativeDelzant.torusFixedPointRepresentation_compatibleComplex

@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27NormalFormParity
+#print axioms CannasHarness.Smooth.Ch27NormalFormParity.even_ranks_of_normal_pairing_identity

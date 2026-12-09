@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27TransverseHessian
+#print axioms CannasHarness.Smooth.Ch27TransverseHessian.vertical_nondegenerate_of_horizontal_kernel

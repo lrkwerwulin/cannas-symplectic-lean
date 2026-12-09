@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27AveragedMorseChart
+#print axioms CannasHarness.Smooth.Ch27AveragedMorseChart.exists_averaged_quadratic_chart

@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27FiniteCriticalOverlap
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.exists_uniform_nearbyOverlap

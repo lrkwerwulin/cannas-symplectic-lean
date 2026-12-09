@@ -1,0 +1,4 @@
+import NativeDelzantFacetDedup
+set_option format.width 1000
+#print axioms NativeDelzantVertexCone.actualRows_eq_of_same_facet
+#print axioms NativeDelzantVertexCone.actual_delzant_hull_distinct_primitive_facets

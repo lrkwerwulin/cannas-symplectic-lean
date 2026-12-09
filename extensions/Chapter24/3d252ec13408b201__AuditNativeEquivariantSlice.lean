@@ -1,0 +1,34 @@
+import CannasHarness.CodexAIGCChapter24NativeInvariantLocalSlice
+
+open CannasHarness.Smooth.Ch24FiniteSlice
+
+#print axioms CannasHarness.Smooth.Ch23MomentImage.momentLinear
+#print axioms CannasHarness.Smooth.Ch24FiniteStabilizer.stabilizer_finite_of_moment_regular
+#print axioms CannasHarness.Smooth.Ch24FiniteStabilizer.momentValue_preserved_comm
+#print axioms stabilizerTangent_mul
+#print axioms momentRegular_exists_stabilizerInvariant_tangentSlice
+#print axioms reynoldsRetraction_invariant
+#print axioms exists_nativeAmbientSliceProjection
+#print axioms NativeFiniteEquivariantChart
+#print axioms exists_nativeAveragePartialHomeomorph
+#print axioms exists_nativeFiniteEquivariantChart
+#print axioms NativeInvariantLocalSlice
+#print axioms exists_nativeInvariantLocalSlice_of_projection
+#print axioms momentCutKernel_eq_image_of_transverse
+#print axioms momentRegular_exists_nonlinearInvariantSlice
+#print axioms momentCutKernel
+#print axioms NativeFiniteEquivariantChart.inverse_derivative_at_zero
+#print axioms nativeMomentCut_inChart_derivative
+#print axioms exists_nativeMomentCutChart
+#print axioms squareSmoothPatch_of_equiv_derivative
+#print axioms centeredNativeChart
+#print axioms centeredNativeChart_smooth
+#print axioms centeredNativeChart_derivative
+#print axioms nativeStabilizerAverage
+#print axioms nativeStabilizerChartDomain
+#print axioms nativeStabilizerChartDomain_open
+#print axioms nativeStabilizerChartDomain_contains
+#print axioms nativeStabilizerAverage_smooth
+#print axioms nativeStabilizerAverage_base
+#print axioms nativeStabilizerAverage_derivative
+#print axioms nativeStabilizerAverage_equivariant

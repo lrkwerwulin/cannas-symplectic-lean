@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27SkewRangeSymplectic
+#print axioms CannasHarness.Smooth.Ch27SkewRangeSymplectic.normal_range_pairing_nondegenerate

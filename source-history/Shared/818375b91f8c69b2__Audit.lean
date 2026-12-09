@@ -1,0 +1,4 @@
+import CannasHarness.NativeScalarConeMin
+#print axioms CannasHarness.NativeScalarConeMin.localMinimum_iff_nonnegative_on_cone
+#print axioms CannasHarness.NativeScalarConeMin.nonnegative_on_finiteWeightCone_iff
+#print axioms CannasHarness.NativeScalarConeMin.localMinimum_iff_signed_chart_weights

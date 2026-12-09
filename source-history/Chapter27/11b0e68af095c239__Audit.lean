@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27NativeMomentOrbitAndContraction
+#print axioms CannasHarness.Smooth.Ch27NativeMomentOrbitAndContraction.preferredOrbit_hasDerivAt_zero
+#print axioms CannasHarness.Smooth.Ch27NativeMomentOrbitAndContraction.coordinateContraction_germ

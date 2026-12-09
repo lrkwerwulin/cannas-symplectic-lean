@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27LipschitzActionHomeomorph
+#print axioms CannasHarness.Smooth.Ch27LipschitzActionHomeomorph.exists_actionChart

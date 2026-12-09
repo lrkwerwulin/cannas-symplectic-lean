@@ -1,0 +1,9 @@
+import CannasHarness.NativeHessianMinimum
+
+#print axioms CannasHarness.NativeHessianMinimum.localMin_hessian_nonnegative
+#print axioms CannasHarness.NativeHessianMinimum.isClosed_minLocus_of_hessian_detection
+#print axioms CannasHarness.NativeHessianMinimum.isClosed_level_minLocus_of_hessian_detection
+#print axioms CannasHarness.NativeHessianMinimum.eventually_not_localMin_chart
+#print axioms CannasHarness.NativeHessianMinimum.localMin_chart_iff
+#print axioms CannasHarness.NativeHessianMinimum.closed_localMin_of_native_charts
+#print axioms CannasHarness.NativeHessianMinimum.global_min_of_native_hessian_detection

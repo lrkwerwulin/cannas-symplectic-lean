@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27CommonComponentBand
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.common_band_components_on_test_heights

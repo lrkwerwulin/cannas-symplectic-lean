@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27ComponentSideWindows
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.chartGroupOnLevel_open
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.ball_inter_heightSide_subset_signedBand
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.actual_component_side_window

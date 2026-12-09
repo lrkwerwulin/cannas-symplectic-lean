@@ -1,0 +1,3 @@
+import CannasHarness.NativeBochnerCanonicalTangent
+#print axioms CannasHarness.NativeDelzant.actualFixedPointTangentMonoidHom
+#print axioms CannasHarness.NativeDelzant.canonicalBochnerChart

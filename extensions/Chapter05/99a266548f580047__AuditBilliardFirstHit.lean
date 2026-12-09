@@ -1,0 +1,43 @@
+import CannasHarness.CodexAIGCChapter05BilliardFirstReturn
+
+open CannasHarness.Smooth.Ch05Billiard
+
+#print axioms chosenChord_is_firstHit
+#print axioms transverseChord_lifted_phaseMap
+#print axioms specularReflect_normal
+#print axioms specularReflect_norm
+#print axioms incomingSpeed_eq_reflected_tangential
+#print axioms chordComponent_abs_lt_one
+#print axioms det_product_eq_gram
+#print axioms OrientedUnitBoundaryLift
+#print axioms OrientedUnitBoundaryLift.tangent_ne_zero
+#print axioms OrientedUnitBoundaryLift.chord_normal_signs
+#print axioms BilliardImpact
+#print axioms BilliardImpact.same_time_and_point
+#print axioms BilliardImpact.reflected_eq_strict_inward_branch
+#print axioms orientedBoundary_markedChord_firstReturn
+#print axioms orientedBoundary_exists_firstReturn
+#print axioms orientedBoundary_firstReturn_locally_preserves_area
+#print axioms outwardDetNormal
+#print axioms outwardDetNormal_apply
+#print axioms exists_pos_outwardDetNormal
+#print axioms HasOutwardBoundaryChart
+#print axioms hasDerivAt_flightRay_zero
+#print axioms hasDerivAt_boundaryFlight
+#print axioms eventually_flight_negative
+#print axioms eventually_flight_positive
+#print axioms inwardBoundaryFlight_eventually_interior
+#print axioms boundaryChart_supports
+#print axioms boundaryChart_strictChordNormal
+#print axioms flightRay
+#print axioms continuous_flightRay
+#print axioms flightRay_injective
+#print axioms positiveFlight_unique_boundaryHit
+#print axioms leftQuarterTurn
+#print axioms leftQuarterTurn_apply_zero
+#print axioms leftQuarterTurn_apply_one
+#print axioms inwardUnitVelocity
+#print axioms plane_inner_coords
+#print axioms inwardUnitVelocity_spec
+#print axioms eq_of_tangential_normal_eq
+#print axioms inwardUnitVelocity_unique

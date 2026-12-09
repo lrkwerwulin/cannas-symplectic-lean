@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter10ContactDarbouxWholeManifold
+#print axioms CannasHarness.Smooth.Ch10ContactDarbouxWholeManifold.chartContactForm_isSmoothOn
+#print axioms CannasHarness.Smooth.Ch10ContactDarbouxWholeManifold.contactDarbouxGeneral_proved

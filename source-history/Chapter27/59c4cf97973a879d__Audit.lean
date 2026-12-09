@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27CompactParameterIntegral
+#print axioms CannasHarness.Smooth.Ch27CompactParameterIntegral.compactParameterDerivative_bound
+#print axioms CannasHarness.Smooth.Ch27CompactParameterIntegral.hasFDerivAt_intervalIntegral_of_joint

@@ -1,0 +1,2 @@
+import CannasHarness.CannasSix.Ch18.ChosenFlowAmbientJointSmooth
+#print axioms CannasHarness.Smooth.Ch18ChosenFlowAmbient.chosenCompleteFlow_contMDiffAt_zero

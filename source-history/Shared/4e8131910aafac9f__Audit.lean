@@ -1,0 +1,7 @@
+import CannasHarness.NativeCompactTangentAverage
+#print axioms CannasHarness.NativeDelzant.averagedInner_symm
+#print axioms CannasHarness.NativeDelzant.averagedInner_add_left
+#print axioms CannasHarness.NativeDelzant.averagedInner_smul_left
+#print axioms CannasHarness.NativeDelzant.averagedInner_pos
+#print axioms CannasHarness.NativeDelzant.averagedInner_invariant
+#print axioms CannasHarness.NativeDelzant.averagedInnerForm_apply

@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27AverageLipschitz
+#print axioms CannasHarness.Smooth.Ch27AverageLipschitz.segment_norm_contract
+#print axioms CannasHarness.Smooth.Ch27AverageLipschitz.normalAverage_norm_sub_le

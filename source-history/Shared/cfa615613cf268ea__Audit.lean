@@ -1,0 +1,2 @@
+import CannasHarness.PartialKernelProduct
+#print axioms CannasHarness.Chapter27PartialKernelProduct.kernel_equiv_tangent_prod

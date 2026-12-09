@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27QuadraticHeightDomain
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.modelHeightDomain
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.boxSlice_heightDomain
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.boxSlice_pathConnected_on_heightDomain

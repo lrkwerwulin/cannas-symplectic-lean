@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27EigenbasisParity
+#print axioms CannasHarness.Chapter27EigenbasisParity.eigenvalue_even_multiplicity
+#print axioms CannasHarness.Chapter27EigenbasisParity.eigenbasis_even_signed_counts

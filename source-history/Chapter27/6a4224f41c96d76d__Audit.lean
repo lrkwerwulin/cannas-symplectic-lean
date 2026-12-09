@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27CompactLevelBand
+#print axioms CannasHarness.Chapter27CompactLevelBand.compactSlab_shrink_into_open
+#print axioms CannasHarness.Chapter27CompactLevelBand.compact_diff_component_of_finite
+#print axioms CannasHarness.Chapter27CompactLevelBand.compactSlab_isolate_level_component

@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27MomentHessianParity
+#print axioms CannasHarness.Smooth.Ch27MomentHessianParity.actualMomentHessian_even_signed_spectral_dimensions

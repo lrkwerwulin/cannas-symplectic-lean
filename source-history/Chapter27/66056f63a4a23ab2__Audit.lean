@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27MomentSaturatedLevelBand
+#print axioms CannasHarness.Smooth.Ch27MomentSaturatedLevelBand.actualMomentComponent_compactSlab_open_saturated_band

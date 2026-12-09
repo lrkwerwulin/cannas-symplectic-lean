@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27CriticalHamiltonianSignedData
+#print axioms CannasHarness.Smooth.Ch27CriticalHamiltonianSignedData.continuous_signed_data_of_hamiltonian_hessian

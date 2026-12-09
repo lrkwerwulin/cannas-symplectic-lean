@@ -1,0 +1,5 @@
+import CannasHarness.ClosedAddGroupQuotient
+set_option format.width 2000
+#print axioms CannasHarness.ClosedAddGroupQuotient.linePart
+#print axioms CannasHarness.ClosedAddGroupQuotient.linePart_le
+#print axioms CannasHarness.ClosedAddGroupQuotient.discrete_quotient_linePart

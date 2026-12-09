@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27AnchoredAveragedChart
+#print axioms CannasHarness.Smooth.Ch27AnchoredAveragedChart.exists_anchored_averaged_chart

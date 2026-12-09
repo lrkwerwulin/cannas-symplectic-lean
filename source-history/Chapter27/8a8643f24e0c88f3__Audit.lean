@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27QuadraticZeroSlice
+#print axioms CannasHarness.Chapter27QuadraticZeroSlice.zeroSlice
+#print axioms CannasHarness.Chapter27QuadraticZeroSlice.zeroSlice_starConvex
+#print axioms CannasHarness.Chapter27QuadraticZeroSlice.zeroSlice_isPathConnected

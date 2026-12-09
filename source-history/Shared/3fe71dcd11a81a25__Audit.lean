@@ -1,0 +1,6 @@
+import CannasHarness.NativeFaithfulWeightRank
+#print axioms CannasHarness.NativeDelzant.realWeightMap_apply
+#print axioms CannasHarness.NativeDelzant.realUnitTorus_all_smul_eq_zero
+#print axioms CannasHarness.NativeDelzant.jointLabels_detect_identity
+#print axioms CannasHarness.NativeDelzant.faithful_weightMap_injective
+#print axioms CannasHarness.NativeDelzant.faithful_weightCount_ge

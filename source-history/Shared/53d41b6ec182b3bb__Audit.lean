@@ -1,0 +1,4 @@
+import CannasHarness.RelativeLevelHomeomorph
+set_option format.width 2000
+#print axioms CannasHarness.Topology.Ch27RelativeLevel.relativeChart
+#print axioms CannasHarness.Topology.Ch27RelativeLevel.composedLevelChart

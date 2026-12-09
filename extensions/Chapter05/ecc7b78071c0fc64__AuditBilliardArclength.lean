@@ -1,0 +1,39 @@
+import CannasHarness.CodexAIGCChapter05BilliardArcBoundary
+
+open CannasHarness.Smooth.Ch05Billiard
+
+#print axioms PeriodicUnitBoundary
+#print axioms HasOutwardBoundaryChart
+#print axioms coe_addCircle_eq_iff_zsmul
+#print axioms orientedBoundary_exists_firstReturn
+#print axioms RegularPeriodicBoundary
+#print axioms arcBoundaryCurve
+#print axioms arcBoundaryCurve_clock
+#print axioms arcBoundaryCurve_zero
+#print axioms arcBoundaryCurve_smooth
+#print axioms arcBoundaryCurve_hasDerivAt
+#print axioms arcBoundaryCurve_deriv_eq
+#print axioms arcBoundaryCurve_unitSpeed
+#print axioms arcBoundaryCurve_periodic
+#print axioms arcBoundaryCurve_range
+#print axioms arcBoundaryCurve_injectiveModulo
+#print axioms outwardDetNormal_smul_tangent
+#print axioms HasOutwardBoundaryChart.of_tangent_pos_smul
+#print axioms regularBoundary_to_periodicUnitBoundary
+#print axioms arclengthOrderIso_symm_smooth
+#print axioms arclengthOrderIso_symm_hasDerivAt
+#print axioms arclengthDiffeomorph
+#print axioms arclengthDiffeomorph_apply
+#print axioms arclengthDiffeomorph_symm_add_zsmul
+#print axioms arclengthOrderIso_preserves_period_classes
+#print axioms arclengthClock
+#print axioms arclengthClock_zero
+#print axioms hasDerivAt_arclengthClock
+#print axioms arclengthClock_smooth
+#print axioms arclengthClock_strictMono
+#print axioms periodic_deriv_of_periodic
+#print axioms arclengthClock_add_zsmul
+#print axioms arclengthClock_length_pos
+#print axioms arclengthClock_surjective
+#print axioms arclengthOrderIso
+#print axioms arclengthOrderIso_apply

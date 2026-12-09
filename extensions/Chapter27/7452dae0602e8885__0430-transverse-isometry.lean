@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27TransverseHessianIsometry
+#print axioms CannasHarness.Smooth.Ch27TransverseHessianIsometry.exists_normalHessian_complement_equiv

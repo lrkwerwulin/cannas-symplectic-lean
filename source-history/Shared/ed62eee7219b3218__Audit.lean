@@ -1,0 +1,2 @@
+import CannasHarness.NativeDelzantReindexSymplectic
+#print axioms CannasHarness.Delzant.nativeReindex_quotient_isSymplectomorphism

@@ -1,0 +1,2 @@
+import CannasHarness.Chapter04GlobalSignedDistance
+#print axioms CannasHarness.Smooth.Ch04GlobalSignedDistance.actualDistance_signed_partials_of_realizer

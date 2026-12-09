@@ -1,0 +1,3 @@
+import CannasHarness.LocallyConstantCriticalValues
+#print axioms CannasHarness.LocallyConstantCriticalValues.finite_image_of_local_constancy
+#print axioms CannasHarness.LocallyConstantCriticalValues.dense_compl_from_compact_critical_loci

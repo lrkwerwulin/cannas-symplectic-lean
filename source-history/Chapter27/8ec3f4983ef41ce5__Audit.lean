@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27LocalCongruenceIsUnit
+#print axioms CannasHarness.Smooth.Ch27LocalCongruenceIsUnit.exists_local_unit_congruence

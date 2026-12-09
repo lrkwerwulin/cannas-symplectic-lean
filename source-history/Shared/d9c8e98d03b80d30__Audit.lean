@@ -1,0 +1,3 @@
+import CannasHarness.ConnectedIntervalPreimage
+#print axioms CannasHarness.ConnectedIntervalPreimage.preconnected_preimage_of_connected_fibers
+#print axioms CannasHarness.ConnectedIntervalPreimage.compact_preconnected_preimage_Icc

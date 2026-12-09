@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27AnchoredFiniteChart
+#print axioms CannasHarness.Smooth.Ch27AnchoredFiniteChart.exists_anchored_finite_chart

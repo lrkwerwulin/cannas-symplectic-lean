@@ -1,0 +1,7 @@
+import CannasHarness.CannasSix.Ch18.PointwiseCompleteArnoldLiouvilleRefuted
+#print axioms CannasHarness.Smooth.Ch18PointwiseComplete.axisTrajectory_isIntegralCurve
+#print axioms CannasHarness.Smooth.Ch18PointwiseComplete.origin_complete_all
+#print axioms CannasHarness.Smooth.Ch18PointwiseComplete.incompletePoint_in_origin_component
+#print axioms CannasHarness.Smooth.Ch18PointwiseComplete.incompletePoint_not_complete
+#print axioms CannasHarness.Smooth.Ch18PointwiseComplete.component_not_linearFlowCoordinates
+#print axioms CannasHarness.Smooth.Ch18PointwiseComplete.original_arnoldLiouvilleStatement_false

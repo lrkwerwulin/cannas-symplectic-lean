@@ -1,0 +1,8 @@
+import CannasHarness.Ch22KKSIntrinsicOrbitPairing
+#print axioms CannasHarness.Smooth.Ch22KKSIntrinsicOrbitPairing.adjoint_mfderiv_at_unit
+#print axioms CannasHarness.Smooth.Ch22KKSIntrinsicOrbitPairing.coadjoint_mfderiv_at_unit
+#print axioms CannasHarness.Smooth.Ch22KKSIntrinsicOrbitPairing.embedded_rightGenerator_pairing
+#print axioms CannasHarness.Smooth.Ch22KKSIntrinsicOrbitPairing.intrinsicGenerator
+#print axioms CannasHarness.Smooth.Ch22KKSIntrinsicOrbitPairing.intrinsicGenerator_at_lift
+#print axioms CannasHarness.Smooth.Ch22KKSIntrinsicOrbitPairing.intrinsicGenerator_surjective
+#print axioms CannasHarness.Smooth.Ch22KKSIntrinsicOrbitPairing.intrinsicGenerator_pairing

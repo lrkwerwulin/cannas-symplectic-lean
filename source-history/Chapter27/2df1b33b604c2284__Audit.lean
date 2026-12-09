@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27HessianFactorMatrix
+#print axioms CannasHarness.Smooth.Ch27HessianFactorMatrix.matrix_factor_of_pairing_identity

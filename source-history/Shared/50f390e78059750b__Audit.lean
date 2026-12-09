@@ -1,0 +1,3 @@
+import CannasHarness.NativeTorusLatticeCharacters
+#print axioms CannasHarness.NativeDelzant.unitTorus_character_integerWeights
+#print axioms CannasHarness.NativeDelzant.torusFixedPointRepresentation_integerWeights

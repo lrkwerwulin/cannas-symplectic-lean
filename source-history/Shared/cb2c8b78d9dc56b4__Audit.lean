@@ -1,0 +1,2 @@
+import CannasHarness.ActualPartialLevelRadical
+#print axioms CannasHarness.Smooth.Ch27ActualPartialLevelRadical.actual_regular_partial_moment_restricted_radical

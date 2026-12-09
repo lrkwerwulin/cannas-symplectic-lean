@@ -1,0 +1,5 @@
+import CannasHarness.NativeHaarC1Neighborhood
+
+#print axioms CannasHarness.NativeHaarC1Neighborhood.continuousOn_average
+#print axioms CannasHarness.NativeHaarC1Neighborhood.contDiffOn_average
+#print axioms CannasHarness.NativeHaarC1Neighborhood.weighted_contDiffOn_of_local_charts

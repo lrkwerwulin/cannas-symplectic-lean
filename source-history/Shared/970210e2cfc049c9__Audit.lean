@@ -1,0 +1,3 @@
+import CannasHarness.NativeBochnerCoordinateGerm
+#print axioms CannasHarness.NativeDelzant.compactChartAverage_hasStrictFDerivAt
+#print axioms CannasHarness.NativeDelzant.compactChartAverage_local_linearization

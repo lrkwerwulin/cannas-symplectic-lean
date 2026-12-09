@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27LocalChartDerivativeEquiv
+#print axioms CannasHarness.Smooth.Ch27LocalChartDerivativeEquiv.actualChartTransition_derivativeEquiv

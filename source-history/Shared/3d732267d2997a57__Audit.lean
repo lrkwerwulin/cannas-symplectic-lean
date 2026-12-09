@@ -1,0 +1,10 @@
+import CannasHarness.BookPolarManifoldCharts
+
+#print axioms CannasHarness.Smooth.BookPolarManifoldCharts.inverseChartHilbert_apply
+#print axioms CannasHarness.Smooth.BookPolarManifoldCharts.chartMetricBilin_pair
+#print axioms CannasHarness.Smooth.BookPolarManifoldCharts.chartSymplBilin_pair
+#print axioms CannasHarness.Smooth.BookPolarManifoldCharts.chartG_positive
+#print axioms CannasHarness.Smooth.BookPolarManifoldCharts.chartW_skew_and_injective
+#print axioms CannasHarness.Smooth.BookPolarManifoldCharts.chartW_smooth
+#print axioms CannasHarness.Smooth.BookPolarManifoldCharts.chartG_smooth
+#print axioms CannasHarness.Smooth.BookPolarManifoldCharts.chartPolar_smooth

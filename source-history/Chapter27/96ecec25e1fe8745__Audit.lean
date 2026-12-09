@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27GramHessianParity
+#print axioms CannasHarness.Chapter27GramHessianParity.exists_gram_hessian_even_spectral

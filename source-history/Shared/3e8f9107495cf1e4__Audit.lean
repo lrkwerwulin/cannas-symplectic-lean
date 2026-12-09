@@ -1,0 +1,6 @@
+import CannasHarness.NativeTorusFace
+open CannasHarness.NativeDelzant
+#print axioms CannasHarness.NativeDelzant.standardMomentOrthant_eq_zero_iff
+#print axioms CannasHarness.NativeDelzant.coordinateRotation_eq_iff_visiblePhase
+#print axioms CannasHarness.NativeDelzant.coordinateRotation_eq_iff_positiveMoment
+#print axioms CannasHarness.NativeDelzant.coordinateRotation_free_iff

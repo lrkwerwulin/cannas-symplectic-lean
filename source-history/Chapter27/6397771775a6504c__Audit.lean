@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27RestrictedSkewDet
+#print axioms CannasHarness.Smooth.Ch27RestrictedSkewDet.det_pos_restriction_to_skew_image

@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27SignedHeightInterval
+
+#print axioms CannasHarness.Chapter27SignedHeightInterval.signedHeightInterval
+#print axioms CannasHarness.Chapter27SignedHeightInterval.signedHeight_image_ball_and_section

@@ -1,0 +1,8 @@
+import CannasHarness.NativeActionAngleDifferential
+#print axioms CannasHarness.NativeDelzant.positiveLift_isOpen
+#print axioms CannasHarness.NativeDelzant.actionAngleLift_differentiableAt
+#print axioms CannasHarness.NativeDelzant.actionAngleLift_fderiv_apply
+#print axioms CannasHarness.NativeDelzant.standardOmega_fderiv_actionAngle
+#print axioms CannasHarness.NativeDelzant.periodOnePhase_int_shift
+#print axioms CannasHarness.NativeDelzant.actionAngleLift_int_shift
+#print axioms CannasHarness.NativeDelzant.actionAngleLift_fderiv_int_shift

@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27CompactBandExhaustion
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.compact_band_exhaustion

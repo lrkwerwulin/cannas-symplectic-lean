@@ -1,0 +1,2 @@
+import CannasHarness.CannasSix.Ch18.RawSmoothManifoldFlowGerm
+#print axioms CannasHarness.Smooth.Ch18RawLocalGerm.exists_localFlowGerm

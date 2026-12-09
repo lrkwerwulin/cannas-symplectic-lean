@@ -1,0 +1,8 @@
+import CannasHarness.NativeActionAngle
+#print axioms CannasHarness.NativeDelzant.momentRadius_line
+#print axioms CannasHarness.NativeDelzant.periodOnePhase_line
+#print axioms CannasHarness.NativeDelzant.actionAnglePoint_line
+#print axioms CannasHarness.NativeDelzant.coordinateOmega_actionAngle
+#print axioms CannasHarness.NativeDelzant.actionAnglePoint_eq_freeUnchart
+#print axioms CannasHarness.NativeDelzant.standardActionAngle_line
+#print axioms CannasHarness.NativeDelzant.standardOmega_actionAngle

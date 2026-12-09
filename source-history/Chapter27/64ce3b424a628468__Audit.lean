@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27FlatFiberInput
+#print axioms CannasHarness.Smooth.Ch27FlatFiberInput.FlatHeightSide
+#print axioms CannasHarness.Smooth.Ch27FlatFiberInput.SignedHessianSide
+#print axioms CannasHarness.Smooth.Ch27FlatFiberInput.CriticalCoordinateData

@@ -1,0 +1,5 @@
+import CannasHarness.NativeRegularPointDensity
+set_option format.width 2000
+#print axioms CannasHarness.Smooth.Ch27NativeRegularPointDensity.integralDirection_rat_time_pow_eq_one
+#print axioms CannasHarness.Smooth.Ch27NativeRegularPointDensity.exists_moving_integral_rat_time
+#print axioms CannasHarness.Smooth.Ch27NativeRegularPointDensity.actualMomentMap_dense_regularPoints

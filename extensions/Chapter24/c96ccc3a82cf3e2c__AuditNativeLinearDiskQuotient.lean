@@ -1,0 +1,40 @@
+import CannasHarness.CodexAIGCChapter24NativeLinearDiskQuotientChart
+import CannasHarness.CodexAIGCChapter24NativeRegularLevelQuotientChart
+set_option autoImplicit false
+open CannasHarness.Smooth.Ch23MomentImage
+open CannasHarness.Smooth.Ch24FiniteStabilizer
+open CannasHarness.Smooth.Ch24FiniteSlice
+#print axioms reynoldsEquivariantRetraction
+#print axioms reynoldsEquivariantRetraction_apply
+#print axioms reynoldsEquivariantRetraction_equivariant
+#print axioms reynoldsEquivariantRetraction_is_retraction
+#print axioms momentCutTangent
+#print axioms momentCutTangent_coe
+#print axioms momentCutTangent_one
+#print axioms momentCutTangent_mul
+#print axioms exists_nativeEquivariantCutRetraction
+#print axioms finiteAveragedInner
+#print axioms finiteAveragedInner_apply
+#print axioms finiteAveragedInner_symm
+#print axioms finiteAveragedInner_invariant
+#print axioms finiteAveragedInner_self
+#print axioms continuous_finiteAveragedInner_self
+#print axioms finiteAveragedInner_bound
+#print axioms finiteAveragedInner_pos
+#print axioms exists_finiteAveragedDisk
+#print axioms bijective_prod_of_surjective_retraction
+#print axioms exists_nativeEquivariantMomentCutChart
+#print axioms nativeModelDiskAction
+#print axioms nativeDiskFaceHomeomorph
+#print axioms nativeDiskFaceHomeomorph_apply_val
+#print axioms nativeDiskFaceHomeomorph_symm_apply_val
+#print axioms nativeDiskFace_smooth
+#print axioms equivariantOrbitQuotientHomeomorph
+#print axioms equivariantOrbitQuotientHomeomorph_mk
+#print axioms momentRegular_exists_linearDiskQuotientChart
+#print axioms stabilizer_finite_of_moment_regular
+#print axioms exists_nativeFiniteEquivariantChart
+#print axioms momentRegular_exists_stabilizerInvariant_tangentSlice
+#print axioms exists_nativeIdentifyingGaugeSlice_of_projection
+#print axioms exists_nativeLocalGaugeCorrection
+#print axioms momentRegular_exists_nativeSliceQuotientChart

@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27CriticalSlicePullback
+#print axioms CannasHarness.Smooth.Ch27CriticalSlicePullback.eventually_critical_comp_zero_slice

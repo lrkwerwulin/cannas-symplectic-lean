@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27CompactBandActualComponents
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.compact_band_group_slice_eq_component

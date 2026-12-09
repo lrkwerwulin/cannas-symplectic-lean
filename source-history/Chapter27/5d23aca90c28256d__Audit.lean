@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27CriticalHeightGerm
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.sideAbsent_not_sidePresent
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.sidePresent_of_refined_chart_basis
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.overlap_has_slices_of_sidePresent

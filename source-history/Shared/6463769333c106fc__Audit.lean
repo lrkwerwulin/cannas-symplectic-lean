@@ -1,0 +1,4 @@
+import NativeDHCompactNormalizedManifoldCollar
+set_option format.width 1000
+#print axioms NativeDHCompactNormalizedManifoldCollar.exists_normalizedLocalFlow_of_compact_field
+#print axioms NativeDHCompactNormalizedManifoldCollar.exists_compact_normalized_ambient_collar

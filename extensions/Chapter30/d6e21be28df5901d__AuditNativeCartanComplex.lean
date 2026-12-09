@@ -1,0 +1,49 @@
+import CannasHarness.CodexAIGCChapter30NativeCartanComplexPrincipal
+
+open CannasHarness.Smooth.Ch30CartanPrincipal
+
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.NativeGradeRetract
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.NativeGradeRetract
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.NativeGradeRetract
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.baseChange_maps_submodule
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.baseChange_DDgree
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.baseChange_square_zero
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.NativeGradeRetract
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.nativeRealCartanRetraction
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.nativeRealCartanRetraction_inc
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.complexPolynomialFormEquiv
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.complexPolynomialFormEquiv_tmul
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.complexPolynomialXL
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.actualComplexCartanTensorD
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.actualComplexCartanTensorD_tmul
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.actualComplexCartanCoeffD
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.complexPolynomialFormEquiv_chain
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.complexCartanBaseChangeEquiv
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.realPolynomialCartanD
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.complexCartan_finsuppRight_chain
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.complexCartanBaseChange_chain
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.complexCartanBaseChange_mono
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.complexTensorGrade
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.complexTensorGrade_monomial_mem
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.complexTensorGrade_eq_baseChange
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.complexTensorGrade_baseChange_iff
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.complexified_formDegree_span
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.complexCartanTensor_square_zero
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.actualComplexCartanTensor_raises
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.complexCartanIncl
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.complexCartanIncl_chain
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.complexCartanIncl_grade
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.complexCartanRetraction
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.complexCartanCohomEquiv
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.complexCartanCohomEquiv_mk
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.NativeBookCartan
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.nativeBookCartanD
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.nativeBookCartanGrade
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.nativeBookCartanD_square_zero
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.nativeBookCartanD_grade
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.nativeComplexBaseGrade
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.nativeComplexBaseD
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.nativeBookComplexCartanCohomEquiv
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.nativeBookComplexCartanIncl
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.nativeBookComplexCartanIncl_tmul
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.nativeBookComplexCartanCohomEquiv_mk

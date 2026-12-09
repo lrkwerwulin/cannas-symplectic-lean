@@ -1,0 +1,13 @@
+import CannasHarness.NativeActionAnglePeriodic
+
+#print axioms CannasHarness.NativeDelzant.phaseWindow
+#print axioms CannasHarness.NativeDelzant.angleWindow
+#print axioms CannasHarness.NativeDelzant.angleWindow_apply
+#print axioms CannasHarness.NativeDelzant.angleWindow_source
+#print axioms CannasHarness.NativeDelzant.angleWindow_center_source
+#print axioms CannasHarness.NativeDelzant.angleWindow_targets_cover
+#print axioms CannasHarness.NativeDelzant.phaseWindow_transition_eventually_translate
+#print axioms CannasHarness.NativeDelzant.phaseWindow_transition_contDiffAt
+#print axioms CannasHarness.NativeDelzant.angleWindow_transition_contDiffAt
+#print axioms CannasHarness.NativeDelzant.momentAngleWindow_transition_contDiffAt
+#print axioms CannasHarness.NativeDelzant.actionAngleLift_eq_periodicUnchart

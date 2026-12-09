@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27CenteredHeight
+#print axioms CannasHarness.Smooth.Ch27CenteredHeight.exists_anchored_center_height_chart

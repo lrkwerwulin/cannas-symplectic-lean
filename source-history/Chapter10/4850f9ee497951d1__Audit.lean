@@ -1,0 +1,7 @@
+import CannasHarness.CodexAIGCChapter10GrayFlowCoordinate
+
+#print axioms CannasHarness.Smooth.Ch10GrayFlowCoordinate.flowPoint_contMDiffAt
+#print axioms CannasHarness.Smooth.Ch10GrayFlowCoordinate.flowCoordinate_contDiffAt
+#print axioms CannasHarness.Smooth.Ch10GrayFlowCoordinate.flowCoordinate_dt
+#print axioms CannasHarness.Smooth.Ch10GrayFlowCoordinate.flowCoordinate_dx
+#print axioms CannasHarness.Smooth.Ch10GrayFlowCoordinate.flowCoordinate_eval₁

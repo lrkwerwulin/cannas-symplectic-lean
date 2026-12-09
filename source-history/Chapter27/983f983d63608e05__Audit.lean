@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27MomentFlatCombined
+#print axioms CannasHarness.Smooth.Ch27MomentFlatCombined.actualMomentCriticalLocus_flatChart_normalHessian

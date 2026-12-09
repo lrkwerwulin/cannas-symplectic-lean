@@ -1,0 +1,3 @@
+import CannasHarness.CannasSix.Ch18.ChosenFlowLocalUniquenessContinuity
+#print axioms CannasHarness.Smooth.Ch18ChosenLocalUniqueness.localFlowGerm_eq_completeCurve
+#print axioms CannasHarness.Smooth.Ch18ChosenLocalUniqueness.completeCurveFamily_locally_jointly_continuous_near_zero

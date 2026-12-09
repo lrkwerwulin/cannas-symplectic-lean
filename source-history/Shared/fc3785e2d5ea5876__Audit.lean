@@ -1,0 +1,2 @@
+import CannasHarness.NativeFixedPointInvariantInner
+#print axioms CannasHarness.NativeDelzant.torusFixedPointRepresentation_invariant_inner

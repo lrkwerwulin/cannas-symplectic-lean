@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27SmoothNormalCongruence
+#print axioms CannasHarness.Chapter27SmoothNormalCongruence.smooth_local_congruence

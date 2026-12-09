@@ -1,0 +1,7 @@
+import CannasHarness.NativeSingularActionAngle
+#print axioms CannasHarness.NativeDelzant.faceCoordinateHomeomorph
+#print axioms CannasHarness.NativeDelzant.singularActionAngleChart_covers_basepoint
+#print axioms CannasHarness.NativeDelzant.singularActionAngleChart_smooth
+#print axioms CannasHarness.NativeDelzant.singularActionAngleChart_moment
+#print axioms CannasHarness.NativeDelzant.faceReadout_omega
+#print axioms CannasHarness.NativeDelzant.singularActionAngleChart_inverse_pairing

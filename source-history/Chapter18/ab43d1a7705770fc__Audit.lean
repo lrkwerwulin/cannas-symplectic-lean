@@ -1,0 +1,2 @@
+import CannasHarness.CannasSix.Ch18.ImmersedLevelSmoothReflection
+#print axioms CannasHarness.Smooth.Ch18ImmersedLevel.contMDiffAt_subtype_of_ambient_immersion

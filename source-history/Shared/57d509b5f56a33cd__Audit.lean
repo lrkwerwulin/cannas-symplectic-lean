@@ -1,0 +1,6 @@
+import CannasHarness.NativeDelzantReindexSmooth
+#print axioms CannasHarness.Delzant.nativeReindex_halfspace
+#print axioms CannasHarness.Delzant.nativeReindex_vertexData
+#print axioms CannasHarness.Delzant.nativeReindex_vertexChart_target
+#print axioms CannasHarness.Delzant.nativeReindex_vertexChart_inverse
+#print axioms CannasHarness.Delzant.nativeReindex_quotient_diffeomorph

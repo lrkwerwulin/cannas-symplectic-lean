@@ -1,0 +1,3 @@
+import CannasHarness.NativeMomentConvexity
+set_option format.width 2000
+#print axioms CannasHarness.Smooth.Ch27NativeMomentConvexity.actualMomentMap_convex_range_succ_infinitesimal

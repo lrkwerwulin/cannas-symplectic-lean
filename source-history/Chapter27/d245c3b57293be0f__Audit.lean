@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27NondegenerateDiagonal
+#print axioms CannasHarness.Smooth.Ch27NondegenerateDiagonal.exists_diagonal_of_separating_symmetric

@@ -1,0 +1,5 @@
+import CannasHarness.CodexAIGCChapter27QuadraticSliceRanks
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.positiveSide_empty_of_subsingleton
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.negativeSide_empty_of_subsingleton
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.positiveSide_pathConnected_of_rank
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.negativeSide_pathConnected_of_rank

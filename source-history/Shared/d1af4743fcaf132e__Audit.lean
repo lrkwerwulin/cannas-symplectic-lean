@@ -1,0 +1,3 @@
+import CannasHarness.EveryPartialHeightBox
+set_option format.width 2000
+#print axioms CannasHarness.Smooth.Ch27EveryPartialHeightBox.every_point_has_partial_height_box

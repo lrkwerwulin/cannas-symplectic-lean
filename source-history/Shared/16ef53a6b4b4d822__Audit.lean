@@ -1,0 +1,2 @@
+import CannasHarness.NativeFacetListEquivalence
+#print axioms CannasHarness.Delzant.nativeAbstractDelzant_facetLists_equiv

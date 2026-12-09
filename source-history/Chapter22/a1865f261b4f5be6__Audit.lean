@@ -1,0 +1,3 @@
+import CannasHarness.Ch22CompactCoadjointKKS
+#print axioms CannasHarness.Smooth.Ch22CompactCoadjointKKS.coadjoint_continuousDual_matches_linearDual
+#print axioms CannasHarness.Smooth.Ch22CompactCoadjointKKS.compact_coadjoint_native_kks

@@ -1,0 +1,4 @@
+import CannasHarness.NativeAbstractPolytopeCone
+#print axioms CannasHarness.Delzant.nativePolytopeTangentDirections
+#print axioms CannasHarness.Delzant.nativePolytopeTangentDirections_iff_nonneg_sum
+#print axioms CannasHarness.Delzant.nativePolytopeTangentDirections_supporting_iff

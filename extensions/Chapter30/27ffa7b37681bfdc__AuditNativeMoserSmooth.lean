@@ -1,0 +1,18 @@
+import CannasHarness.CodexAIGCChapter30NativeMoserSmooth
+
+open CannasHarness.Smooth.Ch30CartanPrincipal
+
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserContinuousContraction
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserContinuousContraction_apply
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserTensorInverse
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserTensorInverse_equation
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserTensorInverse_eq_solve
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserTensorInverse_contDiffWithinAt
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserRegularDomain
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserJointSection
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserRegularDomain_isOpen
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserJointSection_contMDiffOn
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserJointSection_contMDiffAt
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserJointSection_contMDiffOn
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserJointSection_eq_pointwise
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserJointSection_contMDiffOn_interval

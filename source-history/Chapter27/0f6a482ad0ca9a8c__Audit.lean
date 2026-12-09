@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27CriticalSliceGermNative
+#print axioms CannasHarness.Smooth.Ch27CriticalSliceGermNative.eventual_fderiv_zero_of_manifold_critical_slice

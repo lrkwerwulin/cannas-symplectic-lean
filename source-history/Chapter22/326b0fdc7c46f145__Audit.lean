@@ -1,0 +1,4 @@
+import CannasHarness.Ch22KKSWrittenMapDerivative
+#print axioms CannasHarness.Smooth.Ch22KKSWrittenMapDerivative.fderivWithin_written_actual_map
+#print axioms CannasHarness.Smooth.Ch22KKSWrittenMapDerivative.chart_backward_forward_apply
+#print axioms CannasHarness.Smooth.Ch22KKSWrittenMapDerivative.chart_forward_backward_apply

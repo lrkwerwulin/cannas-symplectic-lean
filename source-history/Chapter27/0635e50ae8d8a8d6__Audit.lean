@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27MomentQuadratic
+
+#print axioms CannasHarness.Smooth.Ch27MomentQuadratic.actualMomentComponent_quadraticCoordinates

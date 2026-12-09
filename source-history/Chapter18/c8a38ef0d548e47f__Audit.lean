@@ -1,0 +1,2 @@
+import CannasHarness.CannasSix.Ch18.PreservingLocalFlowsCommute
+#print axioms CannasHarness.Smooth.Ch18LocalFlowCommutation.localFlows_commute_of_preserves

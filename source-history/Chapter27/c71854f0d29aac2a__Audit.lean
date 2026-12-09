@@ -1,0 +1,5 @@
+import CannasHarness.CodexAIGCChapter27DualSquarePullback
+#print axioms CannasHarness.Smooth.Ch27DualSquarePullback.formOp
+#print axioms CannasHarness.Smooth.Ch27DualSquarePullback.formOp_center
+#print axioms CannasHarness.Smooth.Ch27DualSquarePullback.formOp_norm_sub_le
+#print axioms CannasHarness.Smooth.Ch27DualSquarePullback.formOp_pullback

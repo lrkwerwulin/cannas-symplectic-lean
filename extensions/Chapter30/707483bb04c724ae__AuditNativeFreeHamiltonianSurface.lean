@@ -1,0 +1,11 @@
+import CannasHarness.CodexAIGCChapter30NativeFreeSurfaceMomentArea
+
+open CannasHarness.Smooth.Ch30CartanPrincipal
+
+#print axioms CannasHarness.Smooth.NativeCartanExcision.circleZPow_kernel_trivial_isUnit
+#print axioms CannasHarness.Smooth.NativeCartanExcision.nativeSurfaceChart_weights_signedOne
+#print axioms CannasHarness.Smooth.NativeCartanExcision.nativeSurfaceHamiltonianScalar
+#print axioms CannasHarness.Smooth.NativeCartanExcision.nativeSurfaceHamiltonianCartan
+#print axioms CannasHarness.Smooth.NativeCartanExcision.nativeSurfaceHamiltonianCartan_closed
+#print axioms CannasHarness.Smooth.NativeCartanExcision.nativeFreeHamiltonianSurface_area
+#print axioms CannasHarness.Smooth.NativeCartanExcision.nativeFreeSymplecticHamiltonianSurface_area

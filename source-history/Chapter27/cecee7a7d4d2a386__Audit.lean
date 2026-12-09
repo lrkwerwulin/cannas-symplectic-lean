@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27FixedOrbitCritical
+#print axioms CannasHarness.Smooth.Ch27FixedOrbitCritical.mfderiv_eq_zero_of_fixed_orbit

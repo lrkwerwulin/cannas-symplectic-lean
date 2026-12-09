@@ -1,0 +1,6 @@
+import CannasHarness.Ch22NativeMaurerChart
+#print axioms CannasHarness.Smooth.Ch22NativeMaurerChart.groupChartLeftFrame
+#print axioms CannasHarness.Smooth.Ch22NativeMaurerChart.groupChartLeftFrame_apply
+#print axioms CannasHarness.Smooth.Ch22NativeMaurerChart.groupChartLeftFrame_contDiffOn
+#print axioms CannasHarness.Smooth.Ch22NativeMaurerChart.groupChartLeftFrame_inv_contDiffOn
+#print axioms CannasHarness.Smooth.Ch22NativeMaurerChart.groupChartLeftFrame_bracket

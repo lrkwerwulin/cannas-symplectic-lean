@@ -1,0 +1,7 @@
+import NativeDelzantVertexRowFacets
+set_option format.width 1000
+#print axioms NativeDelzantVertexCone.vertexRowFace_convex
+#print axioms NativeDelzantVertexCone.vertexRowFace_extreme
+#print axioms NativeDelzantVertexCone.vertexRowFace_vectorSpan_eq_ker
+#print axioms NativeDelzantVertexCone.vertexRowFace_dim
+#print axioms NativeDelzantVertexCone.hull_vectorSpan_eq_top_of_basis_steps

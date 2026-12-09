@@ -1,0 +1,2 @@
+import CannasHarness.Ch22CompactCoadjointGeometry
+#print axioms CannasHarness.Smooth.Ch22CompactCoadjointGeometry.compact_coadjoint_orbit_geometry

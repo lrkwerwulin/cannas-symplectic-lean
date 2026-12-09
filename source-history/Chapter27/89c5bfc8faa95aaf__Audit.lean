@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27DualChosenBranch
+#print axioms CannasHarness.Smooth.Ch27DualChosenBranch.center
+#print axioms CannasHarness.Smooth.Ch27DualChosenBranch.dualBranch
+#print axioms CannasHarness.Smooth.Ch27DualChosenBranch.dualOp

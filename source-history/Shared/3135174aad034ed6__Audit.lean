@@ -1,0 +1,2 @@
+import CannasHarness.ActualFlatMomentRank
+#print axioms CannasHarness.Smooth.Ch27ActualFlatMomentRank.actual_flat_partial_moment_rank

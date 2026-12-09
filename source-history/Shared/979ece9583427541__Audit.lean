@@ -1,0 +1,4 @@
+import CannasHarness.RangedInertiaParity
+#print axioms CannasHarness.Smooth.Ch27RangedInertiaParity.rangeBilinear
+#print axioms CannasHarness.Smooth.Ch27RangedInertiaParity.actual_range_inertia_even
+#print axioms CannasHarness.Smooth.Ch27RangedInertiaParity.even_inertia_of_scaled_coordinates

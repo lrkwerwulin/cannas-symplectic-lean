@@ -1,0 +1,2 @@
+import CannasHarness.NativeFlatPartialRank
+#print axioms CannasHarness.Smooth.Ch27NativeFlatPartialRank.actual_flat_inverse_preferred_lifts_critical_tangent

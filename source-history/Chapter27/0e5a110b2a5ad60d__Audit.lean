@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27SkewMatrixPositive
+#print axioms CannasHarness.Smooth.Ch27SkewMatrixPositive.det_pos_of_nonsingular_skew_matrix

@@ -1,0 +1,3 @@
+import CannasHarness.NativeRealPeriodicCharacter
+#print axioms CannasHarness.NativeDelzant.continuous_character_shortIntegral_ne_zero
+#print axioms CannasHarness.NativeDelzant.continuous_periodOneCharacter_integerWeight

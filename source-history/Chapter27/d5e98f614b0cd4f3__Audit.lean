@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27SignedDetRanks
+#print axioms CannasHarness.Smooth.Ch27SignedDetRanks.even_ranks_of_signed_congruence
+#print axioms CannasHarness.Smooth.Ch27SignedDetRanks.det_pos_of_normal_hamiltonian_matrix

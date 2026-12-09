@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27MomentZeroSlice
+#print axioms CannasHarness.Smooth.Ch27MomentZeroSlice.exists_open_pathConnected_zeroSlice
+#print axioms CannasHarness.Smooth.Ch27MomentZeroSlice.actualMomentComponent_exists_open_pathConnected_criticalSlice

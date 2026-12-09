@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter06ClosedTaylorGlue
+
+#print axioms CannasHarness.Smooth.Ch06ClosedTaylorGlue.contDiffOn_piecewise_of_closed_jet_agreement

@@ -1,0 +1,6 @@
+import CannasHarness.NativeInvariantNeighborhood
+#print axioms CannasHarness.NativeInvariantNeighborhood.invariantCore_subset
+#print axioms CannasHarness.NativeInvariantNeighborhood.smul_mem_invariantCore_iff
+#print axioms CannasHarness.NativeInvariantNeighborhood.subset_invariantCore_of_mapsTo
+#print axioms CannasHarness.NativeInvariantNeighborhood.isOpen_invariantCore
+#print axioms CannasHarness.NativeInvariantNeighborhood.stabilizer_chart_domain

@@ -1,0 +1,5 @@
+import CannasHarness.NativeOrbitPairing
+#print axioms CannasHarness.NativeOrbitPairing.pairing_injective
+#print axioms CannasHarness.NativeOrbitPairing.pairing_finrank
+#print axioms CannasHarness.NativeOrbitPairing.perfectPairing_apply
+#print axioms CannasHarness.NativeOrbitPairing.exists_isotropic_complement

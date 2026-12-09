@@ -1,0 +1,3 @@
+import NativeDelzantFiniteBarycenter
+set_option format.width 1000
+#print axioms NativeDelzantVertexCone.exists_barycenter_with_continuation

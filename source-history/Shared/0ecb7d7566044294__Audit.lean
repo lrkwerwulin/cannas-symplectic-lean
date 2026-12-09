@@ -1,0 +1,3 @@
+import NativeDelzantVertexHalfspaces
+set_option format.width 1000
+#print axioms NativeDelzantVertexCone.allVertexHalfspaces_eq_hull

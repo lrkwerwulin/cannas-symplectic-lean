@@ -1,0 +1,10 @@
+import CannasHarness.NativeActionAngleCompatibility
+
+#print axioms CannasHarness.NativeDelzant.momentAngleTransition
+#print axioms CannasHarness.NativeDelzant.momentAngleShift
+#print axioms CannasHarness.NativeDelzant.momentAngleTransition_eventually_add
+#print axioms CannasHarness.NativeDelzant.momentAngleTransition_hasFDerivAt
+#print axioms CannasHarness.NativeDelzant.momentAngleTransition_fderiv
+#print axioms CannasHarness.NativeDelzant.momentAngleTransition_lift_eq
+#print axioms CannasHarness.NativeDelzant.momentAngleTransition_lift_fderiv
+#print axioms CannasHarness.NativeDelzant.standardOmega_periodic_compatible

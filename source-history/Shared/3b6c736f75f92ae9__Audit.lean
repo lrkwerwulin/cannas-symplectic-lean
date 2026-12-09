@@ -1,0 +1,8 @@
+import CannasHarness.BookAlmostSymplecticLinear
+
+#print axioms CannasHarness.Smooth.BookAlmostSymplecticLinear.pairingInModel
+#print axioms CannasHarness.Smooth.BookAlmostSymplecticLinear.pairingInModel_apply
+#print axioms CannasHarness.Smooth.BookAlmostSymplecticLinear.pairingInModel_positive
+#print axioms CannasHarness.Smooth.BookAlmostSymplecticLinear.pairingInModel_alternating
+#print axioms CannasHarness.Smooth.BookAlmostSymplecticLinear.pairingInModel_contDiffOn
+#print axioms CannasHarness.Smooth.BookAlmostSymplecticLinear.metricPolarJ_change

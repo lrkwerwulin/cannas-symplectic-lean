@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27FiniteCompactChartGroups
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.disjoint_open_neighborhoods_of_finite_compacts
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.finite_disjoint_compact_chart_groups

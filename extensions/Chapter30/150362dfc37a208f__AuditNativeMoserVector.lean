@@ -1,0 +1,19 @@
+import CannasHarness.CodexAIGCChapter30NativeMoserVector
+
+open CannasHarness.Smooth.Ch30CartanPrincipal
+
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserContractionEquiv
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserTensorSolve
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserTensorSolve_equation
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserTensorSolve_unique
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserMoment
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserMoment_smooth
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserMoment_deriv
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserPeriodOneGenerator
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserPeriodOneGenerator_eq
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserVector
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserVector_equation
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserVector_unique
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserVector_levelTangent
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserVector_center
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserVector_equivariant

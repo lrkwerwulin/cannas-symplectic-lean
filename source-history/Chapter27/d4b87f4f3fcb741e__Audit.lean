@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27ActualCentralChartGroups
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.ambientCentralComponent_mk
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.isPreconnected_ambientCentralComponent
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.finite_actual_central_chart_groups

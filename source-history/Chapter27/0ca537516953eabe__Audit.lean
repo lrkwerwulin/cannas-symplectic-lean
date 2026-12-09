@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27KernelContractionHeight
+#print axioms CannasHarness.Smooth.Ch27KernelContractionHeight.localHeightModelAt_of_kernel_chart_contraction

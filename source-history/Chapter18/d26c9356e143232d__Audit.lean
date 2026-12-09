@@ -1,0 +1,5 @@
+import CannasHarness.CannasSix.Ch18.JointHamiltonianOrbitSmoothness
+#check CannasHarness.Smooth.Ch18RegularCoordinateFlow.ambientJointOrbit_mfderiv_axis_at
+#check CannasHarness.Smooth.Ch18RegularCoordinateFlow.ambientJointOrbit_contMDiff_top_of_C1AtZero
+#print axioms CannasHarness.Smooth.Ch18RegularCoordinateFlow.ambientJointOrbit_mfderiv_axis_at
+#print axioms CannasHarness.Smooth.Ch18RegularCoordinateFlow.ambientJointOrbit_contMDiff_top_of_C1AtZero

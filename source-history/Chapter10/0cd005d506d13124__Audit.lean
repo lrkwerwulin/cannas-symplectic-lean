@@ -1,0 +1,6 @@
+import CannasHarness.CodexAIGCChapter10GrayMoserField
+
+#print axioms CannasHarness.Smooth.Ch10GrayMoserField.solvesPair_unique
+#print axioms CannasHarness.Smooth.Ch10GrayMoserField.coordinate_native_pair_iff
+#print axioms CannasHarness.Smooth.Ch10GrayMoserField.coordinate_smoothPair
+#print axioms CannasHarness.Smooth.Ch10GrayMoserField.gray_moser_fields

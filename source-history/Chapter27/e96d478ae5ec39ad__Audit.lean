@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27CriticalChartTransport
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.CriticalChart
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.CriticalChart.level_chart_pathConnected
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.CriticalChart.nonempty_level_iff

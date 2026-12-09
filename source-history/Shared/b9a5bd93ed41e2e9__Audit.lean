@@ -1,0 +1,4 @@
+import CannasHarness.NativeConePolytope
+#print axioms CannasHarness.NativeConePolytope.extreme_eq_center_of_cone_patch
+#print axioms CannasHarness.NativeConePolytope.exists_finite_centers_cover_extreme
+#print axioms CannasHarness.NativeConePolytope.finite_convexHull_range_of_cone_patches

@@ -1,0 +1,14 @@
+name = "CannasHarness"
+version = "0.1.0"
+defaultTargets = ["CannasHarness"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "fabf563a7c95a166b8d7b6efca11c8b4dc9d911f"
+
+[[lean_lib]]
+name = "CannasHarness"

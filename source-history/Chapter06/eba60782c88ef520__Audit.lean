@@ -1,0 +1,5 @@
+import CannasHarness.CodexAIGCChapter06FiniteChartCutoffs
+
+#print axioms CannasHarness.Smooth.Ch06FiniteChartCutoffs.exists_chartCutoff
+#print axioms CannasHarness.Smooth.Ch06FiniteChartCutoffs.chartWeight_smooth
+#print axioms CannasHarness.Smooth.Ch06FiniteChartCutoffs.exists_finite_chart_cutoffs

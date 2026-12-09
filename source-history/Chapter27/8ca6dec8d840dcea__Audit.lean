@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27SignedAllSlices
+#print axioms CannasHarness.Chapter27SignedAllSlices.signedSlice_zero_isPathConnected
+#print axioms CannasHarness.Chapter27SignedAllSlices.signedSlice_isPathConnected_of_nonempty

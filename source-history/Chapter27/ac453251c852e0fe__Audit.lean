@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27QuadraticPositiveSlicePaths
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.positiveRadial_one
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.joinedIn_positiveRadial
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.positiveSlice_pathConnected_of_sphere

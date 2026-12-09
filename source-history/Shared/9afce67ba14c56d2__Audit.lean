@@ -1,0 +1,4 @@
+import CannasHarness.NativeOpenDenseFibers
+#print axioms CannasHarness.NativeOpenDenseFibers.isOpen_nonpreconnected_fibers
+#print axioms CannasHarness.NativeOpenDenseFibers.all_preconnected_fibers_of_dense
+#print axioms CannasHarness.NativeOpenDenseFibers.connected_fibers_of_dense_in_image

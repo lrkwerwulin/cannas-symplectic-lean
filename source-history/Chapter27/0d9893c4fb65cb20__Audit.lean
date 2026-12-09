@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27CriticalChartSection
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.CriticalChart.exists_continuous_section

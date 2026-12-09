@@ -1,0 +1,9 @@
+import CannasHarness.CodexAIGCChapter10GrayClosedStrip
+
+#print axioms CannasHarness.Smooth.Ch10GrayClosedStrip.stripSpatial_eq_fderiv
+#print axioms CannasHarness.Smooth.Ch10GrayClosedStrip.stripTime_eq_partial
+#print axioms CannasHarness.Smooth.Ch10GrayClosedStrip.stripTime_contDiffOn
+#print axioms CannasHarness.Smooth.Ch10GrayClosedStrip.stripExterior_contDiffOn
+#print axioms CannasHarness.Smooth.Ch10GrayClosedStrip.nativeCovector_time_contDiffOn
+#print axioms CannasHarness.Smooth.Ch10GrayClosedStrip.familyChartTime_eq_native
+#print axioms CannasHarness.Smooth.Ch10GrayClosedStrip.familyChartExterior_eq_native

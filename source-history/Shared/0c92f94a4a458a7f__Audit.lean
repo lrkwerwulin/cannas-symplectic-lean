@@ -1,0 +1,3 @@
+import CannasHarness.NativeFiniteJointWeights
+#print axioms CannasHarness.NativeDelzant.unitary_distinct_jointLabels_inner_zero
+#print axioms CannasHarness.NativeDelzant.finite_nonzeroJointScalarLabels

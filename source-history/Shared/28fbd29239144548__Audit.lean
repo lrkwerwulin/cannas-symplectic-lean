@@ -1,0 +1,2 @@
+import CannasHarness.NativeInvariantCoordinateAction
+#print axioms CannasHarness.NativeDelzant.compactAction_invariant_chart_coordinates

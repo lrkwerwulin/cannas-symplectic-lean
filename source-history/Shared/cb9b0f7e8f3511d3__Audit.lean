@@ -1,0 +1,3 @@
+import CannasHarness.NativeIntegralCriticalWitness
+set_option format.width 2000
+#print axioms CannasHarness.Smooth.Ch27NativeIntegralCriticalWitness.actualMomentComponent_exists_integral_critical

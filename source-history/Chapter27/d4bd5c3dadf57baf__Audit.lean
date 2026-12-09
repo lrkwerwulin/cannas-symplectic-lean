@@ -1,0 +1,5 @@
+import CannasHarness.CodexAIGCChapter27DualJordanProduct
+#print axioms CannasHarness.Smooth.Ch27DualJordanProduct.mixed_exchange
+#print axioms CannasHarness.Smooth.Ch27DualJordanProduct.jordan
+#print axioms CannasHarness.Smooth.Ch27DualJordanProduct.jordan_unit_left
+#print axioms CannasHarness.Smooth.Ch27DualJordanProduct.jordan_unit_right

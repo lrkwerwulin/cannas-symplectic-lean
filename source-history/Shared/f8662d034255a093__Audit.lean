@@ -1,0 +1,8 @@
+import NativeRelativeFormLocal
+set_option format.width 1000
+#print axioms NativeRelativeFormHomotopy.hasFDerivAt_oneFormOn
+#print axioms NativeRelativeFormHomotopy.contDiffOn_oneForm
+#print axioms NativeRelativeFormHomotopy.fderiv_oneForm_alternationOn
+#print axioms NativeRelativeFormHomotopy.realCylinder_homotopyStable
+#print axioms NativeRelativeFormHomotopy.oneForm_horizontalOn
+#print axioms NativeRelativeFormHomotopy.relativeMoserVector_moment_derivative_zero

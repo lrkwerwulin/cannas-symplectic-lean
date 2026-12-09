@@ -1,0 +1,4 @@
+import NativeDHSmoothParameterHigher
+set_option format.width 1000
+#print axioms NativeDHSmoothParameterHigher.contDiffOn_nat_parameter_integral
+#print axioms NativeDHSmoothParameterHigher.contDiffOn_parameter_integral

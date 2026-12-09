@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27PersistentLevelOverlaps
+#print axioms CannasHarness.Chapter27PersistentLevelOverlaps.cover_preconnected_of_preserving_edges
+#print axioms CannasHarness.Chapter27PersistentLevelOverlaps.finite_cover_edges_persist

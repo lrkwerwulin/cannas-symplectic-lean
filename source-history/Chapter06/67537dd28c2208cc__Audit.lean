@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter06TimeJetRescaling
+
+#print axioms CannasHarness.Smooth.Ch06TimeJetRescaling.dilateTime_norm_le
+#print axioms CannasHarness.Smooth.Ch06TimeJetRescaling.scaledTimeTerm_lower_derivative_bound

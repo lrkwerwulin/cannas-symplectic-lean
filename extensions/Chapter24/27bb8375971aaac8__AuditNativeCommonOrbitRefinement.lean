@@ -1,0 +1,32 @@
+import CannasHarness.CodexAIGCChapter24NativeCommonOrbitRefinement
+import CannasHarness.CodexAIGCChapter24NativeLinearDiskQuotientChart
+import CannasHarness.CodexAIGCChapter24NativeRegularLevelQuotientChart
+set_option autoImplicit false
+open CannasHarness.Smooth.Ch24FiniteSlice
+#print axioms NativeSmoothOverlapDisk.param_zero
+#print axioms NativeSmoothOverlapDisk.restrictInvariant
+#print axioms NativeDiskRefinementEmbedding
+#print axioms NativeDiskRefinementCandidate
+#print axioms NativeDiskRefinementCandidate.restrict
+#print axioms exists_nativeDiskRefinementCandidate
+#print axioms exists_nativeCommonDiskRefinement
+#print axioms NativeDiskRefinementEmbedding.modelMap
+#print axioms NativeDiskRefinementEmbedding.modelMap_equivariant
+#print axioms NativeDiskRefinementEmbedding.quotientMap
+#print axioms NativeDiskRefinementEmbedding.quotientMap_mk
+#print axioms NativeDiskRefinementEmbedding.modelMap_same_class
+#print axioms NativeDiskRefinementEmbedding.quotientMap_openEmbedding_and_commutes
+#print axioms NativeSmoothOverlapDisk.modelQuotient
+#print axioms NativeSmoothOverlapDisk.modelClass
+#print axioms nativeLiteralMomentOrbit
+#print axioms nativeLiteralMomentClass
+#print axioms NativeDiskQuotientChart
+#print axioms exists_nativeDiskQuotientChartRecord
+#print axioms NativeDiskQuotientChart.exists_representative
+#print axioms exists_nativeCommonDiskRefinement_at_overlap
+#print axioms momentRegular_exists_nativeSmoothOverlapDisk
+#print axioms exists_nativeOverlapEquivariantLiftPatch
+#print axioms exists_nativeOverlapSmoothEquivalence_of_patches
+#print axioms NativeSmoothOverlapDisk.exists_nativeQuotientChart
+#print axioms exists_nativeOverlapLift_of_quotient_eq
+#print axioms exists_nativeOverlapEquivariantSmoothEquivalence

@@ -1,0 +1,60 @@
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchPolygon
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchNormalize
+
+open CannasHarness.Delzant.Ch29Hirzebruch CannasHarness.Smooth.Ch25Hopf CannasHarness.Smooth.Ch11Sphere
+
+#print axioms HirzPair
+#print axioms HirzAmbient
+#print axioms HirzTorus
+#print axioms hirzEnergy
+#print axioms hirzEnergy_continuous
+#print axioms hirzConstraint
+#print axioms HirzLevel
+#print axioms hirzLevel_energy₁
+#print axioms hirzLevel_energy₂
+#print axioms hirzLevel_norm_le
+#print axioms hirzLevel_energy₂_pos
+#print axioms hirzScale
+#print axioms hirzScale_one
+#print axioms hirzScale_mul
+#print axioms hirzConstraint_scale
+#print axioms hirzLevelAction
+#print axioms hirzOrbitRel
+#print axioms HirzQuotient
+#print axioms hirzOrbitRel_iff
+#print axioms hirzMomentCoords
+#print axioms hirzMomentCoords_sameOrbit
+#print axioms hirzQuotientMoment
+#print axioms hirzQuotientMoment_continuous
+#print axioms hirzTrapezoid
+#print axioms hirzMomentCoords_range
+#print axioms hirzQuotientMoment_range
+#print axioms hirzVertices
+#print axioms hirzTrapezoid_convex
+#print axioms hirzVertices_subset_trapezoid
+#print axioms hirzTrapezoid_eq_convexHull
+#print axioms hirzQuotientMoment_range_printed
+#print axioms HirzUnitPair
+#print axioms HirzSpheres
+#print axioms hirzRadial
+#print axioms hirzRadial_continuous
+#print axioms hirzRadial_energy
+#print axioms hirzRadial_mul
+#print axioms hirzRadial_one
+#print axioms hirzWidth
+#print axioms hirzWidth_pos
+#print axioms hirzRadius
+#print axioms hirzRadius_pos
+#print axioms hirzRadius_sq
+#print axioms hirzRadius_continuous
+#print axioms hirzFirstUnit
+#print axioms hirzSecond_energy
+#print axioms hirzSecondUnit
+#print axioms hirzLevelFromUnit
+#print axioms hirzLevelUnitHomeomorph
+#print axioms hirzUnitSphereHomeomorph
+#print axioms hirzLevelSpheresHomeomorph
+#print axioms hopfUnitPairPoint
+#print axioms hopfUnitNormSq
+#print axioms complexCoordinates_injective
+#print axioms complexCoordinates_realify

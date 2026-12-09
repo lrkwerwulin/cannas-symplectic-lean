@@ -1,0 +1,5 @@
+import CannasHarness.CodexAIGCChapter27HessianNormalSlice
+#print axioms CannasHarness.Chapter27HessianNormalSlice.exists_radical_add_level_tangent
+#print axioms CannasHarness.Chapter27HessianNormalSlice.normal_map_surjective
+#print axioms CannasHarness.Chapter27HessianNormalSlice.exists_normalQuotientEquiv
+#print axioms CannasHarness.Chapter27HessianNormalSlice.restricted_radical_iff

@@ -1,0 +1,6 @@
+import CannasHarness.CodexAIGCChapter27IntegerTorusSmoothLift
+
+#print axioms CannasHarness.Smooth.Ch27IntegerTorusSmoothLift.matrixTorusPreferredCoordinates_eq_centered
+#print axioms CannasHarness.Smooth.Ch27IntegerTorusSmoothLift.matrixTorusPreferredCoordinates_eventuallyEq
+#print axioms CannasHarness.Smooth.Ch27IntegerTorusSmoothLift.matrixTorusGroupHom_contMDiff
+#print axioms CannasHarness.Smooth.Ch27IntegerTorusSmoothLift.matrixTorusGroupHom_mfderiv_one

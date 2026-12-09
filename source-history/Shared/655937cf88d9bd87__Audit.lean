@@ -1,0 +1,5 @@
+import CannasHarness.NativeFiberOverlap
+#print axioms CannasHarness.NativeFiberOverlap.central_chain
+#print axioms CannasHarness.NativeFiberOverlap.connected_slices_union
+#print axioms CannasHarness.NativeFiberOverlap.eventually_preserves_overlaps
+#print axioms CannasHarness.NativeFiberOverlap.eventually_pathConnected_patch

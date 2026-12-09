@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27AttainedFiberFromFlattening
+#print axioms CannasHarness.Smooth.Ch27AttainedFiberFromFlattening.isConnected_attainedFiber_of_coordinate_flattening

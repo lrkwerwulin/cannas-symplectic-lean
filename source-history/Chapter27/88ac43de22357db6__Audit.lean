@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27ComponentHeightSides
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.locallyConstant_sidesOf
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.sidesOf_eq_on_preconnected
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.sidePresent_iff_on_connectedComponent

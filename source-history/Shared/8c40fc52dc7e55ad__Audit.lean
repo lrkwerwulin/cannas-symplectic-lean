@@ -1,0 +1,5 @@
+import CannasHarness.HeightBoxGluing
+set_option format.width 2000
+#print axioms CannasHarness.Topology.Ch27HeightBoxGluing.HeightBoxProvider
+#print axioms CannasHarness.Topology.Ch27HeightBoxGluing.HeightBoxProvider.constantOnLevel
+#print axioms CannasHarness.Topology.Ch27HeightBoxGluing.HeightBoxProvider.glueCompactLevel

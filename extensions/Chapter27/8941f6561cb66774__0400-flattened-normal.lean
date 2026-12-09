@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27FlattenedNormalForm
+#print axioms CannasHarness.Smooth.Ch27FlattenedNormalForm.exists_normal_form_of_flattening

@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27SmoothSquareRoot
+#print axioms CannasHarness.Chapter27SmoothSquareRoot.smooth_local_square_root

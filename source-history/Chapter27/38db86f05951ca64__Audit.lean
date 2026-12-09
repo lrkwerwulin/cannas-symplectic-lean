@@ -1,0 +1,5 @@
+import CannasHarness.CodexAIGCChapter27SymmetricDualForms
+#print axioms CannasHarness.Smooth.Ch27SymmetricDualForms.isClosed_symm
+#print axioms CannasHarness.Smooth.Ch27SymmetricDualForms.complete_symm
+#print axioms CannasHarness.Smooth.Ch27SymmetricDualForms.symmetric_apply
+#print axioms CannasHarness.Smooth.Ch27SymmetricDualForms.symmetric_inverse_pairing

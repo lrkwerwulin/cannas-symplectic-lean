@@ -1,0 +1,4 @@
+import NativeDHRelativeSmoothPrimitive
+set_option format.width 1000
+#print axioms NativeDHRelativeSmoothPrimitive.contDiffOn_relative_integrand
+#print axioms NativeDHRelativeSmoothPrimitive.contDiffOn_smooth_relative_primitive

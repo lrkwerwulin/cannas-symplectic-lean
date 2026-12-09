@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27CompactGroupSlab
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.isCompact_group_in_closed_slab

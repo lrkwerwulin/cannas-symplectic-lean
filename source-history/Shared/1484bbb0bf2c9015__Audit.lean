@@ -1,0 +1,5 @@
+import CannasHarness.NativeRefinedPatches
+#print axioms CannasHarness.NativeRefinedPatches.HasFiberChartBasis
+#print axioms CannasHarness.NativeRefinedPatches.exists_refined_patch
+#print axioms CannasHarness.NativeRefinedPatches.stable_components_from_chart_basis
+#print axioms CannasHarness.NativeRefinedPatches.stable_actual_components

@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27MomentComponentSmoothFixedFlattening
+
+#print axioms CannasHarness.Smooth.Ch27MomentComponentSmoothFixedFlattening.smoothPreferredChartCompose_restrOpen
+#print axioms CannasHarness.Smooth.Ch27MomentComponentSmoothFixedFlattening.actualMomentSmoothFixedLocus_flattening

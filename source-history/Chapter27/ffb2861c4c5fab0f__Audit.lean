@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27CentralLevelSideConstant
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.CriticalChart.sidePresent_iff_at_centralLevel
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.CriticalChart.sidePresent_constant_on_centralLevel

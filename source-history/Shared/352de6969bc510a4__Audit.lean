@@ -1,0 +1,6 @@
+import NativeDelzantPrimitiveCornerRows
+set_option format.width 1000
+#print axioms NativeDelzantVertexCone.integralDualRow_edge_value
+#print axioms NativeDelzantVertexCone.integralDualRow_primitive
+#print axioms NativeDelzantVertexCone.negative_integralDualRow_primitive
+#print axioms NativeDelzantVertexCone.corner_halfspace_eq_negative_dual

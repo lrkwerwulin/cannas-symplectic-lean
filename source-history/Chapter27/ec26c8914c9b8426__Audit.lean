@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27ZeroFieldHessianKernel
+#print axioms CannasHarness.Smooth.Ch27ZeroFieldHessianKernel.hessian_pairing_and_kernel_of_signed_local_contraction

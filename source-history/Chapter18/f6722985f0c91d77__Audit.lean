@@ -1,0 +1,2 @@
+import CannasHarness.CannasSix.Ch18.TwicePuncturedPlaneEnds
+#print axioms CannasHarness.Smooth.Ch18PuncturedPlane.twice_punctured_plane_three_escaping_colours

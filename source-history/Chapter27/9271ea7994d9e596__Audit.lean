@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27NonzeroNullHeightGerms
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.CriticalChart.exists_section_nonzeroNull
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.CriticalChart.sidePresent_at_nonzeroNull

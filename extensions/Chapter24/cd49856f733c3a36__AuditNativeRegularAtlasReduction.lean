@@ -1,0 +1,33 @@
+import CannasHarness.CodexAIGCChapter24NativeReducedFormDescentUnique
+
+open CannasHarness.Smooth.Ch24FiniteSlice
+
+#print axioms nativeDense_iUnion_interior_of_finiteClosedCover
+#print axioms nativeModelForm_pullback_contDiffOn
+#print axioms nativeModelForm_pullback_eq_of_eventuallyEq
+#print axioms nativeModelForm_pullback_eq_of_finite_branches
+#print axioms NativeSmoothOverlapDisk.restrictedForm_pullback_of_orbit_preserving
+#print axioms NativeDiskRefinementEmbedding.restrictedForm_pullback
+#print axioms NativeRegularDiskChart.modelSpace
+#print axioms NativeRegularDiskChart.TwoCoefficients
+#print axioms NativeRegularDiskChart.extendTwoCoefficients
+#print axioms NativeRegularDiskChart.extendTwoCoefficients_apply
+#print axioms NativeRegularDiskChart.inducedTwoCoefficients
+#print axioms NativeRegularDiskChart.extend_induced_eventuallyEq
+#print axioms nativeModelForm_pullback_congr_value
+#print axioms NativeRegularAtlasSymplecticFamily
+#print axioms NativeRegularAtlasSymplecticFamily.ext_disk
+#print axioms nativeRegularAtlasReducedForm
+#print axioms NativeRegularAtlasSymplecticFamily.pullbackRefinement
+#print axioms NativeRegularAtlasSymplecticFamily.pullbackRefinement_eq
+#print axioms NativeRegularDiskCommonRefinement.pullbacks_and_transition
+#print axioms NativeRegularAtlasSymplecticFamily.ext_of_cover
+#print axioms existsUnique_nativeRegularAtlasReducedForm_on_cover
+#print axioms nativeRegularAtlasReducedForm_descent
+
+#print axioms nativeRegularDiskAtlas_of_regular
+#print axioms NativeRegularDiskCommonRefinement.realizes_transition
+#print axioms exists_nativeOverlapLift_of_quotient_eq
+#print axioms NativeOverlapLiftPatch.restrictedForm_pullback
+#print axioms NativeRegularDiskChart.local_reduced_form
+#print axioms nativeLevel_restricted_radical

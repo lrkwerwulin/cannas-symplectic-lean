@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27RestrictedQuadraticChart
+#print axioms CannasHarness.Smooth.Ch27RestrictedQuadraticChart.exists_restricted_quadratic_chart

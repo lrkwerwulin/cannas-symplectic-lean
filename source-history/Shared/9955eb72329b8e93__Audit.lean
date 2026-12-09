@@ -1,0 +1,4 @@
+import CannasHarness.PartialLevelActualChart
+#print axioms CannasHarness.Chapter27PartialLevelActualChart.covector_factors_through_split_map
+#print axioms CannasHarness.Chapter27PartialLevelActualChart.actual_partialLevel_product_chart
+#print axioms CannasHarness.Chapter27PartialLevelActualChart.corrected_height_has_zero_derivative

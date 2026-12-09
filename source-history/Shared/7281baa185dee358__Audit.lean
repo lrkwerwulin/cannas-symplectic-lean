@@ -1,0 +1,7 @@
+import CannasHarness.NativeFixedPointConvexHull
+set_option format.width 2000
+#print axioms CannasHarness.Smooth.Ch27NativeFixedPointConvexHull.fixedMomentImage_finite
+#print axioms CannasHarness.Smooth.Ch27NativeFixedPointConvexHull.dense_direction_exists_fixed_maximum
+#print axioms CannasHarness.Smooth.Ch27NativeFixedPointConvexHull.actualMomentMap_fixed_convexHull
+#print axioms CannasHarness.Smooth.Ch27NativeFixedPointConvexHull.actualPeriodOneTorus_convexity_theorem
+#print axioms CannasHarness.Smooth.Ch27NativeFixedPointConvexHull.periodOneTorus_connectedSpace

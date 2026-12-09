@@ -1,0 +1,7 @@
+import CannasHarness.NativeActionAngleGeometricPatch
+#print axioms CannasHarness.NativeDelzant.actionAngleLift_mem_actualAngleTarget
+#print axioms CannasHarness.NativeDelzant.actualAngleCoords_left_inv
+#print axioms CannasHarness.NativeDelzant.actualAngleCoords_right_data
+#print axioms CannasHarness.NativeDelzant.geometricActionAnglePatch
+#print axioms CannasHarness.NativeDelzant.geometricActionAnglePatch_smooth
+#print axioms CannasHarness.NativeDelzant.geometricActionAnglePatch_inverse_pairing

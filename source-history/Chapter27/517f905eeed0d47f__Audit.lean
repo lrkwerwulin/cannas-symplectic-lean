@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27NativeRangeNormal
+#print axioms CannasHarness.Smooth.Ch27NativeRangeNormal.generator_ker_isCompl_range
+#print axioms CannasHarness.Smooth.Ch27NativeRangeNormal.actualMomentCriticalLocus_nativeRangeNormal

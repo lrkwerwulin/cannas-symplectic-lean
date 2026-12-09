@@ -1,0 +1,6 @@
+import CannasHarness.NativeMomentNormalSymplectic
+#print axioms CannasHarness.NativeDelzant.momentQuotientOmega_mk
+#print axioms CannasHarness.NativeDelzant.momentQuotientBilinear
+#print axioms CannasHarness.NativeDelzant.momentQuotientOmega_alternating
+#print axioms CannasHarness.NativeDelzant.normalCoordinateOmega_nondegenerate
+#print axioms CannasHarness.NativeDelzant.momentQuotientOmega_nondegenerate

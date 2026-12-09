@@ -1,0 +1,4 @@
+import NativeCoisotropicMoserTube
+set_option format.width 1000
+#print axioms NativeCoisotropicMoserPencil.uniform_bijective_pencil_near_compact
+#print axioms NativeCoisotropicMoserPencil.uniform_coisotropic_pencil

@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27CriticalHessianChain
+#print axioms CannasHarness.Smooth.Ch27CriticalHessianChain.hessian_comp_at_critical
+#print axioms CannasHarness.Smooth.Ch27CriticalHessianChain.hessian_of_eventuallyEq_comp_at_critical

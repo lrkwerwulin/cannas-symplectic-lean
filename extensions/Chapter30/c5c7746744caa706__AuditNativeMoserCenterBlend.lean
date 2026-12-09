@@ -1,0 +1,15 @@
+import CannasHarness.CodexAIGCChapter30NativeMoserCenterBlend
+
+open CannasHarness.Smooth.Ch30CartanPrincipal
+
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nondegenerateTensor
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.zeroSectionTensor_blend_nondegenerate
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeAffineTwoForms
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeAffineTwoForms_smooth
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeAffineTwoForms_nondegenerate_isOpen
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeAffineCylinder_nondegenerate_zero
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeAffineCylinder_uniformStrip
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeAffineCylinder_uniform_of_center
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeCouplingCylinder_nondegenerate_zero
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeCouplingCylinder_modelSmooth
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeBookCoupling_uniform_interpolation

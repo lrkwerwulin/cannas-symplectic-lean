@@ -1,0 +1,3 @@
+import CannasHarness.NativeActualLatticeEquivalence
+#print axioms CannasHarness.NativeDelzant.integerWeightMap_equiv
+#print axioms CannasHarness.NativeDelzant.torusFixedPointRepresentation_latticeEquivalence

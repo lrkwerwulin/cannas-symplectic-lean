@@ -1,0 +1,3 @@
+import CannasHarness.NativeEffectiveTorusDimension
+set_option format.width 2000
+#print axioms CannasHarness.Smooth.Ch27NativeEffectiveTorusDimension.actualEffectiveTorus_two_mul_rank_le_dim

@@ -1,0 +1,6 @@
+import CannasHarness.CoordinateKernelComplement
+set_option format.width 2000
+#print axioms CannasHarness.Smooth.Ch27CoordinateKernelComplement.coordinateColumns
+#print axioms CannasHarness.Smooth.Ch27CoordinateKernelComplement.coordinateColumns_single
+#print axioms CannasHarness.Smooth.Ch27CoordinateKernelComplement.matrixCLM_basisExpansion
+#print axioms CannasHarness.Smooth.Ch27CoordinateKernelComplement.exists_coordinate_quotient_equiv

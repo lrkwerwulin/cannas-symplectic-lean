@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27FlatChartKernel
+#print axioms CannasHarness.Smooth.Ch27FlatChartKernel.hessian_kernel_equiv_of_congruence
+#print axioms CannasHarness.Smooth.Ch27FlatChartKernel.chartHessian_ker_eq_tangent_and_normal_nondegenerate

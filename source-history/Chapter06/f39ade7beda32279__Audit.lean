@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter06UniformSmoothFlow
+
+#print axioms CannasHarness.Smooth.Ch06UniformSmoothFlow.globalSmoothFlow_of_uniformLocal

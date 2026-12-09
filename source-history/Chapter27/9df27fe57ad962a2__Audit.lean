@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27NormalIntegral
+#print axioms CannasHarness.Smooth.Ch27NormalIntegral.normalRay_taylorIntegral

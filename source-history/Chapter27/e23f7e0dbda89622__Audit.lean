@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27LocalHeightSigns
+#print axioms CannasHarness.Chapter27LocalHeightSigns.HasLocalRight
+#print axioms CannasHarness.Chapter27LocalHeightSigns.HasLocalLeft
+#print axioms CannasHarness.Chapter27LocalHeightSigns.signedBox_iff_intrinsic

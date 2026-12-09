@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27SignedCoordinateParity
+#print axioms CannasHarness.Smooth.Ch27SignedCoordinateParity.even_ranks_of_canonical_signed_height

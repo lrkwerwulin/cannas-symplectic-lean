@@ -1,0 +1,2 @@
+import CannasHarness.NativeGlobalActionSpatialFDeriv
+#print axioms CannasHarness.NativeDelzant.joint_action_spatial_fderiv_continuousOn

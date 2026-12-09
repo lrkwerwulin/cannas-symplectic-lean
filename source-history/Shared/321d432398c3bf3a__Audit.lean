@@ -1,0 +1,5 @@
+import NativeDelzantIntegralBasisReal
+set_option format.width 1000
+#print axioms NativeDelzantVertexCone.realEquiv
+#print axioms NativeDelzantVertexCone.realBasis_apply
+#print axioms NativeDelzantVertexCone.realBasis_repr_eq_dualRow

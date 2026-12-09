@@ -1,0 +1,7 @@
+import CannasHarness.NativeLocalConeGlobal
+
+#print axioms CannasHarness.NativeLocalConeGlobal.image_sub_in_cone
+#print axioms CannasHarness.NativeLocalConeGlobal.isOpenMap_rangeFactorization_of_cones
+#print axioms CannasHarness.NativeLocalConeGlobal.convex_range_of_cones
+#print axioms CannasHarness.NativeLocalConeGlobal.separate_closed_cone
+#print axioms CannasHarness.NativeLocalConeGlobal.convex_and_open_of_closed_cone_germs

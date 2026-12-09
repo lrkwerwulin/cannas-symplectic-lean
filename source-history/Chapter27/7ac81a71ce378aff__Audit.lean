@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27NormalDiagonalParity
+#print axioms CannasHarness.Smooth.Ch27NormalDiagonalParity.even_counts_of_canonical_normal_diagonal

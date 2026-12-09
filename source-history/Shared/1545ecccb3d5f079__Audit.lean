@@ -1,0 +1,5 @@
+import CannasHarness.NativeTorusTransport
+
+#print axioms CannasHarness.NativeDelzant.pullChartedSpace_lieAddGroup
+#print axioms CannasHarness.NativeDelzant.torusFunctionSplit
+#print axioms CannasHarness.NativeDelzant.torusFunctionSplit_add

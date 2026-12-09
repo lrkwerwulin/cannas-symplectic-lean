@@ -1,0 +1,4 @@
+import NativeRelativeFormNaturality
+set_option format.width 1000
+#print axioms NativeRelativeFormHomotopy.hasFDerivAt_collar_map
+#print axioms NativeRelativeFormHomotopy.oneForm_collar_naturality

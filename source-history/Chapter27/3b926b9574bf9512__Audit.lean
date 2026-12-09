@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27SmoothCriticalChartLocal
+#print axioms CannasHarness.Smooth.Ch27SmoothCriticalChartLocal.localHeightModelAt_of_smooth_critical_chart

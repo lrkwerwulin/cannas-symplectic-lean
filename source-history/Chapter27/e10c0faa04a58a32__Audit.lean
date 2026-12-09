@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27MomentRegularHeightSection
+
+#print axioms CannasHarness.Smooth.Ch27MomentRegularHeightSection.manifoldScalar_open_linear_height
+#print axioms CannasHarness.Smooth.Ch27MomentRegularHeightSection.actualMomentComponent_regular_open_local_height_section

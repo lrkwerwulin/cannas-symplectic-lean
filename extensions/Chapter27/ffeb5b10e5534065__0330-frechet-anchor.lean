@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27AnchoredFrechetChart
+#print axioms CannasHarness.Smooth.Ch27AnchoredFrechetChart.exists_anchored_frechet_chart

@@ -1,0 +1,8 @@
+import CannasHarness.NativeComponentCover
+#print axioms CannasHarness.NativeComponentCover.project_continuous
+#print axioms CannasHarness.NativeComponentCover.base_isOpenMap
+#print axioms CannasHarness.NativeComponentCover.components_t2
+#print axioms CannasHarness.NativeComponentCover.base_local_chart
+#print axioms CannasHarness.NativeComponentCover.base_isCoveringMap
+#print axioms CannasHarness.NativeComponentCover.connectedSpace_components
+#print axioms CannasHarness.NativeComponentCover.isConnected_fiber_of_injective_base

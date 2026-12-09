@@ -1,0 +1,3 @@
+import CannasHarness.CannasSix.Ch18.DiscreteRealPeriodSubgroup
+#check CannasHarness.Smooth.Ch18StandardPeriods.discretePeriodSubgroup_normalize
+#print axioms CannasHarness.Smooth.Ch18StandardPeriods.discretePeriodSubgroup_normalize

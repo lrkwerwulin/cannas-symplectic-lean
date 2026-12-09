@@ -1,0 +1,5 @@
+import CannasHarness.Ch22KKSIntrinsicOrbitGenerator
+#print axioms CannasHarness.Smooth.Ch22KKSIntrinsicOrbitGenerator.rightGenerator
+#print axioms CannasHarness.Smooth.Ch22KKSIntrinsicOrbitGenerator.rightGenerator_surjective
+#print axioms CannasHarness.Smooth.Ch22KKSIntrinsicOrbitGenerator.rightGenerator_eq_of_same_orbit_lift
+#print axioms CannasHarness.Smooth.Ch22KKSIntrinsicOrbitGenerator.derivative_left_frame_eq_rightGenerator_adjoint

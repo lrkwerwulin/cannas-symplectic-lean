@@ -1,0 +1,5 @@
+import CannasHarness.NativeGlobalScalarMinimum
+
+#print axioms CannasHarness.NativeGlobalScalarMinimum.isOpen_minLocusOnLevel
+#print axioms CannasHarness.NativeGlobalScalarMinimum.global_min_of_fibers
+#print axioms CannasHarness.NativeGlobalScalarMinimum.localMinimumGlobal_of_connected_levels

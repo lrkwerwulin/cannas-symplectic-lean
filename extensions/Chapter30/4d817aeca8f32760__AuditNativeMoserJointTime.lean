@@ -1,0 +1,15 @@
+import CannasHarness.CodexAIGCChapter30NativeMoserJointTime
+
+open CannasHarness.Smooth.Ch30CartanPrincipal
+
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserComparisonTime
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserComparisonCurves
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserComparisonCurves.continuous_time
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserComparisonCurves.eval_restart
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserComparisonCurves.eval_patch
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserComparisonCurves.continuous_eval
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserComparisonCurves.timeHomeomorph
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoser_continuation_between
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoser_continuation_any_start
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserComparisonCurves
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserComparisonCurves_preserves_level

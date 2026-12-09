@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27AnchoredQuadraticChart
+#print axioms CannasHarness.Smooth.Ch27AnchoredQuadraticChart.AnchoredChart.symm_center
+#print axioms CannasHarness.Smooth.Ch27AnchoredQuadraticChart.exists_anchored_restricted_chart

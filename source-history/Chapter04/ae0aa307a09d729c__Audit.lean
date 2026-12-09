@@ -1,0 +1,4 @@
+import CannasHarness.Chapter04CollarTrial
+#print axioms CannasHarness.Smooth.Ch04CollarTrial.splice_negativeAction_hasDerivAt
+#print axioms CannasHarness.Smooth.Ch04CollarTrial.initialChartTrial
+#print axioms CannasHarness.Smooth.Ch04CollarTrial.terminalChartTrial

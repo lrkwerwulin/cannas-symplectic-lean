@@ -1,0 +1,4 @@
+import CannasHarness.NativeAbstractEdgeRay
+#print axioms CannasHarness.Delzant.nativeRadialDirection_smul
+#print axioms CannasHarness.Delzant.nativeVertex_height_pos_of_direction
+#print axioms CannasHarness.Delzant.nativeForwardRaySection_edge

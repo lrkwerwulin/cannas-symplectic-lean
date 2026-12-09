@@ -1,0 +1,2 @@
+import CannasHarness.Ch22KKSChartSectionDomains
+#print axioms CannasHarness.Smooth.Ch22KKSChartSectionDomains.native_section_localization_with_domains

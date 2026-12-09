@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27QuantitativeCongruence
+#print axioms CannasHarness.Smooth.Ch27QuantitativeCongruence.exists_quantitative_congruence

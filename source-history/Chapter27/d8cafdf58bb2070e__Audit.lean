@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27UnconditionalLipschitzSquare
+#print axioms CannasHarness.Smooth.Ch27UnconditionalLipschitzSquare.exists_lipschitz_square_inverse

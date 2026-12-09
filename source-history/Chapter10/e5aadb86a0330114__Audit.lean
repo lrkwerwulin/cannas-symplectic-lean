@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter10GrayCoordinateVariation
+
+#print axioms CannasHarness.Smooth.Ch10GrayCoordinateVariation.spatialVariation_hasDerivAt
+#print axioms CannasHarness.Smooth.Ch10GrayCoordinateVariation.coordinate_contact_pullback_hasDerivAt

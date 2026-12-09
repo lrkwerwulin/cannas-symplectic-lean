@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27QuadraticOppositeSlice
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.negativeSlice_pathConnected_of_sphere
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.continuous_signedSection
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.signedSection_mem

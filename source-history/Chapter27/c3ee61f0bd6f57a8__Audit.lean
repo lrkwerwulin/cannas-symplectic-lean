@@ -1,0 +1,6 @@
+import CannasHarness.CodexAIGCChapter27NormalCongruence
+
+#print axioms CannasHarness.Chapter27NormalCongruence.relative_pair
+#print axioms CannasHarness.Chapter27NormalCongruence.adjoint_pair
+#print axioms CannasHarness.Chapter27NormalCongruence.adjoint_square
+#print axioms CannasHarness.Chapter27NormalCongruence.local_congruence

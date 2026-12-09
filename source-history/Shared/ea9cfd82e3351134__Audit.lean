@@ -1,0 +1,3 @@
+import CannasHarness.RegularFiberDensity
+set_option format.width 2000
+#print axioms CannasHarness.Topology.Ch27RegularFiberDensity.connected_fiber_of_dense_and_locallyOpen

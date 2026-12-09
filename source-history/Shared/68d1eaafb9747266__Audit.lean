@@ -1,0 +1,3 @@
+import CannasHarness.DiscreteLatticeRational
+set_option format.width 2000
+#print axioms CannasHarness.DiscreteLatticeRational.exists_integer_multiple_of_mem

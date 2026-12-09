@@ -1,0 +1,5 @@
+import CannasHarness.NativeSmoothHaarChart
+
+#print axioms CannasHarness.NativeSmoothHaarChart.hasFDerivAt_spatialSlice
+#print axioms CannasHarness.NativeSmoothHaarChart.continuousOn_spatialDerivative
+#print axioms CannasHarness.NativeSmoothHaarChart.weighted_average_of_smooth_chart

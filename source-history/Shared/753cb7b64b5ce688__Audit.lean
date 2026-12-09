@@ -1,0 +1,7 @@
+import CannasHarness.NativeFlatNormalMinimum
+
+#print axioms CannasHarness.NativeFlatNormalMinimum.positive_of_nonnegative_nondegenerate
+#print axioms CannasHarness.NativeFlatNormalMinimum.eventually_pos_normal
+#print axioms CannasHarness.NativeFlatNormalMinimum.localMin_flat_of_positive
+#print axioms CannasHarness.NativeFlatNormalMinimum.negative_normal_of_not_localMin
+#print axioms CannasHarness.NativeFlatNormalMinimum.eventually_not_localMin_of_flat_chart

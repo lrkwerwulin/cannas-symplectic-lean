@@ -1,0 +1,6 @@
+import CannasHarness.SingularSegmentAssembly
+#print axioms CannasHarness.SingularSegmentAssembly.mem_segment_iff_split_coordinate
+#print axioms CannasHarness.SingularSegmentAssembly.partialLevel
+#print axioms CannasHarness.SingularSegmentAssembly.lastHeight
+#print axioms CannasHarness.SingularSegmentAssembly.preconnected_preimage_segment
+#print axioms CannasHarness.SingularSegmentAssembly.preconnected_every_fiber

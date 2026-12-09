@@ -1,0 +1,5 @@
+import CannasHarness.NativeWeightedRadialGerm
+
+#print axioms CannasHarness.NativeWeightedRadialGerm.radialMoment_mem_signedCone
+#print axioms CannasHarness.NativeWeightedRadialGerm.radialMoment_realization
+#print axioms CannasHarness.NativeWeightedRadialGerm.mixed_radial_image_germ

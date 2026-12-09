@@ -1,0 +1,52 @@
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchOneIncidence
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchOneFibers
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchOneTopology
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchOneBlowdown
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchOneResidual
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchOneMoment
+
+open CannasHarness.Delzant.Ch29Hirzebruch
+
+#print axioms hirzOneIncidence
+#print axioms HirzOneIncidence
+#print axioms hirzOneIncidence_mk_iff
+#print axioms hirzOne_unit_coord_nonzero
+#print axioms hirzOneTriple
+#print axioms hirzOneTriple_ne_zero
+#print axioms hirzOneSphereToIncidence
+#print axioms hirzOneSphereToIncidence_continuous
+#print axioms hirzOneTriple_scale
+#print axioms hirzOneSphereToIncidence_scale
+#print axioms hirzOneSphereToIncidence_fiber_iff
+#print axioms hirzOneSphereToIncidence_surjective
+#print axioms hirzOneHopfProjective_t2
+#print axioms hirzOneLevelToIncidence
+#print axioms hirzOneLevelToIncidence_fiber_iff
+#print axioms hirzOneLevelToIncidence_isQuotientMap
+#print axioms hirzOneIncidenceHomeomorph
+#print axioms hirzOneIncidenceHomeomorph_class
+#print axioms hirzOneCenter
+#print axioms hirzOneBlowdown
+#print axioms hirzOneBlowdown_continuous
+#print axioms hirzOneTrunc
+#print axioms hirzOneTrunc_eq_zero_iff
+#print axioms hirzOne_mk_eq_center_iff
+#print axioms hirzOneDirection
+#print axioms hirzOneDirection_mk
+#print axioms hirzOneDirection_continuousOn
+#print axioms hirzOneIncidence_over_ne_center
+#print axioms hirzOneDirection_incidence
+#print axioms hirzOneBlowdownOffCenter
+#print axioms hirzOneCenter_incidence
+#print axioms hirzOneExceptionalFiber
+#print axioms hirzOneResidualOnSpheres
+#print axioms hirzOneResidualTriple
+#print axioms hirzOneResidualBase
+#print axioms hirzOneTriple_residual
+#print axioms hirzOneBase_residual
+#print axioms hirzOneResidualFormula
+#print axioms hirzOneCoordWeight
+#print axioms hirzOneCoordWeight_mk
+#print axioms hirzOneTriple_unit
+#print axioms hirzOneIncidenceMoment
+#print axioms hirzOneIncidenceMoment_eq

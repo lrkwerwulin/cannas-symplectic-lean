@@ -1,0 +1,6 @@
+import CannasHarness.CannasSix.Ch18.OpenDarbouxMoment
+#print axioms CannasHarness.Smooth.Ch18OpenDarbouxMoment.symplectic
+#print axioms CannasHarness.Smooth.Ch18OpenDarbouxMoment.openSubtypeInclusion_hasMFDerivAt
+#print axioms CannasHarness.Smooth.Ch18OpenDarbouxMoment.momentum_hamiltonian
+#print axioms CannasHarness.Smooth.Ch18OpenDarbouxMoment.regular_zero
+#print axioms CannasHarness.Smooth.Ch18OpenDarbouxMoment.integrable

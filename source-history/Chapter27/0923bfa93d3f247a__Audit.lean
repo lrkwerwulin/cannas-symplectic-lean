@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27QuadraticDomainSection
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.exists_continuous_modelHeightDomain_section

@@ -1,0 +1,10 @@
+import CannasHarness.CodexAIGCChapter30NativeMoserPatchSmoothGerm
+
+open CannasHarness.Smooth.Ch30CartanPrincipal
+
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeManifoldActualIntegralFamily_contMDiffAt_zero
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserRelativePatch.augmentedEval
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserRelativePatch.augmentedEval_actual
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserRelativePatch.augmentedEval_contMDiffAt_zero
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserRelativePatch.eval_contMDiffAt_zero
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserRelativePatch.exists_eval_contMDiffOn_near_zero

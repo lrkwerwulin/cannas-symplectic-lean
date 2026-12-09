@@ -1,0 +1,10 @@
+import CannasHarness.NativeActionAngleInverse
+#print axioms CannasHarness.NativeDelzant.inverseActionAngleVelocity_left
+#print axioms CannasHarness.NativeDelzant.inverseActionAngleVelocity_right
+#print axioms CannasHarness.NativeDelzant.inverseActionAngleFDeriv_left
+#print axioms CannasHarness.NativeDelzant.inverseActionAngleFDeriv_right
+#print axioms CannasHarness.NativeDelzant.actionAngleDifferentialEquiv
+#print axioms CannasHarness.NativeDelzant.actionAngleDifferentialEquiv_apply
+#print axioms CannasHarness.NativeDelzant.actionAngleDifferentialEquiv_symm_apply
+#print axioms CannasHarness.NativeDelzant.actionAngleLift_hasFDerivAt_equiv
+#print axioms CannasHarness.NativeDelzant.actionAngleDifferentialEquiv_symplectic

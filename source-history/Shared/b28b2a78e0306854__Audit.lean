@@ -1,0 +1,6 @@
+import CannasHarness.NativeMomentNormalRepresentation
+#print axioms CannasHarness.NativeDelzant.coordinateRotation_hasFDerivAt
+#print axioms CannasHarness.NativeDelzant.momentQuotientRotation_mk
+#print axioms CannasHarness.NativeDelzant.momentQuotientRotation_omega
+#print axioms CannasHarness.NativeDelzant.momentQuotientRotation_add
+#print axioms CannasHarness.NativeDelzant.momentQuotientRotation_stabilizer_faithful

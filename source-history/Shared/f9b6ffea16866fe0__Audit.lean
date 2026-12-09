@@ -1,0 +1,9 @@
+import CannasHarness.NativeActionAngleChartSmooth
+#print axioms CannasHarness.NativeDelzant.actualAngleTarget
+#print axioms CannasHarness.NativeDelzant.actualAngleTarget_isOpen
+#print axioms CannasHarness.NativeDelzant.actualAngleCoords
+#print axioms CannasHarness.NativeDelzant.actualAngleCoords_lift
+#print axioms CannasHarness.NativeDelzant.actualAngleCoords_eventually_inverse
+#print axioms CannasHarness.NativeDelzant.actualAngleCoords_contDiffAt
+#print axioms CannasHarness.NativeDelzant.actualAngleCoords_fderiv
+#print axioms CannasHarness.NativeDelzant.actualAngleCoords_contDiffOn

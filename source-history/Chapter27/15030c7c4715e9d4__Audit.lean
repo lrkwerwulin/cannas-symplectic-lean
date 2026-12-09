@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27MomentHeightSideGerms
+#print axioms CannasHarness.Smooth.Ch27MomentHeightSideGerms.actualMomentComponent_critical_open_signed_chart
+#print axioms CannasHarness.Smooth.Ch27MomentHeightSideGerms.actualMomentComponent_intrinsicSides_localOnLevel

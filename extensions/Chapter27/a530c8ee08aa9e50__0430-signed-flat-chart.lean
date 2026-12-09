@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27SignedFlattenedChart
+#print axioms CannasHarness.Smooth.Ch27SignedFlattenedChart.exists_signed_normal_form_of_flattening

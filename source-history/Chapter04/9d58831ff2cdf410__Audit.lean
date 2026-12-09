@@ -1,0 +1,6 @@
+import CannasHarness.Chapter04ChartKinetic
+
+#print axioms CannasHarness.Smooth.Ch04ChartKinetic.chartMetricBilinear
+#print axioms CannasHarness.Smooth.Ch04ChartKinetic.chartKinetic_action_eq_native
+#print axioms CannasHarness.Smooth.Ch04ChartKinetic.velocityPartial_chartKineticEnergy
+#print axioms CannasHarness.Smooth.Ch04ChartKinetic.chartKineticEnergy_smooth

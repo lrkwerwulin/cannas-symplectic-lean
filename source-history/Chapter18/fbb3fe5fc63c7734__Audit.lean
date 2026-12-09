@@ -1,0 +1,2 @@
+import CannasHarness.CannasSix.Ch18.CompleteActionContinuousTime
+#print axioms CannasHarness.Smooth.Ch18CompleteActionContinuity.continuous_of_real_action_locally_continuous_at_zero

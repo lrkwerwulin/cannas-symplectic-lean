@@ -1,0 +1,7 @@
+import CannasHarness.NativeMomentActualFiberTangent
+#print axioms CannasHarness.NativeDelzant.actualMomentFiberVelocity
+#print axioms CannasHarness.NativeDelzant.actualMomentFiberVelocity_kernel
+#print axioms CannasHarness.NativeDelzant.actualMomentFiberVelocity_zero_coordinate
+#print axioms CannasHarness.NativeDelzant.standardRotationVelocity_in_actual_fiber
+#print axioms CannasHarness.NativeDelzant.singular_fiber_has_nonintegrable_kernel_velocity
+#print axioms CannasHarness.NativeDelzant.actualMomentFiberVelocity_iff

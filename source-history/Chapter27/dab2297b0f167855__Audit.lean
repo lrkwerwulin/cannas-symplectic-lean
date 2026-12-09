@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27NativeRangeHessian
+#print axioms CannasHarness.Smooth.Ch27NativeRangeHessian.actualMomentHessian_generatorRange_nondegenerate

@@ -1,0 +1,4 @@
+import CannasHarness.ActualScalarCriticalValues
+set_option format.width 2000
+#print axioms CannasHarness.Smooth.Ch27ActualScalarCriticalValues.actualMomentComponent_criticalLocallyConstant
+#print axioms CannasHarness.Smooth.Ch27ActualScalarCriticalValues.actualMomentComponent_finite_criticalValues

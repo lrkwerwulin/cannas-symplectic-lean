@@ -1,0 +1,6 @@
+import CannasHarness.NativeHaarWeightedDerivative
+
+#print axioms CannasHarness.NativeHaarWeightedDerivative.inverse_rep_derivative_cancels
+#print axioms CannasHarness.NativeHaarWeightedDerivative.weighted_average_hasFDerivAt_id
+#print axioms CannasHarness.NativeHaarWeightedDerivative.centeredFixedPointChartMap
+#print axioms CannasHarness.NativeHaarWeightedDerivative.centeredFixedPointChart_hasFDerivAt

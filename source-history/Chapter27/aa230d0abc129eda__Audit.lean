@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27MomentSingleComponentSlices
+#print axioms CannasHarness.Smooth.Ch27MomentSingleComponentSlices.actualMomentComponent_compactSlab_singleComponentSlices

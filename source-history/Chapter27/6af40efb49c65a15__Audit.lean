@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27NonzeroNullSection
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.continuous_nonzeroNullSection
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.nonzeroNullSection_zero
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.nonzeroNullSection_mem

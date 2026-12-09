@@ -1,0 +1,3 @@
+import CannasHarness.Ch22CoadjointStabilizerLocalRank
+#print axioms CannasHarness.Smooth.Ch22CoadjointStabilizerLocalRank.actual_stabilizer_patch_from_local_rank
+#print axioms CannasHarness.Smooth.Ch22CoadjointStabilizerLocalRank.stabilizer_tangent_eq_printed_radical

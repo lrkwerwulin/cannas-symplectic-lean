@@ -1,0 +1,2 @@
+import CannasHarness.NativeLegacyFacetPresentation
+#print axioms CannasHarness.Delzant.nativeAbstractDelzant_legacy_presentation

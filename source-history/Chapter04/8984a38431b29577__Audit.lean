@@ -1,0 +1,8 @@
+import CannasHarness.Chapter04EndpointCollars
+#print axioms CannasHarness.Smooth.Ch04EndpointCollars.fade_smooth
+#print axioms CannasHarness.Smooth.Ch04EndpointCollars.rise_smooth
+#print axioms CannasHarness.Smooth.Ch04EndpointCollars.fade_zero_of_midpoint_le
+#print axioms CannasHarness.Smooth.Ch04EndpointCollars.rise_zero_of_le_midpoint
+#print axioms CannasHarness.Smooth.Ch04EndpointCollars.exists_initial_chart_collar
+#print axioms CannasHarness.Smooth.Ch04EndpointCollars.exists_terminal_chart_collar
+#print axioms CannasHarness.Smooth.Ch04EndpointCollars.splice_contMDiffOn_of_reference_germ

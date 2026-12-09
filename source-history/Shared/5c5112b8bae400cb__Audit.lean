@@ -1,0 +1,4 @@
+import NativeDHEquivariantNormalizedCollar
+set_option format.width 1000
+#print axioms NativeDHEquivariantNormalizedCollar.invariant_field_flow_commutes
+#print axioms NativeDHEquivariantNormalizedCollar.exists_equivariant_ambient_collar_of_compact_invariant_normalized

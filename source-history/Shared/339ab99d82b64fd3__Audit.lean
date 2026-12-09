@@ -1,0 +1,4 @@
+import CannasHarness.ActualPartialHeightGluing
+set_option format.width 2000
+#print axioms CannasHarness.Smooth.Ch27ActualPartialHeightGluing.actual_partialLevel_heightBoxProvider
+#print axioms CannasHarness.Smooth.Ch27ActualPartialHeightGluing.actual_partialLevel_glue_compact_slice

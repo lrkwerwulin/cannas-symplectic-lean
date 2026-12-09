@@ -1,0 +1,4 @@
+import CannasHarness.NativeAbstractEdgeConverse
+#print axioms CannasHarness.Delzant.nativeRadialDirection_step_shrink
+#print axioms CannasHarness.Delzant.nativeExtreme_mem_radialSlice_of_forwardRay
+#print axioms CannasHarness.Delzant.nativeForwardRay_isExtreme_iff_slice_extreme

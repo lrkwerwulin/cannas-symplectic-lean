@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27OpenGroupSlabChart
+#print axioms CannasHarness.Smooth.Ch27LevelComponentQuotient.exists_open_group_slab_height_chart

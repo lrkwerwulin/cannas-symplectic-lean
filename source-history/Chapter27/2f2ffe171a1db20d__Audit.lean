@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27AlternatingMatrix
+#print axioms CannasHarness.Smooth.Ch27AlternatingMatrix.alternating_matrix_skew_nonsingular

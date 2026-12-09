@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27ManifoldCriticalModel
+#print axioms CannasHarness.Smooth.Ch27ManifoldCriticalModel.localHeightModelAt_of_coordinate_flattening

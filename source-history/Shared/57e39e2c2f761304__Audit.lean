@@ -1,0 +1,6 @@
+import CannasHarness.NativeFixedTangentPropagation
+#print axioms CannasHarness.NativeDelzant.tangent_totalSpace_t2
+#print axioms CannasHarness.NativeDelzant.tangent_fixed_over_closure_of_local_identity
+#print axioms CannasHarness.NativeDelzant.eq_id_of_tangent_fixed_at_point
+#print axioms CannasHarness.NativeDelzant.eventuallyEq_id_of_local_tangent_conjugacy
+#print axioms CannasHarness.NativeDelzant.eq_one_of_trivial_fixed_point_tangent_action

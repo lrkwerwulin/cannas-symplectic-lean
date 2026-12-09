@@ -1,0 +1,6 @@
+import CannasHarness.NativeComponentSheets
+#print axioms CannasHarness.NativeComponentSheets.project_surjective
+#print axioms CannasHarness.NativeComponentSheets.base_continuous
+#print axioms CannasHarness.NativeComponentSheets.project_eq_at
+#print axioms CannasHarness.NativeComponentSheets.sheet
+#print axioms CannasHarness.NativeComponentSheets.local_sheets

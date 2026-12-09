@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27CriticalOpenCoverGluing
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.exists_glued_finiteCriticalSlices

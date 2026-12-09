@@ -1,0 +1,5 @@
+import CannasHarness.CodexAIGCChapter27NormalSquareRoot
+
+#print axioms CannasHarness.Chapter27NormalSquareRoot.square_smooth
+#print axioms CannasHarness.Chapter27NormalSquareRoot.square_deriv_one
+#print axioms CannasHarness.Chapter27NormalSquareRoot.local_square_root

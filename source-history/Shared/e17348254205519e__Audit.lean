@@ -1,0 +1,3 @@
+import CannasHarness.NativeAbstractVertexSlice
+#print axioms CannasHarness.Delzant.nativeVertex_exists_height
+#print axioms CannasHarness.Delzant.nativeVertex_tangent_slice_eq

@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27AnchoredSmoothData
+#print axioms CannasHarness.Smooth.Ch27AnchoredSmoothData.exists_normalTaylorInputs_of_C3

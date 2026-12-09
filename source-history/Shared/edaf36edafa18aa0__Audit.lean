@@ -1,0 +1,2 @@
+import CannasHarness.ActualMomentMultiplier
+#print axioms CannasHarness.Smooth.Ch27ActualMomentMultiplier.actual_moment_multiplier

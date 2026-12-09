@@ -1,0 +1,6 @@
+import CannasHarness.CannasSix.Ch18.ThreeEscapingColours
+#print axioms CannasHarness.Smooth.Ch18EndObstruction.threeEscapingColours_homeomorph
+#print axioms CannasHarness.Smooth.Ch18EndObstruction.not_threeEscapingColours_compact
+#print axioms CannasHarness.Smooth.Ch18EndObstruction.not_threeEscaping_of_two_tails
+#print axioms CannasHarness.Smooth.Ch18EndObstruction.not_threeEscapingColours_real_prod
+#print axioms CannasHarness.Smooth.Ch18EndObstruction.not_threeEscapingColours_real_plane

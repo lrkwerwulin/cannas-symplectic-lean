@@ -1,0 +1,4 @@
+import NativeDHHorizontalPrimitive
+set_option format.width 1000
+#print axioms NativeDHHorizontalPrimitive.actual_difference_primitive_horizontal
+#print axioms NativeDHHorizontalPrimitive.actual_cylinder_field_horizontal

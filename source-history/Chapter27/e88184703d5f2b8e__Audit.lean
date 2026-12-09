@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27ZeroNormalHeightSide
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.CriticalChart.sidePresent_at_zeroNormal

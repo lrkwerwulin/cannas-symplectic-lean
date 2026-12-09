@@ -1,0 +1,3 @@
+import CannasHarness.RegularVectorOpenImage
+#print axioms CannasHarness.RegularVectorOpenImage.exists_open_subset_vector_image
+#print axioms CannasHarness.RegularVectorOpenImage.exists_open_piece_of_dense_local_image

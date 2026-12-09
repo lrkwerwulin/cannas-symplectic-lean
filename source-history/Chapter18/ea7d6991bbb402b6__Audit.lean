@@ -1,0 +1,3 @@
+import CannasHarness.CannasSix.Ch18.DiscretePeriodCylinder
+#check CannasHarness.Smooth.Ch18StandardPeriods.discretePeriodSubgroup_cylinder
+#print axioms CannasHarness.Smooth.Ch18StandardPeriods.discretePeriodSubgroup_cylinder

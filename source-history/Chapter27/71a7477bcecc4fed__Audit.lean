@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27HamiltonianLocalHeight
+#print axioms CannasHarness.Smooth.Ch27HamiltonianLocalHeight.localHeightModelAt_of_hamiltonian_critical_chart

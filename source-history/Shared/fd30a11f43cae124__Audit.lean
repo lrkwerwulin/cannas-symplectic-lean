@@ -1,0 +1,4 @@
+import CannasHarness.NativeFixedPointRepresentation
+#print axioms CannasHarness.NativeDelzant.torusFixedPointRepresentation
+#print axioms CannasHarness.NativeDelzant.torusFixedPointRepresentation_apply
+#print axioms CannasHarness.NativeDelzant.torusFixedPointRepresentation_injective

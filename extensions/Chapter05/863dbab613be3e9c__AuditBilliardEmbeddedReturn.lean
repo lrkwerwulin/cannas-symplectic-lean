@@ -1,0 +1,27 @@
+import CannasHarness.CodexAIGCChapter05BilliardEmbeddedReturn
+
+open CannasHarness.Smooth.Ch05Billiard
+
+#print axioms RegularPeriodicBoundary
+#print axioms FrontierIsGraphAt
+#print axioms arcBoundaryCurve_unitSpeed
+#print axioms arcBoundary_periodicUnitBoundary_of_localGraphs
+#print axioms annulusReturnDiffeomorph
+#print axioms annulusReturnDiffeomorph_pullback_area
+#print axioms graphCoordinates_injective
+#print axioms markedBoundaryPoint
+#print axioms periodicMarkedBoundary
+#print axioms periodicMarkedBoundary_on_lift
+#print axioms periodicMarkedBoundary_bijective
+#print axioms periodicMarkedBoundary_continuous
+#print axioms periodicBoundaryHomeomorph
+#print axioms periodicBoundaryHomeomorph_on_lift
+#print axioms boundaryLift_image_open
+#print axioms boundaryLift_exists_ambient_neighborhood
+#print axioms embeddedBoundary_exists_localFrontierGraph
+#print axioms UniqueTangentContact.smul_tangent
+#print axioms arclength_regularPeriodicBoundary
+#print axioms arcBoundaryCurve_deriv_at_clock
+#print axioms regularEmbeddedBoundary_periodicUnitBoundary
+#print axioms regularEmbeddedBoundary_returnDiffeomorph
+#print axioms regularEmbeddedBoundary_return_pullback_area

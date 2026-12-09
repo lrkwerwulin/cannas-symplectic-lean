@@ -1,0 +1,4 @@
+import CannasHarness.NativeMultiChartHaarDerivative
+#print axioms CannasHarness.NativeMultiChartHaarDerivative.chart_slice_hasFDerivAt
+#print axioms CannasHarness.NativeMultiChartHaarDerivative.chart_spatial_continuous
+#print axioms CannasHarness.NativeMultiChartHaarDerivative.weighted_average_of_local_charts

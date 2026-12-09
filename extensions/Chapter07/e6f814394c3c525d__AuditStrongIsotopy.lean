@@ -1,0 +1,39 @@
+import CannasHarness.CodexAIGCChapter07IsotopyOrdinaryH2
+
+open CannasHarness.Smooth CannasHarness.Smooth.Ch26InvariantExtension CannasHarness.Smooth.Ch07Isotopy
+#print axioms StronglyIsotopic
+#print axioms FormsIsotopic
+#print axioms Form.Cohomologous
+#print axioms Form.IsSmoothFamily
+#print axioms manifoldCylinderPrimitive
+#print axioms manifoldCylinderPrimitive_inChart
+#print axioms manifoldCylinderPrimitive_smooth
+#print axioms manifoldCylinderPrimitive_endpoint
+#print axioms cylinder_closed_local_endpoint_difference
+#print axioms chartCylinderPullback_smoothOn
+#print axioms euclideanPullback_extDeriv_zero
+#print axioms deRhamCocycles
+#print axioms deRhamBoundaries
+#print axioms deRhamClass
+#print axioms SymplecticForm.ordinaryH2Class
+#print axioms timeSlice
+#print axioms timeSlice_smooth
+#print axioms timeSlice_pullback_inChart
+#print axioms timeSlice_pullback_isSmoothFamily
+#print axioms timeSlice_pullback_isSmooth
+#print axioms timeSlice_pullback_isClosed
+#print axioms timeSlice_pullback_cohomologous
+#print axioms reversedIsotopyMap
+#print axioms reversedIsotopyMap_smooth
+#print axioms reversedIsotopyPullback
+#print axioms reversedIsotopyPullback_zero
+#print axioms reversedIsotopyPullback_one
+#print axioms reversedIsotopyPullback_isSymplectic
+#print axioms reversedIsotopyPullback_isSmoothFamily
+#print axioms reversedIsotopyPullback_cohomologous
+#print axioms reversedIsotopyPullback_exact_intrinsic
+#print axioms stronglyIsotopic_implies_FormsIsotopic
+#print axioms ordinaryH2Class_eq_of_exact
+#print axioms reversedIsotopySymplecticForm
+#print axioms reversedIsotopyPullback_ordinaryH2Class
+#print axioms strongIsotopy_path_ordinaryH2Class

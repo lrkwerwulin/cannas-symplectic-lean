@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27ZeroNormalHeightGerms
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.CriticalChart.sideAbsent_of_zeroRank
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.CriticalChart.sidePresent_iff_at_zeroNormal

@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27FrechetAveragedRemainder
+#print axioms CannasHarness.Smooth.Ch27FrechetAveragedRemainder.frechet_diagonal_normalAverage_eq

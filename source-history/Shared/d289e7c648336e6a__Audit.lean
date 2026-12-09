@@ -1,0 +1,3 @@
+import CannasHarness.NativeChartActionPartialFDeriv
+#print axioms CannasHarness.NativeDelzant.chart_action_has_spatial_fderiv
+#print axioms CannasHarness.NativeDelzant.chart_action_continuousOn_spatial_fderiv

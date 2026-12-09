@@ -1,0 +1,9 @@
+import CannasHarness.NativeStandardGlobalFiber
+#print axioms CannasHarness.NativeDelzant.wholeFiberReadFree_moment
+#print axioms CannasHarness.NativeDelzant.facePhasePoint_moment
+#print axioms CannasHarness.NativeDelzant.standardWholeFiberHomeomorph
+#print axioms CannasHarness.NativeDelzant.wholeFiberPhasePoint_rotation
+#print axioms CannasHarness.NativeDelzant.standardWholeFiber_connected
+#print axioms CannasHarness.NativeDelzant.faceFiberParam_eq_global_phase
+#print axioms CannasHarness.NativeDelzant.standardWholeFiber_pathConnected
+#print axioms CannasHarness.NativeDelzant.nativeTorus_pathConnected

@@ -1,0 +1,3 @@
+import CannasHarness.CannasSix.Ch18.HamiltonianLevelCanonicalCylinder
+#check CannasHarness.Smooth.Ch18RegularCoordinateFlow.nativeHamiltonianComponent_hasLinearFlowCoordinates
+#print axioms CannasHarness.Smooth.Ch18RegularCoordinateFlow.nativeHamiltonianComponent_hasLinearFlowCoordinates

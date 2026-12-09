@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27QuantitativeSquare
+#print axioms CannasHarness.Smooth.Ch27QuantitativeSquare.square_two_point_remainder
+#print axioms CannasHarness.Smooth.Ch27QuantitativeSquare.square_norm_antilipschitz

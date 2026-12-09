@@ -1,0 +1,2 @@
+import CannasHarness.ActualPartialChartHessian
+#print axioms CannasHarness.Smooth.Ch27ActualPartialChartHessian.actual_regular_partial_moment_c2_hessian

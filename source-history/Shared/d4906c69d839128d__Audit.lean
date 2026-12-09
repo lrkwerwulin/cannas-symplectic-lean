@@ -1,0 +1,6 @@
+import CannasHarness.NativeStandardFiberEmbedding
+#print axioms CannasHarness.NativeDelzant.singularChart_fiber_iff
+#print axioms CannasHarness.NativeDelzant.faceFiberParam_smooth
+#print axioms CannasHarness.NativeDelzant.actualFaceFiberHomeomorph
+#print axioms CannasHarness.NativeDelzant.faceFiberParam_differential_leftInverse
+#print axioms CannasHarness.NativeDelzant.faceFiberParam_velocity_iff

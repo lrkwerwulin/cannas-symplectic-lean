@@ -1,0 +1,5 @@
+import CannasHarness.Chapter04MovingVariation
+
+#print axioms CannasHarness.Smooth.Ch04MovingVariation.action_hasDerivAt_boundary_of_eulerLagrange
+#print axioms CannasHarness.Smooth.Ch04MovingVariation.minimizing_action_hasDerivAt_boundary
+#print axioms CannasHarness.Smooth.Ch04MovingVariation.minimizing_negativeHalfAction_hasDerivAt_boundary

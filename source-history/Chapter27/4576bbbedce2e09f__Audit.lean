@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27AveragedFormEval
+#print axioms CannasHarness.Smooth.Ch27AveragedFormEval.evalAt
+#print axioms CannasHarness.Smooth.Ch27AveragedFormEval.evalAt_norm_le
+#print axioms CannasHarness.Smooth.Ch27AveragedFormEval.averaged_eval_eq

@@ -1,0 +1,5 @@
+import CannasHarness.CodexAIGCChapter27DualBranchProperties
+#print axioms CannasHarness.Smooth.Ch27DualBranchProperties.center_mem_target
+#print axioms CannasHarness.Smooth.Ch27DualBranchProperties.dualOp_center
+#print axioms CannasHarness.Smooth.Ch27DualBranchProperties.dualOp_pullback
+#print axioms CannasHarness.Smooth.Ch27DualBranchProperties.dualOp_norm_sub_le

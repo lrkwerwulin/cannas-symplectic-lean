@@ -1,0 +1,4 @@
+import CannasHarness.NativeDenseTorusDirections
+set_option format.width 2000
+#print axioms CannasHarness.Smooth.Ch27NativeDenseTorusDirections.torusOneParameter_dense_of_no_integral_annihilator
+#print axioms CannasHarness.Smooth.Ch27NativeDenseTorusDirections.dense_torusOneParameter_directions

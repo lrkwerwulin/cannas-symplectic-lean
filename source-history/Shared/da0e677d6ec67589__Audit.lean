@@ -1,0 +1,3 @@
+import CannasHarness.NativeOneSheet
+#print axioms CannasHarness.NativeOneSheet.leftInverse_of_based_section
+#print axioms CannasHarness.NativeOneSheet.connected_fiber_of_based_section

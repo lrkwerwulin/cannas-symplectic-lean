@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter06GrayTimeCutoff
+
+#print axioms CannasHarness.Smooth.Ch06GrayTimeCutoff.timeDependentIsotopy_of_extendedSectionAndGerms

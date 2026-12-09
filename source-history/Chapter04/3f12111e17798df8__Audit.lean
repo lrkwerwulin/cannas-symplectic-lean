@@ -1,0 +1,4 @@
+import CannasHarness.Chapter04ChartMetricOperator
+#print axioms CannasHarness.Smooth.Ch04ChartMetricOperator.chartMetricOperator_smooth
+#print axioms CannasHarness.Smooth.Ch04ChartMetricOperator.chartMetricEquiv_coe
+#print axioms CannasHarness.Smooth.Ch04ChartMetricOperator.chartMetricInverse_smooth

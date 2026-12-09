@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter06TimeJetSeries
+
+#print axioms CannasHarness.Smooth.Ch06TimeJetSeries.exists_smooth_rescaled_series

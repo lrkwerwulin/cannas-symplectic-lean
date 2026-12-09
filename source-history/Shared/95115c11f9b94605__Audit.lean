@@ -1,0 +1,3 @@
+import CannasHarness.FullRegularFiberInduction
+set_option format.width 2000
+#print axioms CannasHarness.Smooth.Ch27FullRegularFiberInduction.actual_full_regular_fiber_connected_of_dense_prefix

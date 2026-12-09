@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27ManifoldSignedChart
+#print axioms CannasHarness.Smooth.Ch27ManifoldSignedChart.exists_height_chart_of_coordinate_height

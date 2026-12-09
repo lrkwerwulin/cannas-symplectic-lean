@@ -1,0 +1,34 @@
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchZeroProduct
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchZeroDiffeomorph
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchZeroEquivariance
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchZeroProductForms
+
+open CannasHarness.Delzant.Ch29Hirzebruch
+
+#print axioms hirzDiagonalSphere_common
+#print axioms hirzNormalizedScale_zero
+#print axioms hirzZeroRawProduct
+#print axioms hirzZeroRawProduct_isQuotientMap
+#print axioms hirzZeroProduct_fiber_iff
+#print axioms hirzZeroProductHomeomorph
+#print axioms hirzZeroProductHomeomorph_class
+#print axioms hirzZeroProductHomeomorph_pivot
+#print axioms hirzHopfFromAffine_contMDiff
+#print axioms hirzZeroProductHomeomorph_contMDiff
+#print axioms hirzZeroProductHomeomorph_symm_contMDiff
+#print axioms hirzZeroProductDiffeomorph
+#print axioms hirzRadius_zero
+#print axioms hirzZeroSphereInverse_val
+#print axioms hirzTwist_degreeOne
+#print axioms hirzZeroResidualOnSpheres
+#print axioms hirzZeroProductAction
+#print axioms hirzZeroProductDiffeomorph_equivariant
+#print axioms hirzZeroFactorNormSq
+#print axioms hirzZeroFactorNormSq_proj
+#print axioms hirzZeroProductDiffeomorph_moment
+#print axioms hirzCPProduct_fst_contMDiff
+#print axioms hirzCPProduct_snd_contMDiff
+#print axioms hirzZeroProduct_smooth_model
+#print axioms hirzZeroProjectiveProductForm
+#print axioms hirzTwoForms_pullback_add
+#print axioms hirzZeroProduct_pullback_form

@@ -1,0 +1,4 @@
+import CannasHarness.Chapter04TimeOneGraph
+#print axioms CannasHarness.Smooth.Ch04TimeOneGraph.RealizingInitialTrajectories
+#print axioms CannasHarness.Smooth.Ch04TimeOneGraph.cotangentTimeOne
+#print axioms CannasHarness.Smooth.Ch04TimeOneGraph.generatingCotangentRelation_eq_timeOneGraph

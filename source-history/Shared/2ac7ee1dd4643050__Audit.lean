@@ -1,0 +1,4 @@
+import CannasHarness.NativeFacetEquationUniqueness
+#print axioms CannasHarness.Delzant.nativePrimitiveRow_exists_bezout
+#print axioms CannasHarness.Delzant.nativePrimitiveRow_eq_of_pos_scale
+#print axioms CannasHarness.Delzant.nativeFacet_primitiveEquation_unique

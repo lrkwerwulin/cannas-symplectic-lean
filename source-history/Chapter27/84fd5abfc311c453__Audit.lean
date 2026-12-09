@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27SmoothLocalInverse
+#print axioms CannasHarness.Chapter27SmoothLocalInverse.smooth_restriction
+#print axioms CannasHarness.Chapter27SmoothLocalInverse.smooth_local_inverse

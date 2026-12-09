@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-09",
+  "selected_library_archive": "Cannas-Lean4-Deduplicated-2026-11-25.zip",
+  "selected_library_archive_sha256": "8fb7714a19f31f54114ae650d7036ff22891892b9104327e200e1abe86cf4dbe",
+  "merged_source_archive_sha256": "f2f151718e3e5956e4a600b53164d6c6a723a251a6f0ef61bf817eb007351a00",
+  "unique_existing_lean_contents": 2273,
+  "existing_lean_lines": 231941,
+  "library_modules": 659,
+  "source_categories": {
+    "historical_snapshot": 660,
+    "extension_snapshot": 953,
+    "library": 659,
+    "audit": 1
+  },
+  "numbered_distinct": 163,
+  "numbered_occurrences": 164,
+  "historical_numbered_status_with_recorded_upgrades": {
+    "kernel_proof_checked": 19,
+    "definition_typechecked": 69,
+    "proposition_typechecked": 75
+  },
+  "historical_supplement_status": {
+    "proposition_typechecked": 66,
+    "kernel_proof_checked": 166,
+    "definition_typechecked": 27
+  },
+  "historical_partial_rows": 362,
+  "lean": "4.31.0",
+  "mathlib": "fabf563a7c95a166b8d7b6efca11c8b4dc9d911f",
+  "publication_checks": {
+    "sha256": true,
+    "local_library_import_closure": true,
+    "new_lean_kernel_replay": false
+  },
+  "status_scope": "Historical index labels, not a new kernel verification or whole-book completion claim."
+}

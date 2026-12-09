@@ -1,0 +1,5 @@
+import CannasHarness.NativeBochnerAverageChart
+#print axioms CannasHarness.NativeDelzant.compactAction_invariant_open_neighborhood
+#print axioms CannasHarness.NativeDelzant.compactChartAverage
+#print axioms CannasHarness.NativeDelzant.compactChartAverage_equivariant
+#print axioms CannasHarness.NativeDelzant.compactAverage_hasStrictFDerivAt_id

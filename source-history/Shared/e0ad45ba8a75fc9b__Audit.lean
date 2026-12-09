@@ -1,0 +1,7 @@
+import CannasHarness.NativeInvariantMetric
+#print axioms CannasHarness.NativeInvariantMetric.integrable_orbitPairing
+#print axioms CannasHarness.NativeInvariantMetric.averagedPairing_symmetric
+#print axioms CannasHarness.NativeInvariantMetric.averagedPairing_positive
+#print axioms CannasHarness.NativeInvariantMetric.averagedPairing_invariant
+#print axioms CannasHarness.NativeInvariantMetric.compactHaar_mass
+#print axioms CannasHarness.NativeInvariantMetric.exists_invariant_metric

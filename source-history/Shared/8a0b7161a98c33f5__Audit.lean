@@ -1,0 +1,4 @@
+import CannasHarness.NativeFiberBuffers
+#print axioms CannasHarness.NativeFiberBuffers.exists_disjoint_open_buffers
+#print axioms CannasHarness.NativeFiberBuffers.fiber_patch_eq_connectedComponent
+#print axioms CannasHarness.NativeFiberBuffers.eventually_exact_components

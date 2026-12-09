@@ -1,0 +1,3 @@
+import CannasHarness.MomentRegularPartialSlices
+set_option format.width 2000
+#print axioms CannasHarness.Smooth.Ch27MomentRegularPartialSlices.moment_regular_partialLevel_open_section_and_slices

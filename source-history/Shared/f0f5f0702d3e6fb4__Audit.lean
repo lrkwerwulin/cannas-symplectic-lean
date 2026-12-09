@@ -1,0 +1,2 @@
+import CannasHarness.NativePositiveSpectralRoot
+#print axioms CannasHarness.NativeDelzant.positiveSymmetric_spectralRoot

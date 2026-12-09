@@ -1,0 +1,21 @@
+import CannasHarness.CodexAIGCChapter30NativeMoserChartSmoothing
+
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativePathSuperposition
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativePathSuperposition_apply
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativePathPointwiseCLM
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativePathPointwiseCLM_apply
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativePathSuperposition_hasFDerivAt
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativePathSuperposition_contDiff_nat
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativePathSuperposition_contDiff
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeScaledPicardIFT
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativePicardUnit
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativePicardUnitClamp
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativePicardUnitClamp_continuous
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativePicardUnitClamp_val
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativePicardVolterra
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativePicardVolterra_apply
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativePicardSmoothBranch
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeSmoothActualPicardEndpoint
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeActualContinuousIVPGerm_contDiffAt
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeChartVector_smoothExtension
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeChartActualContinuousIVPGerm_contDiffAt

@@ -1,0 +1,2 @@
+import CannasHarness.Ch22CoadjointStabilizerLieAlgebra
+#print axioms CannasHarness.Smooth.Ch22CoadjointStabilizerLieAlgebra.coadjoint_stabilizer_lie_algebra

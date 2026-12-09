@@ -1,0 +1,4 @@
+import NativeDHSmoothParameterIntegral
+set_option format.width 1000
+#print axioms NativeDHSmoothParameterIntegral.continuous_parameter_integral
+#print axioms NativeDHSmoothParameterIntegral.hasFDerivAt_parameter_integral

@@ -1,0 +1,11 @@
+import CannasHarness.NativeActionAngleSmooth
+
+#print axioms CannasHarness.NativeDelzant.actionAngleLift_contDiffAt
+#print axioms CannasHarness.NativeDelzant.actionAngleLift_contDiffOn
+#print axioms CannasHarness.NativeDelzant.actionAngleOpenPartialHomeomorph
+#print axioms CannasHarness.NativeDelzant.actionAngleOpenPartialHomeomorph_coe
+#print axioms CannasHarness.NativeDelzant.actionAngleOpenPartialHomeomorph_source
+#print axioms CannasHarness.NativeDelzant.actionAngleOpenPartialHomeomorph_target
+#print axioms CannasHarness.NativeDelzant.actionAngleLocalInverse_contDiffAt
+#print axioms CannasHarness.NativeDelzant.actionAngleLocalInverse_hasStrictFDerivAt
+#print axioms CannasHarness.NativeDelzant.actionAngleLocalInverse_fderiv

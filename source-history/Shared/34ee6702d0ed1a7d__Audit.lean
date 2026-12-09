@@ -1,0 +1,5 @@
+import CannasHarness.NativeLocalHaarDerivative
+
+#print axioms CannasHarness.NativeLocalHaarDerivative.compact_parameter_bound_on
+#print axioms CannasHarness.NativeLocalHaarDerivative.hasFDerivAt_average_on_open_product
+#print axioms CannasHarness.NativeLocalHaarDerivative.weighted_average_hasFDerivAt_id_on_open_product

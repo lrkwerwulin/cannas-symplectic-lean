@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27EigenbasisDiagonal
+#print axioms CannasHarness.Chapter27EigenbasisDiagonal.eigenbasis_hessian_diagonal
+#print axioms CannasHarness.Chapter27EigenbasisDiagonal.eigenbasis_nonzero_even_diagonal

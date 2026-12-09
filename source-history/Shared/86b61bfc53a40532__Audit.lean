@@ -1,0 +1,5 @@
+import CannasHarness.NativeTorusSubgroupTorsion
+#print axioms CannasHarness.NativeDelzant.ClosedSubgroupHasTorsion
+#print axioms CannasHarness.NativeDelzant.closedSubgroupHasTorsion_circle
+#print axioms CannasHarness.NativeDelzant.closedSubgroupHasTorsion_prod
+#print axioms CannasHarness.NativeDelzant.closedSubgroupHasTorsion_fin_torus

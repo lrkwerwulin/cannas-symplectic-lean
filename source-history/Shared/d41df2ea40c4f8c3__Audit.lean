@@ -1,0 +1,3 @@
+import CannasHarness.ManifoldZeroDiffConstant
+set_option format.width 2000
+#print axioms CannasHarness.ManifoldZeroDiffConstant.eq_of_mfderiv_zero

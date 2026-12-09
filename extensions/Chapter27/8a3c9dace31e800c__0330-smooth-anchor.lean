@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27AnchoredC3Chart
+#print axioms CannasHarness.Smooth.Ch27AnchoredC3Chart.exists_anchored_chart_of_C3
+#print axioms CannasHarness.Smooth.Ch27AnchoredC3Chart.halfQuadratic_normalHessian_apply

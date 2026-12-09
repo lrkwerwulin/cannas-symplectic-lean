@@ -1,0 +1,61 @@
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchSmoothNormalization
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchSmoothTwist
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchSmoothBundleReading
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchBundleOnReductionDisk
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchSmoothPivotLift
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchPivotTransitions
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchSmoothClassRead
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchPivotReadReduction
+
+open CannasHarness.Delzant.Ch29Hirzebruch
+
+#print axioms hirzAmbientWidth
+#print axioms hirzAmbientWidth_contDiff
+#print axioms hirzUnitSphereHomeomorph_val
+#print axioms hirzUnitSphere_contMDiff_of_ambient
+#print axioms hirzLevelRadius_contMDiff_of_ambient
+#print axioms hirzNormalizedFirst_contMDiff
+#print axioms hirzNormalizedSecond_contMDiff
+#print axioms hirzComplexCoordinateEquiv
+#print axioms hirzComplexCoordinateEquiv_symm_apply
+#print axioms hirzSphereCoordinate_contMDiff
+#print axioms hirzDiagonalSphere_contMDiff_of_components
+#print axioms hirzTwist_contMDiff_of_components
+#print axioms hirzBundleAbsoluteRead
+#print axioms hirzBundleAbsoluteRead_contMDiff
+#print axioms hirzNativeDiskOpen
+#print axioms hirzReductionDiskLevel
+#print axioms hirzReductionDiskParam_contMDiff
+#print axioms hirzReductionDiskClass
+#print axioms hirzReductionDiskClass_continuous
+#print axioms hirzReducedDiskHomeomorph_exact
+#print axioms hirzBundleDiskOverlap
+#print axioms hirzBundleDiskRaw
+#print axioms hirzBundleReadingOnReductionDisk
+#print axioms hirzBundleReadingOnReductionDisk_eq_raw
+#print axioms hirzBundleReadingOnReductionDisk_contMDiff
+#print axioms hirzSphereCoordinates_contMDiff
+#print axioms hirzDenormalizedLevel_contMDiff
+#print axioms HirzPivotParams
+#print axioms hirzPivotBase
+#print axioms hirzPivotLevel
+#print axioms hirzPivotLevel_contMDiff
+#print axioms hirzPivotBase_section
+#print axioms hirzPivotLevel_class
+#print axioms hirzPivotClass
+#print axioms hirzPivotClass_continuous
+#print axioms hirzPivotBundleOverlap
+#print axioms hirzPivotBundleTransition
+#print axioms hirzPivotBundleTransition_contMDiff
+#print axioms hirzPivotBundleTransition_exact
+#print axioms hirzGaugeCorrected
+#print axioms hirzGaugeCorrectable
+#print axioms hirzGaugeCorrectable_open
+#print axioms hirzReductionDiskLevel_mem_correctable
+#print axioms hirzFamilyOnDisk
+#print axioms hirzFamilyDiskRead
+#print axioms hirzFamilyDiskRead_contMDiff
+#print axioms hirzPivotDiskOverlap
+#print axioms hirzPivotDiskRead
+#print axioms hirzPivotDiskRead_contMDiff
+#print axioms hirzPivotDiskRead_exact

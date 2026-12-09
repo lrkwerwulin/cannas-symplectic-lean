@@ -1,0 +1,3 @@
+import CannasHarness.PivotRegularSlice
+set_option format.width 2000
+#print axioms CannasHarness.Smooth.Ch27PivotRegularSlice.actual_pivot_regular_slice_last_fibers

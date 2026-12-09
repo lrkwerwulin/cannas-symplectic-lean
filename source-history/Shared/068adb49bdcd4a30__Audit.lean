@@ -1,0 +1,16 @@
+import CannasHarness.IntegralMomentPullback
+set_option format.width 2000
+#print axioms CannasHarness.Smooth.Ch27IntegralMomentPullback.matrixCLM
+#print axioms CannasHarness.Smooth.Ch27IntegralMomentPullback.matrixCLM_apply
+#print axioms CannasHarness.Smooth.Ch27IntegralMomentPullback.matrixGroupHom
+#print axioms CannasHarness.Smooth.Ch27IntegralMomentPullback.matrixGroupHom_continuous
+#print axioms CannasHarness.Smooth.Ch27IntegralMomentPullback.matrixGroupHom_surjective
+#print axioms CannasHarness.Smooth.Ch27IntegralMomentPullback.matrixGroupHom_chart
+#print axioms CannasHarness.Smooth.Ch27IntegralMomentPullback.matrixGroupHom_chart_eventuallyEq
+#print axioms CannasHarness.Smooth.Ch27IntegralMomentPullback.matrixGroupHom_contMDiff
+#print axioms CannasHarness.Smooth.Ch27IntegralMomentPullback.matrixGroupHom_hasMFDerivAt
+#print axioms CannasHarness.Smooth.Ch27IntegralMomentPullback.pullbackAction
+#print axioms CannasHarness.Smooth.Ch27IntegralMomentPullback.pullbackAction_isSymplectic
+#print axioms CannasHarness.Smooth.Ch27IntegralMomentPullback.pullbackAction_fundamental
+#print axioms CannasHarness.Smooth.Ch27IntegralMomentPullback.pullbackCovector
+#print axioms CannasHarness.Smooth.Ch27IntegralMomentPullback.pullbackAction_isMomentMap

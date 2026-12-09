@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27TorusFreeOrbitDifferential
+
+#print axioms CannasHarness.Smooth.Ch27TorusFreeOrbitDifferential.periodOneTorusOrbit_path_hasMFDerivAt_zero
+#print axioms CannasHarness.Smooth.Ch27TorusFreeOrbitDifferential.periodOneTorus_orbitDifferential_injective_of_free

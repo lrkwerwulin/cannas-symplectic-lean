@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27HorizontalKernel
+#print axioms CannasHarness.Smooth.Ch27HorizontalKernel.horizontal_image_annihilated

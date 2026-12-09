@@ -1,0 +1,5 @@
+import CannasHarness.MomentDualCoordinate
+set_option format.width 2000
+#print axioms CannasHarness.Smooth.Ch27MomentDualCoordinate.dualCoordinateEquiv
+#print axioms CannasHarness.Smooth.Ch27MomentDualCoordinate.dualCoordinateEquiv_apply
+#print axioms CannasHarness.Smooth.Ch27MomentDualCoordinate.actualMomentMap_dense_regularCoordinateValues

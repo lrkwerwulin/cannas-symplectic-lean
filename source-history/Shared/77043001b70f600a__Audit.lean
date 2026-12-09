@@ -1,0 +1,4 @@
+import CannasHarness.NativeFacetDedup
+#print axioms CannasHarness.Delzant.nativeFacet_vectorSpan_eq_ker
+#print axioms CannasHarness.Delzant.nativeHalfspaces_eq_of_same_facet
+#print axioms CannasHarness.Delzant.nativeHalfspace_dedup

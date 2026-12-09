@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27LinearHeightSection
+
+#print axioms CannasHarness.Chapter27LinearHeightSection.linearHeightChart_exists_open_section_and_slices

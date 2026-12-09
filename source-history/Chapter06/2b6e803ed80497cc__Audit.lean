@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter06CompactFlowUniformization
+
+#print axioms CannasHarness.Smooth.Ch06CompactFlowUniformization.uniformLocal_of_compactSupport
+#print axioms CannasHarness.Smooth.Ch06CompactFlowUniformization.globalSmoothFlow_of_compactSupport

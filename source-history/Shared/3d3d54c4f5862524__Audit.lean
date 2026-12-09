@@ -1,0 +1,12 @@
+import NativeDHRelativeMoserField
+set_option format.width 1000
+#print axioms NativeDHRelativeMoserField.difference_closed
+#print axioms NativeDHRelativeMoserField.primitive_C1
+#print axioms NativeDHRelativeMoserField.primitive_ext_exact
+#print axioms NativeDHRelativeMoserField.primitive_zeroSection
+#print axioms NativeDHRelativeMoserField.primitive_horizontal
+#print axioms NativeDHRelativeMoserField.vectorField_equation
+#print axioms NativeDHRelativeMoserField.vectorField_C1
+#print axioms NativeDHRelativeMoserField.vectorField_zeroSection
+#print axioms NativeDHRelativeMoserField.vectorField_tangent
+#print axioms NativeDHRelativeMoserField.trajectory_moment_constant

@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27QuadraticCoordinates
+
+#print axioms CannasHarness.Chapter27QuadraticCoordinates.coordinate_deriv_zero
+#print axioms CannasHarness.Chapter27QuadraticCoordinates.quadratic_coordinates_of_coefficient

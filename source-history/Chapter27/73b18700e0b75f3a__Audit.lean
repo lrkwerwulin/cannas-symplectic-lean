@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27ActualComponentSideGluing
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.glue_actual_component_on_present_side

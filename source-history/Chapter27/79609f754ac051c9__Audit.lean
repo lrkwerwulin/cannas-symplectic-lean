@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27LocalChartHessian
+#print axioms CannasHarness.Smooth.Ch27LocalChartHessian.critical_hessian_in_local_chart
+#print axioms CannasHarness.Smooth.Ch27LocalChartHessian.actualMomentHessian_in_local_chart

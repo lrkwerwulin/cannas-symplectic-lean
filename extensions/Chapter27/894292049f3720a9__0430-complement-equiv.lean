@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27HessianComplementEquiv
+#print axioms CannasHarness.Smooth.Ch27HessianComplementEquiv.verticalProjectionEquiv

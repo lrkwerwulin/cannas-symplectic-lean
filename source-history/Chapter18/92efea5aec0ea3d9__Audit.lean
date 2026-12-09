@@ -1,0 +1,5 @@
+import CannasHarness.CannasSix.Ch18.TimeParameterizedPicard
+#print axioms CannasHarness.Smooth.Ch18TimeParameterizedPicard.exists_smooth_fixedBranch
+#print axioms CannasHarness.Smooth.Ch18TimeParameterizedPicard.signedPicard_pathDerivativeAt_zero
+#print axioms CannasHarness.Smooth.Ch18TimeParameterizedPicard.signedPicard_eq_implies_ODE
+#print axioms CannasHarness.Smooth.Ch18TimeParameterizedPicard.exists_nonstationary_smoothPicardSegments

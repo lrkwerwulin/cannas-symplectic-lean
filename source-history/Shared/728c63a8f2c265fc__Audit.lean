@@ -1,0 +1,4 @@
+import CannasHarness.NativeAbstractGlobalHalfspaces
+#print axioms CannasHarness.Delzant.nativeAbstractEdgeBasis_span
+#print axioms CannasHarness.Delzant.nativeAbstractOutwardRow_expansion
+#print axioms CannasHarness.Delzant.nativeAbstractDelzant_fin_halfspaces

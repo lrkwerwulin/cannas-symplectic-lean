@@ -1,0 +1,3 @@
+import CannasHarness.Chapter04DistanceEnvelope
+#print axioms CannasHarness.Smooth.Ch04DistanceEnvelope.squaredDistance_le_actualAction
+#print axioms CannasHarness.Smooth.Ch04DistanceEnvelope.actualDistance_signed_partials_of_chartRealizer

@@ -1,0 +1,11 @@
+import CannasHarness.Ch22LiePoissonCore
+#print axioms CannasHarness.Smooth.Ch22LiePoissonCore.poisson
+#print axioms CannasHarness.Smooth.Ch22LiePoissonCore.poisson_smooth
+#print axioms CannasHarness.Smooth.Ch22LiePoissonCore.poisson_mul_right
+#print axioms CannasHarness.Smooth.Ch22LiePoissonCore.poisson_add_right
+#print axioms CannasHarness.Smooth.Ch22LiePoissonCore.poisson_smul_right
+#print axioms CannasHarness.Smooth.Ch22LiePoissonCore.poisson_skew
+#print axioms CannasHarness.Smooth.Ch22LiePoissonCore.poisson_mul_left
+#print axioms CannasHarness.Smooth.Ch22LiePoissonCore.poisson_add_left
+#print axioms CannasHarness.Smooth.Ch22LiePoissonCore.poisson_smul_left
+#print axioms CannasHarness.Smooth.Ch22LiePoissonCore.poisson_linear

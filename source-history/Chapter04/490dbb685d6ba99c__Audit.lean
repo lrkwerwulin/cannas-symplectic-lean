@@ -1,0 +1,4 @@
+import CannasHarness.Chapter04HW1
+
+#print axioms CannasHarness.Smooth.Ch04HW1.length_invariant_under_reparametrization
+#print axioms CannasHarness.Smooth.Ch04HW1.homework_4_1_verified

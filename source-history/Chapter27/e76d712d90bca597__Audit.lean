@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27CriticalLevelTransversality
+#print axioms CannasHarness.Chapter27CriticalLevelTransversality.independent_pairing_surjective
+#print axioms CannasHarness.Chapter27CriticalLevelTransversality.restricted_differentials_surjective

@@ -1,0 +1,4 @@
+import CannasHarness.NativeFaithfulIntegralBasis
+#print axioms CannasHarness.NativeDelzant.faithful_weightMap_integer_preimage
+#print axioms CannasHarness.NativeDelzant.faithful_weightMap_realEquiv_integerInverse
+#print axioms CannasHarness.NativeDelzant.torusFixedPointRepresentation_integralWeightInverse

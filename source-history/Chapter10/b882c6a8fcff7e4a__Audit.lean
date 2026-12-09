@@ -1,0 +1,6 @@
+import CannasHarness.CodexAIGCChapter10GrayGivenFlowTransport
+
+#print axioms CannasHarness.Smooth.Ch10GrayGivenFlowTransport.observed_continuousOn
+#print axioms CannasHarness.Smooth.Ch10GrayGivenFlowTransport.observed_hasDerivAt
+#print axioms CannasHarness.Smooth.Ch10GrayGivenFlowTransport.genuine_gray_conformal_transport
+#print axioms CannasHarness.Smooth.Ch10GrayGivenFlowTransport.grayStability_of_closedStripFlow

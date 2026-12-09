@@ -1,0 +1,5 @@
+import NativeDHTranslationFlowCollar
+set_option format.width 1000
+#print axioms NativeDHTranslationFlowCollar.flowCollar_readout
+#print axioms NativeDHTranslationFlowCollar.flowCollarHomeomorph
+#print axioms NativeDHTranslationFlowCollar.flowCollar_fixes_zero

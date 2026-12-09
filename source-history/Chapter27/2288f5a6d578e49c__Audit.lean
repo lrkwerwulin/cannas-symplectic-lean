@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27FlatBaseConstant
+#print axioms CannasHarness.Smooth.Ch27FlatBaseConstant.flatBase_constant
+#print axioms CannasHarness.Smooth.Ch27FlatBaseConstant.normalRay_taylorIntegral_from_center

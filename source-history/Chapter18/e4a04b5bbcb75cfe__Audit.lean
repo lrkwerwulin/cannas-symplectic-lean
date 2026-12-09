@@ -1,0 +1,2 @@
+import CannasHarness.CannasSix.Ch18.SignedPicardFieldPreservation
+#print axioms CannasHarness.Smooth.Ch18SignedPicardPreservation.signedPicard_carries_commutingVector

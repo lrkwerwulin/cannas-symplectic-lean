@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27SignedChartSlices
+#print axioms CannasHarness.Chapter27SignedChartSlices.signedChart_exists_open_pathConnected_slices

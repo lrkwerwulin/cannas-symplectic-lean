@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27UniformAbsentGroupSide
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.nearby_group_subset_open_refinement
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.nearby_group_empty_on_absent_side

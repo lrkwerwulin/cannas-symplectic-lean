@@ -1,0 +1,4 @@
+import CannasHarness.NativeFixedPointLowerBound
+set_option format.width 2000
+#print axioms CannasHarness.Smooth.Ch27NativeFixedPointLowerBound.infinitesimally_effective_of_effective
+#print axioms CannasHarness.Smooth.Ch27NativeFixedPointLowerBound.actualMomentMap_effective_fixed_lower_bound

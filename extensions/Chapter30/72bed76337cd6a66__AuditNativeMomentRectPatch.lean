@@ -1,0 +1,12 @@
+import CannasHarness.CodexAIGCChapter30NativeMomentRectPatch
+
+open CannasHarness.Smooth.Ch30CartanPrincipal
+
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativePeriodOneMomentEquation
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativePeriodOneMoment_regular_of_free
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativePeriodOneMoment_invariant
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeProperFreeMoment_exists_regular_compact_band
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeRegularZeroMoment_exists_rectangularPatch
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeCircleZeroMoment_exists_rectangularPatch
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMomentPatch_inverse_transverse
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMomentRectangularPatch_literalFiberHomeomorph

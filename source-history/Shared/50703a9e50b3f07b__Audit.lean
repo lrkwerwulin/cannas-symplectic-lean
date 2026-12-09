@@ -1,0 +1,2 @@
+import CannasHarness.JointPartialLevelNormal
+#print axioms CannasHarness.Smooth.Ch27JointPartialLevelNormal.actual_regular_partial_level_normal_chart

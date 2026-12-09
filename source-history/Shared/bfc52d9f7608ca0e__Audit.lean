@@ -1,0 +1,4 @@
+import CannasHarness.NativeVertexFiberGerm
+#print axioms CannasHarness.Smooth.Ch28NativeVertexFiberGerm.dense_direction_maximum_is_fixed
+#print axioms CannasHarness.Smooth.Ch28NativeVertexFiberGerm.dense_direction_maximum_fiber_fixed
+#print axioms CannasHarness.Smooth.Ch28NativeVertexFiberGerm.image_germ_eq_of_singleton_fiber

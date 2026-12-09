@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27SmoothNormalCoefficient
+#print axioms CannasHarness.Smooth.Ch27SmoothNormalCoefficient.normalBilinearCoefficient_contDiffOn

@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27CanonicalNormalParity
+#print axioms CannasHarness.Smooth.Ch27CanonicalNormalParity.even_ranks_of_canonical_skew_normal_image

@@ -1,0 +1,6 @@
+import NativeRelativeFormExactness
+set_option format.width 1000
+#print axioms NativeRelativeFormHomotopy.hasDerivAt_pullbackPath
+#print axioms NativeRelativeFormHomotopy.derivativeIntegrand_alternation
+#print axioms NativeRelativeFormHomotopy.fderiv_oneForm_alternation
+#print axioms NativeRelativeFormHomotopy.relative_cylinder_primitive

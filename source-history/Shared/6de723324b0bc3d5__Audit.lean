@@ -1,0 +1,11 @@
+import CannasHarness.NativeCoordinateRotation
+#print axioms CannasHarness.NativeDelzant.coordinateRotation_zero
+#print axioms CannasHarness.NativeDelzant.coordinateRotation_add
+#print axioms CannasHarness.NativeDelzant.coordinateRotation_continuous
+#print axioms CannasHarness.NativeDelzant.coordinateEnergy_line
+#print axioms CannasHarness.NativeDelzant.coordinateRotation_velocity
+#print axioms CannasHarness.NativeDelzant.coordinateRotation_hamiltonianLine
+#print axioms CannasHarness.NativeDelzant.standardMoment_invariant
+#print axioms CannasHarness.NativeDelzant.standardMoment_hamiltonianLine
+#print axioms CannasHarness.NativeDelzant.standardRotationVelocity_actual
+#print axioms CannasHarness.NativeDelzant.standardOmega_invariant

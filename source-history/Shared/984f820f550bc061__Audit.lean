@@ -1,0 +1,4 @@
+import CannasHarness.NativeCriticalTangentSymplectic
+#print axioms CannasHarness.Smooth.Ch27NativeCriticalTangentSymplectic.loweringBilinear
+#print axioms CannasHarness.Smooth.Ch27NativeCriticalTangentSymplectic.restricted_lowering_injective
+#print axioms CannasHarness.Smooth.Ch27NativeCriticalTangentSymplectic.actualMomentCriticalTangent_nondegenerate

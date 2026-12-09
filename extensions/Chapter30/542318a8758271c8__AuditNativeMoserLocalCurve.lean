@@ -1,0 +1,16 @@
+import CannasHarness.CodexAIGCChapter30NativeMoserLocalCurve
+
+open CannasHarness.Smooth.Ch30CartanPrincipal
+
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserLocalCurveAt
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserAutonomous
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserAutonomous_contMDiffAt
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserAutonomous_exists
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserAutonomous_unique
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserAutonomous_time
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserAutonomous_project_curve
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserLocalCurve_lift
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserLocalCurve_exists_unique
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserLocalCurve_firstIntegral
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserLocalCurve_exists_unique
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserLocalCurve_preserves_moment

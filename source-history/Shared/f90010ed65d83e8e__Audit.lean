@@ -1,0 +1,5 @@
+import CannasHarness.BoxGlobalConnectivity
+set_option format.width 2000
+#print axioms CannasHarness.Topology.Ch27BoxGlobalConnectivity.finiteLevelComponents
+#print axioms CannasHarness.Topology.Ch27BoxGlobalConnectivity.singleComponentSlices
+#print axioms CannasHarness.Topology.Ch27BoxGlobalConnectivity.connected_nonempty_fiber

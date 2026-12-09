@@ -1,0 +1,6 @@
+import CannasHarness.NativeDelzantReindexSlices
+#print axioms CannasHarness.Delzant.nativeReindexFace_basis
+#print axioms CannasHarness.Delzant.nativeReindex_sliceMoment
+#print axioms CannasHarness.Delzant.nativeReindex_sliceDomain
+#print axioms CannasHarness.Delzant.nativeReindex_fillSlice
+#print axioms CannasHarness.Delzant.nativeReindex_vertexInverseChart

@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27PartialLevelKernelProduct
+#print axioms CannasHarness.Chapter27PartialLevelKernelProduct.exists_partialLevelKernelProduct

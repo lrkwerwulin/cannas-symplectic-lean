@@ -1,0 +1,4 @@
+import CannasHarness.NativeEquivariantSlice
+#print axioms CannasHarness.NativeEquivariantSlice.coreOfForm
+#print axioms CannasHarness.NativeEquivariantSlice.isometryOfCore
+#print axioms CannasHarness.NativeEquivariantSlice.exists_equivariant_symplectic_slice

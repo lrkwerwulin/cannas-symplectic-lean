@@ -1,0 +1,2 @@
+import CannasHarness.NativeAbstractFacetDimension
+#print axioms CannasHarness.Delzant.nativeAbstractOutwardRow_isFacet

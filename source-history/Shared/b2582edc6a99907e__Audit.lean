@@ -1,0 +1,6 @@
+import CannasHarness.NativeToricManifold
+set_option format.width 2000
+#print axioms CannasHarness.Smooth.Ch27NativeToricManifold.NativeToricManifold
+#print axioms CannasHarness.Smooth.Ch27NativeToricManifold.PeriodOneToricManifold
+#print axioms CannasHarness.Smooth.Ch27NativeToricManifold.actualMomentComponents_poisson_pair_zero
+#print axioms CannasHarness.Smooth.Ch27NativeToricManifold.actualToricMoment_integrable_algebraicCriterion

@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27AmbientKernelFiber
+#print axioms CannasHarness.Smooth.Ch27AmbientKernelFiber.isConnected_attainedFiber_of_ambient_kernel_contractions

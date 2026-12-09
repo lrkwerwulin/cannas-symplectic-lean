@@ -1,0 +1,5 @@
+import CannasHarness.CodexAIGCChapter27FlatNormalRays
+#print axioms CannasHarness.Smooth.Ch27FlatNormalRays.normalRay_hasDerivAt
+#print axioms CannasHarness.Smooth.Ch27FlatNormalRays.normalRay_first_deriv
+#print axioms CannasHarness.Smooth.Ch27FlatNormalRays.normalRay_second_deriv
+#print axioms CannasHarness.Smooth.Ch27FlatNormalRays.normalRay_zero_slope

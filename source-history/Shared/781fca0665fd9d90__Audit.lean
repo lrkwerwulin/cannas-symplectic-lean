@@ -1,0 +1,5 @@
+import CannasHarness.NativeFacetCensus
+#print axioms CannasHarness.Delzant.nativeExists_openSegment_of_affineInterior
+#print axioms CannasHarness.Delzant.nativeExtreme_contains_of_intrinsicInterior
+#print axioms CannasHarness.Delzant.nativeExtreme_eq_of_finrank
+#print axioms CannasHarness.Delzant.nativeHalfspace_facet_eq_row

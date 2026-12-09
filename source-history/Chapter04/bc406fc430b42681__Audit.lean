@@ -1,0 +1,8 @@
+import CannasHarness.Chapter04SmoothDistance
+
+#print axioms CannasHarness.Smooth.Ch04SmoothDistance.exists_smooth_same_riemannianLength
+#print axioms CannasHarness.Smooth.Ch04SmoothDistance.isPiecewiseSmoothPath_of_contMDiffOn
+#print axioms CannasHarness.Smooth.Ch04SmoothDistance.piecewiseLengthSet_eq_smoothLengthSet
+#print axioms CannasHarness.Smooth.Ch04SmoothDistance.riemannianDistance_eq_smoothInf
+#print axioms CannasHarness.Smooth.Ch04SmoothDistance.riemannianDistance_le_smoothLength
+#print axioms CannasHarness.Smooth.Ch04SmoothDistance.smooth_length_minimum_iff_distance

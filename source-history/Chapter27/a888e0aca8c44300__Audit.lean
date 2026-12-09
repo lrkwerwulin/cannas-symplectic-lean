@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27HeightSideChartProfiles
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.CriticalChart.heightSideProfile
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.heightSideProfile_of_twoSidedSections
+#print axioms CannasHarness.Smooth.Ch27QuadraticSlice.hasSideClassifyingCover_of_openProfiles

@@ -1,0 +1,4 @@
+import CannasHarness.BookPolarMetricUniqueness
+
+#print axioms CannasHarness.BookPolarMetricUniqueness.fixedPolar_unique
+#print axioms CannasHarness.BookPolarMetricUniqueness.metricPolar_unique

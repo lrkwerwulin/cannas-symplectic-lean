@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27FiniteCentralComponents
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.components_open_of_open_preconnected_cover
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.finite_clopen_components_of_open_preconnected_cover

@@ -1,0 +1,2 @@
+import CannasHarness.CannasSix.Ch18.ChartCommutingLieBracket
+#print axioms CannasHarness.Smooth.Ch18ChartBracket.coordinateField_commute_of_mlieBracket_eq_zero

@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27SignedChartTransfer
+#print axioms CannasHarness.Smooth.Ch27SignedChartTransfer.signedHeight
+#print axioms CannasHarness.Smooth.Ch27SignedChartTransfer.transfer_signed_height

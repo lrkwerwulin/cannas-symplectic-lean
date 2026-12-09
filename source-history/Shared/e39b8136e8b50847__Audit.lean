@@ -1,0 +1,4 @@
+import CannasHarness.NativeCompactAbelianBochner
+#print axioms CannasHarness.NativeDelzant.compactGroupProbabilityHaar_probability
+#print axioms CannasHarness.NativeDelzant.compactGroupProbabilityHaar_rightInvariant
+#print axioms CannasHarness.NativeDelzant.compactAbelianAction_actual_bochner

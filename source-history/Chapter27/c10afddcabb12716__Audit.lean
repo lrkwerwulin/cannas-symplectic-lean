@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27NormalSignSplit
+#print axioms CannasHarness.Smooth.Ch27NormalSignSplit.exists_euclidean_split_of_diagonal

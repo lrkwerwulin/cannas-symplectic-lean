@@ -1,0 +1,4 @@
+import CannasHarness.SignedNormalBlocks
+set_option format.width 2000
+#print axioms CannasHarness.Linear.Ch27SignedNormalBlocks.signedBlocks
+#print axioms CannasHarness.Linear.Ch27SignedNormalBlocks.evenBlockZeroOrLarge

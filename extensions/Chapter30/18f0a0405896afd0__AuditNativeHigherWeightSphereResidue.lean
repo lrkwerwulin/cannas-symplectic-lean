@@ -1,0 +1,54 @@
+import CannasHarness.CodexAIGCChapter30NativeHigherWeightSphereResidue
+
+open CannasHarness.Smooth.Ch30CartanPrincipal
+
+#print axioms CannasHarness.Smooth.NativeHigherWeight.covectorVolume_two_eval
+#print axioms CannasHarness.Smooth.NativeHigherWeight.wedgeTwo_covectorVolume_two
+#print axioms CannasHarness.Smooth.NativeHigherWeight.wedgeTwo_covectorVolume_cons
+#print axioms CannasHarness.Smooth.NativeHigherWeight.blockArea
+#print axioms CannasHarness.Smooth.NativeHigherWeight.sigma_curvature_weight_sum
+#print axioms CannasHarness.Smooth.NativeHigherWeight.wedgeTwoLeft
+#print axioms CannasHarness.Smooth.NativeHigherWeight.wedgeTwoRight
+#print axioms CannasHarness.Smooth.NativeHigherWeight.wordCovectors
+#print axioms CannasHarness.Smooth.NativeHigherWeight.pairIndex
+#print axioms CannasHarness.Smooth.NativeHigherWeight.pairIndex_val
+#print axioms CannasHarness.Smooth.NativeHigherWeight.wordCovectors_pair
+#print axioms CannasHarness.Smooth.NativeHigherWeight.wordCoeff
+#print axioms CannasHarness.Smooth.NativeHigherWeight.wordTensor
+#print axioms CannasHarness.Smooth.NativeHigherWeight.sigma_curvature_formPower_words
+#print axioms CannasHarness.Smooth.NativeHigherWeight.wordTensor_zero_of_repeated
+#print axioms CannasHarness.Smooth.NativeHigherWeight.wordTensor_top_eq_of_perm
+#print axioms CannasHarness.Smooth.NativeHigherWeight.wordCoeff_top_eq_of_perm
+#print axioms CannasHarness.Smooth.NativeHigherWeight.sigma_curvature_topPower
+#print axioms CannasHarness.Smooth.NativeHigherWeight.orderedPairBasis
+#print axioms CannasHarness.Smooth.NativeHigherWeight.wordTensor_id_apply_det
+#print axioms CannasHarness.Smooth.NativeHigherWeight.sigma_curvature_topPower_orderedCoeff
+#print axioms CannasHarness.Smooth.NativeHigherWeight.sigma_curvature_unitBallIntegral
+#print axioms CannasHarness.Smooth.NativeHigherWeight.curryLeft_wedgeCovector
+#print axioms CannasHarness.Smooth.NativeHigherWeight.wedgeCovector_leftLinear
+#print axioms CannasHarness.Smooth.NativeHigherWeight.wedgeCovector_rightLinear
+#print axioms CannasHarness.Smooth.NativeHigherWeight.wedgeCovector_swap
+#print axioms CannasHarness.Smooth.NativeHigherWeight.wedgeTwo_decomposable_commute
+#print axioms CannasHarness.Smooth.NativeHigherWeight.insertTensor
+#print axioms CannasHarness.Smooth.NativeHigherWeight.insertedCovector
+#print axioms CannasHarness.Smooth.NativeHigherWeight.insertedCovector_area
+#print axioms CannasHarness.Smooth.NativeHigherWeight.insertion_decomposable
+#print axioms CannasHarness.Smooth.NativeHigherWeight.curvatureTensor
+#print axioms CannasHarness.Smooth.NativeHigherWeight.curvature_insert_sum
+#print axioms CannasHarness.Smooth.NativeHigherWeight.curvature_wedge_commute_covector
+#print axioms CannasHarness.Smooth.NativeHigherWeight.curvaturePower
+#print axioms CannasHarness.Smooth.NativeHigherWeight.curvaturePower_insertion
+#print axioms CannasHarness.Smooth.NativeHigherWeight.curvature_radialCovector
+#print axioms CannasHarness.Smooth.NativeHigherWeight.spherePairDim
+#print axioms CannasHarness.Smooth.NativeHigherWeight.sphereAmbientPairDim
+#print axioms CannasHarness.Smooth.NativeHigherWeight.orderedPairBasis_reindex_sphere
+#print axioms CannasHarness.Smooth.NativeHigherWeight.sphereOutwardPairVolume
+#print axioms CannasHarness.Smooth.NativeHigherWeight.sphereOutwardPairVolume_same
+#print axioms CannasHarness.Smooth.NativeHigherWeight.sphereOutwardPairVolume_smooth
+#print axioms CannasHarness.Smooth.NativeHigherWeight.radial_sigma_wedge_eq_contraction
+#print axioms CannasHarness.Smooth.NativeHigherWeight.sphereAngularTop_eq_outwardDensity
+#print axioms CannasHarness.Smooth.NativeHigherWeight.spherePairTangentBasis
+#print axioms CannasHarness.Smooth.NativeHigherWeight.sphereOutwardPairVolume_frame_ne_zero
+#print axioms CannasHarness.Smooth.NativeHigherWeight.sphereCone_ratio_frame_independent
+#print axioms CannasHarness.Smooth.NativeHigherWeight.sphereConeIntegral
+#print axioms CannasHarness.Smooth.NativeHigherWeight.sphereAngularTop_coneIntegral

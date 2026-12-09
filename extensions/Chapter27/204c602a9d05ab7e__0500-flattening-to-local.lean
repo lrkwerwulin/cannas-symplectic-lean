@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27FlatteningToLocalModel
+#print axioms CannasHarness.Smooth.Ch27FlatteningToLocalModel.localHeightModelAt_of_flattening

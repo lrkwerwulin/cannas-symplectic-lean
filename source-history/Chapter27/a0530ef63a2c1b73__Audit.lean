@@ -1,0 +1,6 @@
+import CannasHarness.CodexAIGCChapter27LevelComponentQuotient
+#print axioms CannasHarness.Chapter27LevelComponentQuotient.componentSetoid
+#print axioms CannasHarness.Chapter27LevelComponentQuotient.project_eq_iff
+#print axioms CannasHarness.Chapter27LevelComponentQuotient.continuous_descendedHeight
+#print axioms CannasHarness.Chapter27LevelComponentQuotient.isOpen_project_image
+#print axioms CannasHarness.Chapter27LevelComponentQuotient.t2_componentQuotient_of_compact_slabs

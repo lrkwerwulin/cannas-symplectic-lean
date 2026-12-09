@@ -1,0 +1,4 @@
+import CannasHarness.Chapter04FiniteFlatten
+
+#print axioms CannasHarness.Smooth.Ch04FiniteFlatten.CollaredTrace
+#print axioms CannasHarness.Smooth.Ch04FiniteFlatten.exists_collaredTrace

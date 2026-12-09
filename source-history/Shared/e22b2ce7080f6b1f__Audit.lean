@@ -1,0 +1,3 @@
+import CannasHarness.PartialChartHessian
+#print axioms CannasHarness.Smooth.Ch27PartialChartHessian.inverse_fderiv_eq_id
+#print axioms CannasHarness.Smooth.Ch27PartialChartHessian.hessian_in_normalized_partial_chart

@@ -1,0 +1,2 @@
+import CannasHarness.ActualChartNormalCompare
+#print axioms CannasHarness.Smooth.Ch27ActualChartNormalCompare.actual_chart_normal_compare

@@ -1,0 +1,5 @@
+import CannasHarness.CodexAIGCChapter27AveragedOperator
+#print axioms CannasHarness.Smooth.Ch27AveragedOperator.coefficient
+#print axioms CannasHarness.Smooth.Ch27AveragedOperator.coefficient_center
+#print axioms CannasHarness.Smooth.Ch27AveragedOperator.coefficient_pairing
+#print axioms CannasHarness.Smooth.Ch27AveragedOperator.coefficient_norm_sub_le

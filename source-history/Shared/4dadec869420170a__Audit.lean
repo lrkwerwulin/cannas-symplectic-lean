@@ -1,0 +1,3 @@
+import CannasHarness.DenseLineClosedConvex
+set_option format.width 2000
+#print axioms CannasHarness.DenseLineClosedConvex.convex_range_of_dense_connected_slices

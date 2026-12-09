@@ -1,0 +1,14 @@
+import CannasHarness.CodexAIGCChapter03CotangentFiberLagrangian
+
+open CannasHarness.Smooth.Ch03Cotangent
+#print axioms fiberInclusion
+#print axioms fiberInclusion_proj
+#print axioms range_fiberInclusion
+#print axioms fiberInclusion_isClosedEmbedding
+#print axioms fiberInclusion_contMDiff
+#print axioms fiberInclusion_mfderiv_injective
+#print axioms fiberInclusion_closedSmoothEmbedding
+#print axioms fiberInclusion_half_dimension
+#print axioms fiberLagrangianStatement
+#print axioms fiberInclusion_pullback_canonical
+#print axioms fiberLagrangian

@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27ReparametrizeHeight
+#print axioms CannasHarness.Smooth.Ch27ReparametrizeHeight.reparametrize_centered_height

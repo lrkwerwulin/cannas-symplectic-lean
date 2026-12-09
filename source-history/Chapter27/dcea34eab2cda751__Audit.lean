@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27SignatureEuclidean
+#print axioms CannasHarness.Chapter27SignatureEuclidean.exists_signed_euclidean_coordinates

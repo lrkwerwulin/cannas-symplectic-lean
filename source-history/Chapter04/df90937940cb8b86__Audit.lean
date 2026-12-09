@@ -1,0 +1,7 @@
+import CannasHarness.Chapter04SignedDistance
+
+#print axioms CannasHarness.Smooth.Ch04SignedDistance.realizingAction_eq_squaredDistance
+#print axioms CannasHarness.Smooth.Ch04SignedDistance.negativeHalfSquaredDistance_eq_energy
+#print axioms CannasHarness.Smooth.Ch04SignedDistance.metricCovector
+#print axioms CannasHarness.Smooth.Ch04SignedDistance.negativeHalfSquaredDistance_signed_partials
+#print axioms CannasHarness.Smooth.Ch04SignedDistance.generatingRelation_eq_metricEndpointPairs

@@ -1,0 +1,3 @@
+import CannasHarness.ClosedSubgroupIntegralAnnihilator
+set_option format.width 2000
+#print axioms CannasHarness.ClosedSubgroupIntegralAnnihilator.exists_integral_annihilator

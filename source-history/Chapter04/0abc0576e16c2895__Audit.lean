@@ -1,0 +1,3 @@
+import CannasHarness.Chapter04LocalEndpointVariation
+
+#print axioms CannasHarness.Smooth.Ch04LocalEndpointVariation.minimizing_nativeNegativeAction_hasDerivAt_chartEndpoints

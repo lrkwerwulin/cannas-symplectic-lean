@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27SignedQuotientChart
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.signedLocalSupport_cases
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.signed_band_to_open_quotient_charts

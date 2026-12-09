@@ -1,0 +1,63 @@
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchGlobalPivotCharts
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchGlobalSmooth
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchGlobalProjection
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchGlobalDiskRead
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchGlobalDiskDifferentials
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchIntrinsicForm
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchIntrinsicSymplectic
+
+open CannasHarness.Delzant.Ch29Hirzebruch
+
+#print axioms hirzPivotClass_isOpenEmbedding
+#print axioms hirzPivotChart
+#print axioms hirzPivotChart_source
+#print axioms hirzPivotChart_target
+#print axioms hirzPivotChart_symm
+#print axioms hirzPivotClass_base_mem
+#print axioms hirzPivotClass_bundle_coords
+#print axioms hirzPivotChart_source_base
+#print axioms hirzPivotChart_source_fiber
+#print axioms hirzPivotChart_read
+#print axioms hirzPivotCharts_cover
+#print axioms hirzHopfAffineCoords_contMDiffOn
+#print axioms hirzPivotChanges_contDiffOn
+#print axioms hirzQuotientChartedSpace
+#print axioms hirzPivotChart_mem_atlas
+#print axioms hirzQuotientIsManifold
+#print axioms hirzPivotChart_contMDiffOn
+#print axioms hirzPivotClass_contMDiff
+#print axioms hirzClass_contMDiff_of_ambient
+#print axioms hirzReductionDiskClass_contMDiff
+#print axioms hirzReductionDiskRead
+#print axioms hirzReductionDiskRead_eq
+#print axioms hirzReductionDiskRead_mem
+#print axioms hirzReductionDiskRead_contMDiffOn
+#print axioms hirzReductionDiskExtension
+#print axioms hirzReductionDiskExtension_eq
+#print axioms hirzReductionDiskExtension_mem
+#print axioms hirzReductionDiskExtension_contMDiffOn
+#print axioms hirzReductionRead_extension
+#print axioms hirzReductionExtension_read
+#print axioms hirzReductionReadDiff
+#print axioms hirzReductionExtDiff
+#print axioms hirzReductionDerivative_right
+#print axioms hirzReductionDerivative_left
+#print axioms hirzReductionDiskTransitionDomain
+#print axioms hirzReductionDiskTransitionDomain_open
+#print axioms hirzReductionDiskTransitionMap
+#print axioms hirzReductionDiskTransition_contDiffOn
+#print axioms hirzReductionDiskTransition_disk
+#print axioms hirzReductionDiskTransition_orbit
+#print axioms hirzReductionDiskTransition_deriv
+#print axioms hirzReducedCoefficients
+#print axioms hirzReducedCoefficients_compatible
+#print axioms hirzLocalIntrinsicForm
+#print axioms hirzLocalIntrinsicForm_agree
+#print axioms hirzReductionCover_point
+#print axioms hirzIntrinsicReducedForm
+#print axioms hirzIntrinsicReducedForm_eq_local
+#print axioms hirzIntrinsicReducedForm_pullback_disk
+#print axioms hirzIntrinsicReducedForm_smooth
+#print axioms hirzIntrinsicReducedForm_closed
+#print axioms hirzIntrinsicReducedForm_nondegenerate
+#print axioms hirzIntrinsicReducedSymplectic

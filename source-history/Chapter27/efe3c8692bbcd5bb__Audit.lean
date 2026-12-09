@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27ZeroFieldPairingDerivative
+#print axioms CannasHarness.Smooth.Ch27ZeroFieldPairingDerivative.hessian_eq_pairing_linearized_field

@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter10GrayExtensionReduction
+
+#print axioms CannasHarness.Smooth.Ch10GrayExtensionReduction.grayStability_of_nativeExtensionAndLocalGerms

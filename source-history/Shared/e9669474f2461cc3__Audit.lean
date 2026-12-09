@@ -1,0 +1,9 @@
+import NativeDelzantFacetFromEdges
+set_option format.width 1000
+#print axioms NativeDelzantVertexCone.actualRowValue_eq_neg_repr
+#print axioms NativeDelzantVertexCone.actualRowValue_eq_bound_iff
+#print axioms NativeDelzantVertexCone.actualEqualityFace_eq_vertexRowFace
+#print axioms NativeDelzantVertexCone.actualHull_vectorSpan_eq_top
+#print axioms NativeDelzantVertexCone.actualRow_continuous
+#print axioms NativeDelzantVertexCone.actualRow_isNonemptyFacet
+#print axioms NativeDelzantVertexCone.actualRows_exhaust_nonemptyFacets

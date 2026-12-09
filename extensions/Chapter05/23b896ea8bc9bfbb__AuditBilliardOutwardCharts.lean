@@ -1,0 +1,40 @@
+import CannasHarness.CodexAIGCChapter05BilliardOutwardLift
+
+open CannasHarness.Smooth.Ch05Billiard
+
+#print axioms HasOutwardBoundaryChart
+#print axioms positiveFlight_unique_boundaryHit
+#print axioms eq_of_tangential_normal_eq
+#print axioms eventually_flight_negative
+#print axioms arcBoundaryCurve_unitSpeed
+#print axioms PeriodicUnitBoundary
+#print axioms graphTangentCoordinate
+#print axioms graphNormalVector
+#print axioms graphTangentCoordinate_self
+#print axioms graphTangentCoordinate_normal
+#print axioms graphNormalCoordinate_tangent
+#print axioms graphNormalCoordinate_normal
+#print axioms graphCoordinates_injective
+#print axioms graphTangentCoordinate_linearPair
+#print axioms graphNormalCoordinate_linearPair
+#print axioms graphSignedHeight
+#print axioms graphSignedHeight_base
+#print axioms graphSignedHeight_continuous
+#print axioms graphSignedHeight_hasFDerivAt
+#print axioms graphShearMap
+#print axioms graphShearInv
+#print axioms graphShearMap_inverse
+#print axioms graphShearInv_inverse
+#print axioms graphShearHomeomorph
+#print axioms graphShearHomeomorph_base
+#print axioms FrontierIsGraphAt
+#print axioms support_strict_on_interior
+#print axioms preconnected_preimage_graphHomeomorph
+#print axioms outwardBoundaryChart_of_frontierGraph
+#print axioms outwardSign_from_one_mark
+#print axioms arcBoundary_periodicUnitBoundary_of_localGraphs
+#print axioms UniqueTangentContact
+#print axioms uniqueTangentContact_noOtherTablePoint
+#print axioms outwardSupport_of_uniqueTangentContact
+#print axioms outwardBoundaryChart_of_localFrontierGraph
+#print axioms outwardBoundaryChart_of_localGraph_uniqueTangent

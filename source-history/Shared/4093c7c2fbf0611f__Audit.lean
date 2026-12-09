@@ -1,0 +1,2 @@
+import CannasHarness.ActualPartialC2Coordinate
+#print axioms CannasHarness.Smooth.Ch27ActualPartialC2Coordinate.actual_regular_partial_moment_c2_coordinate

@@ -1,0 +1,3 @@
+import CannasHarness.CannasSix.Ch18.JointOrbitC1FromCoordinateFlows
+#check CannasHarness.Smooth.Ch18RegularCoordinateFlow.actualJointOrbitC1AtZero_of_coordinateC1
+#print axioms CannasHarness.Smooth.Ch18RegularCoordinateFlow.actualJointOrbitC1AtZero_of_coordinateC1

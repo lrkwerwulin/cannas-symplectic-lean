@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27HessianComplementForm
+#print axioms CannasHarness.Smooth.Ch27HessianComplementForm.projection_preserves_form

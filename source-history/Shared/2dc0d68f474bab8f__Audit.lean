@@ -1,0 +1,3 @@
+import CannasHarness.CriticalPartialSignedBox
+set_option format.width 2000
+#print axioms CannasHarness.Smooth.Ch27CriticalPartialSignedBox.actual_critical_partial_signed_box

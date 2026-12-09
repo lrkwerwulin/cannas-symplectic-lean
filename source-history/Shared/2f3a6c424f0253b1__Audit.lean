@@ -1,0 +1,3 @@
+import CannasHarness.NativeDelzantResidualStabilizers
+#print axioms CannasHarness.Delzant.nativeResidual_stabilizer_iff
+#print axioms CannasHarness.Delzant.nativeResidual_free_of_strict

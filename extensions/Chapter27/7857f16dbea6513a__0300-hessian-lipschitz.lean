@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27SmoothHessianLipschitz
+#print axioms CannasHarness.Smooth.Ch27SmoothHessianLipschitz.exists_ball_lipschitz_fderiv_fderiv

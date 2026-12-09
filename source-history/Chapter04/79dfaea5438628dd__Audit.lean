@@ -1,0 +1,5 @@
+import CannasHarness.Chapter04IntrinsicRestriction
+#print axioms CannasHarness.Smooth.Ch04IntrinsicRestriction.kineticDensity
+#print axioms CannasHarness.Smooth.Ch04IntrinsicRestriction.kinetic_manifoldAction
+#print axioms CannasHarness.Smooth.Ch04IntrinsicRestriction.kineticDensity_continuous
+#print axioms CannasHarness.Smooth.Ch04IntrinsicRestriction.distanceRealizer_restrict_actionMinimizer

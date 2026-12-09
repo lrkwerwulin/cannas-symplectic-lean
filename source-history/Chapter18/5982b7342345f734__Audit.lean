@@ -1,0 +1,5 @@
+import CannasHarness.CannasSix.Ch18.PuncturedPlaneNotAngleCylinder
+#print axioms CannasHarness.Smooth.Ch18PuncturedPlane.not_threeEscapingColours_angleCylinder
+#print axioms CannasHarness.Smooth.Ch18PuncturedPlane.twice_punctured_plane_not_angleCylinder
+#print axioms CannasHarness.Smooth.Ch18PuncturedPlane.origin_joinedIn_twice_punctured_plane
+#print axioms CannasHarness.Smooth.Ch18PuncturedPlane.twice_punctured_plane_pathConnected

@@ -1,0 +1,5 @@
+import CannasHarness.NativeAbstractSupportingRows
+#print axioms CannasHarness.Delzant.nativeAbstractOutwardRow_eval
+#print axioms CannasHarness.Delzant.nativeAbstractOutwardRow_primitive
+#print axioms CannasHarness.Delzant.nativeAbstractVertex_supporting_iff_edge_nonpos
+#print axioms CannasHarness.Delzant.nativeAbstractOutwardRow_supports

@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27FixedKernelCriticalChart
+#print axioms CannasHarness.Smooth.Ch27FixedKernelCriticalChart.exists_ambient_critical_chart_of_fixed_kernel

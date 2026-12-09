@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27FiniteNormalDual
+#print axioms CannasHarness.Smooth.Ch27FiniteNormalDual.normalDualEquiv
+#print axioms CannasHarness.Smooth.Ch27FiniteNormalDual.normalDualEquiv_apply

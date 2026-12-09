@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27SegmentIntegrable
+#print axioms CannasHarness.Smooth.Ch27SegmentIntegrable.segment_hessian_continuousOn
+#print axioms CannasHarness.Smooth.Ch27SegmentIntegrable.segment_hessian_integrable

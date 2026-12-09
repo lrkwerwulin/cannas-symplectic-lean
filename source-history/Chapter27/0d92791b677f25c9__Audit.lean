@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27SkewEvenDim
+#print axioms CannasHarness.Smooth.Ch27SkewEvenDim.even_card_of_nonsingular_skew

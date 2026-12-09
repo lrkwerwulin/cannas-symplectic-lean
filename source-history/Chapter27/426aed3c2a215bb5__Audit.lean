@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27RegularScalarCoordinate
+
+#print axioms CannasHarness.Chapter27RegularScalarCoordinate.regularScalar_local_linear_coordinate

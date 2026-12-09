@@ -1,0 +1,2 @@
+import CannasHarness.DenseDirectionSlice
+#print axioms CannasHarness.DenseDirectionSlice.exists_regular_slice_segment

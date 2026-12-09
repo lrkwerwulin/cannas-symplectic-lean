@@ -1,0 +1,7 @@
+import CannasHarness.NativeSliceComplement
+#print axioms CannasHarness.NativeSliceComplement.orbit_le_slice_orthogonal
+#print axioms CannasHarness.NativeSliceComplement.transverse_invariant
+#print axioms CannasHarness.NativeSliceComplement.kernel_inf_slice_orthogonal
+#print axioms CannasHarness.NativeSliceComplement.transverse_isCompl
+#print axioms CannasHarness.NativeSliceComplement.exists_isotropic_slice_orthogonal_complement
+#print axioms CannasHarness.NativeSliceComplement.correctedShear_equivariant

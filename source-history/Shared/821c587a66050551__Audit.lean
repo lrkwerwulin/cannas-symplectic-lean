@@ -1,0 +1,4 @@
+import CannasHarness.NativeFiniteSmoothAction
+#print axioms CannasHarness.NativeDelzant.finiteAction_chart_hasStrictFDerivAt
+#print axioms CannasHarness.NativeDelzant.finiteSmoothAction_eventuallyEq_id
+#print axioms CannasHarness.NativeDelzant.finiteSmoothAction_eq_id

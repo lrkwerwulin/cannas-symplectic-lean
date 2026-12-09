@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27SignedHeightPolarization
+#print axioms CannasHarness.Smooth.Ch27SignedHeightPolarization.bilinear_of_signed_diagonal
+#print axioms CannasHarness.Smooth.Ch27SignedHeightPolarization.matrix_congruence_of_signed_diagonal

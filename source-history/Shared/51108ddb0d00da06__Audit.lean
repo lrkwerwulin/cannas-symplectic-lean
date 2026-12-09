@@ -1,0 +1,3 @@
+import CannasHarness.NativeJointSymmetricSplit
+#print axioms CannasHarness.NativeDelzant.commutingSymmetric_jointSpan
+#print axioms CannasHarness.NativeDelzant.commutingSymmetric_jointOrthogonal

@@ -1,0 +1,6 @@
+import NativeDHCollarTangentEquivalence
+set_option format.width 1000
+#print axioms NativeDHCollarTangentEquivalence.normalColumn_moment
+#print axioms NativeDHCollarTangentEquivalence.normalColumn_bijective
+#print axioms NativeDHCollarTangentEquivalence.normalColumnEquiv_apply
+#print axioms NativeDHCollarTangentEquivalence.normalColumnEquiv_symm_moment

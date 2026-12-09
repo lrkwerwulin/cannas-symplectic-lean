@@ -1,0 +1,13 @@
+import CannasHarness.CodexAIGCChapter30NativeBookRealTopLocalization
+
+open CannasHarness.Smooth.Ch30CartanPrincipal
+
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.nativeTensorScalarPart
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.nativeTensorScalarPart_tmul
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.nativeTensorScalarPart_baseChange
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.nativeComplexifyScalar
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.nativeComplexifyScalar_tmul
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.nativeComplexifyScalar_part
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.nativeBookCartanLocalizationPart
+#print axioms CannasHarness.Smooth.Ch30CartanPrincipal.nativeBookCartanLocalizationPart_closed
+#print axioms CannasHarness.Smooth.NativeCartanExcision.nativeBookCartan_realTopIntegral_fixedPoints

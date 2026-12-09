@@ -1,0 +1,5 @@
+import NativeDHSaturatedStrip
+set_option format.width 1000
+#print axioms NativeDHSaturatedStrip.proper_moment_preimage_strip
+#print axioms NativeDHSaturatedStrip.compact_zeroSection_strip
+#print axioms NativeDHSaturatedStrip.restrict_to_saturated_strip

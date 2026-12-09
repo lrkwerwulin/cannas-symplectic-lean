@@ -1,0 +1,3 @@
+import CannasHarness.NativeMomentUnrestricted
+set_option format.width 2000
+#print axioms CannasHarness.Smooth.Ch27NativeMomentUnrestricted.actualMomentMap_connectedFibers_convex

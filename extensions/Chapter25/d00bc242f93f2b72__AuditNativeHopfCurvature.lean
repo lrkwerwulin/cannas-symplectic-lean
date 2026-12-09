@@ -1,0 +1,39 @@
+import CannasHarness.CodexAIGCChapter25NativeHopfCurvature
+
+open CannasHarness.Smooth.Ch25Hopf CannasHarness.Smooth.Ch11Sphere
+
+#print axioms hopfConnection
+#print axioms hopfConnection_eval
+#print axioms hopfAngle_eq_rotate
+#print axioms hopfAngleGenerator
+#print axioms hopfAngleGenerator_push
+#print axioms hopfAngleGenerator_eq_halfReeb
+#print axioms hopfConnection_normalized
+#print axioms hopfConnection_invariant
+#print axioms hopfConnection_smooth
+#print axioms hopfForm_exteriorDerivative_const_smul
+#print axioms hopfForm_pullback_const_smul
+#print axioms hopfForm_pullback_comp
+#print axioms hopfConnection_curvature_outward
+#print axioms hopfConnection_curvature_horizontal
+#print axioms hopfReducedAreaOnCP
+#print axioms hopfReducedAreaOnCP_pullback
+#print axioms hopfConnection_curvature_descends
+#print axioms hopfOutwardAmbientArea
+#print axioms hopfOutwardAmbientArea_eval
+#print axioms hopfOutwardArea
+#print axioms hopfOutwardArea_eval
+#print axioms hopfQuadraticDetIdentity
+#print axioms hx₀
+#print axioms hx₁
+#print axioms hy₀
+#print axioms hy₁
+#print axioms hopfQuadraticPush
+#print axioms hopfQuadraticPush_x
+#print axioms hopfQuadraticPush_y
+#print axioms hopfQuadraticPush_z
+#print axioms hopfQuadratic_pullback_outwardArea
+#print axioms sphereAlpha_eval
+#print axioms sphereAlpha_extDeriv
+#print axioms hopf_principal_local_trivializations
+#print axioms projectiveOneSphereDiffeomorph_proj

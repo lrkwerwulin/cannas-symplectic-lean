@@ -1,0 +1,5 @@
+import CannasHarness.CodexAIGCChapter06EndpointJetRealization
+
+#print axioms CannasHarness.Smooth.Ch06EndpointJetRealization.scaled_timeJetTerm_slice_deriv
+#print axioms CannasHarness.Smooth.Ch06EndpointJetRealization.slice_iteratedDeriv_eq_joint
+#print axioms CannasHarness.Smooth.Ch06EndpointJetRealization.exists_smooth_with_prescribed_time_jets

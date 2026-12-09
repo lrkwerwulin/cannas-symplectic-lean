@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter06CompactSuspension
+
+#print axioms CannasHarness.Smooth.Ch06CompactSuspension.timeDependentIsotopy_of_compactSuspendedGerms

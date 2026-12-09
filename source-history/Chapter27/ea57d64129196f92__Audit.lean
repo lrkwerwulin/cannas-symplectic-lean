@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27SignedPositiveSlice
+#print axioms CannasHarness.Chapter27SignedPositiveSlice.pathConnectedSpace_prod_explicit
+#print axioms CannasHarness.Chapter27SignedPositiveSlice.signedSlice
+#print axioms CannasHarness.Chapter27SignedPositiveSlice.signedSlice_pos_isPathConnected

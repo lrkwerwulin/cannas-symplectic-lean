@@ -1,0 +1,5 @@
+import CannasHarness.NativeActualHaarChart
+#print axioms CannasHarness.NativeActualHaarChart.stabRep
+#print axioms CannasHarness.NativeActualHaarChart.continuous_stabRep
+#print axioms CannasHarness.NativeActualHaarChart.continuous_actual_integrand
+#print axioms CannasHarness.NativeActualHaarChart.exists_actual_average

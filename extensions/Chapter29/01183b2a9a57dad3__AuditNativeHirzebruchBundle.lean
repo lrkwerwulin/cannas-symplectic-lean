@@ -1,0 +1,81 @@
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchFreeness
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchAction
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchNormalizedQuotient
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchTwist
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchBundleData
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchBundle
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchTransition
+
+open CannasHarness.Delzant.Ch29Hirzebruch
+
+#print axioms hirzLevelAction_free
+#print axioms hirzDiagonalSphere
+#print axioms hirzDiagonalSphere_0
+#print axioms hirzDiagonalSphere_1
+#print axioms hirzDiagonalSphere_eq_of_coords
+#print axioms hirzDiagonalSphere_one
+#print axioms hirzDiagonalSphere_continuous
+#print axioms hirzNormalizedScale
+#print axioms hirzLevelSpheres_equivariant
+#print axioms hirzNormalizedScale_action
+#print axioms hirzNormalizedAction
+#print axioms hirzNormalizedOrbitRel
+#print axioms hirzNormalizedOrbitRel_iff
+#print axioms hirzLevelSpheres_orbit_iff
+#print axioms hirzNormalizedQuotientHomeomorph
+#print axioms hirzTwist
+#print axioms hirzTwist_continuous
+#print axioms hirzTwist_one
+#print axioms hirzCoord_scale_0
+#print axioms hirzCoord_scale_1
+#print axioms hirzTwist_detwist
+#print axioms hirzClass
+#print axioms hirzBaseLevel
+#print axioms hirzBaseLevel_continuous
+#print axioms hirzBaseLevel_sameOrbit
+#print axioms hirzBase
+#print axioms hirzBase_continuous
+#print axioms hirzBundleOpen
+#print axioms hirzBundleOpen_isOpen
+#print axioms hirzRawOpen
+#print axioms hirzOpenClass
+#print axioms hirzOpenClass_isQuotient
+#print axioms hirzRawBaseSphere
+#print axioms hirzRawBaseSphere_continuous
+#print axioms hirzRawPhase
+#print axioms hirzRawPhase_continuous
+#print axioms hirzFiberRead
+#print axioms hirzFiberRead_continuous
+#print axioms hirzFiberRead_sameOrbit
+#print axioms hirzBundleForwardRaw
+#print axioms hirzBundleForwardRaw_continuous
+#print axioms hirzBundleForwardRaw_sameOrbit
+#print axioms hirzBundleOut
+#print axioms hirzOpenClass_bundleOut
+#print axioms hirzBundleForward
+#print axioms hirzBundleForward_class
+#print axioms hirzBundleForward_continuous
+#print axioms hirzHopfProjection_isOpenQuotient
+#print axioms hirzBaseSection
+#print axioms hirzBaseSection_projects
+#print axioms hirzBaseSection_continuous
+#print axioms hirzBundleBackRaw
+#print axioms hirzBundleBackRaw_continuous
+#print axioms hirzBundleBack
+#print axioms sphereFromProj_projects
+#print axioms hirzBundleBack_proj
+#print axioms hirzBundleBack_continuous
+#print axioms hirzBundleTrivialization
+#print axioms hirzBundleTrivialization_projects
+#print axioms hirzBundleOpens_cover
+#print axioms hirzProjectiveTwist
+#print axioms hirzProjectiveTwist_proj
+#print axioms hirzProjectiveTwist_continuous
+#print axioms hirzBundleBaseOverlap
+#print axioms hirzBundleTransitionPhase
+#print axioms hirzBundleTransitionPhase_continuous
+#print axioms hirzBundleTransitionPhase_formula
+#print axioms hirzBundleOverlapLift
+#print axioms hirzBundleOverlapLift_continuous
+#print axioms hirzBundleTransition_formula
+#print axioms hirzBundleTransition_continuous

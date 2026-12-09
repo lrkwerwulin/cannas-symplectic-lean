@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27CoordinateNormalDerivatives
+#print axioms CannasHarness.Smooth.Ch27CoordinateNormalDerivatives.normalBilinear_apply
+#print axioms CannasHarness.Smooth.Ch27CoordinateNormalDerivatives.coordinate_hasFDerivAt
+#print axioms CannasHarness.Smooth.Ch27CoordinateNormalDerivatives.coordinate_normalDifferential_hasFDerivAt

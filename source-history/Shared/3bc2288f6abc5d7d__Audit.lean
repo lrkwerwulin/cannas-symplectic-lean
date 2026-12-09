@@ -1,0 +1,2 @@
+import CannasHarness.NativeAbstractEdgeGeneration
+#print axioms CannasHarness.Delzant.nativeAbstractVertex_radial_iff_nonneg_sum

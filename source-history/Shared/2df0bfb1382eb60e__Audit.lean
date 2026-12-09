@@ -1,0 +1,9 @@
+import CannasHarness.BookSmoothMetricChartContributions
+
+#print axioms CannasHarness.Smooth.BookSmoothMetricChartContributions.exists_chartWeight
+#print axioms CannasHarness.Smooth.BookSmoothMetricChartContributions.ChartWeight.bilin
+#print axioms CannasHarness.Smooth.BookSmoothMetricChartContributions.ChartWeight.bilin_symm
+#print axioms CannasHarness.Smooth.BookSmoothMetricChartContributions.ChartWeight.bilin_diag_nonneg
+#print axioms CannasHarness.Smooth.BookSmoothMetricChartContributions.ChartWeight.bilin_outside
+#print axioms CannasHarness.Smooth.BookSmoothMetricChartContributions.ChartWeight.bilin_diag_pos
+#print axioms CannasHarness.Smooth.BookSmoothMetricChartContributions.ChartWeight.diagonal_smooth

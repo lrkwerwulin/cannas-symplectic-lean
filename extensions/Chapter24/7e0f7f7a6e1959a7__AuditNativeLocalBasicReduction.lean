@@ -1,0 +1,49 @@
+import CannasHarness.CodexAIGCChapter24NativeDiskFormClosed
+import CannasHarness.CodexAIGCChapter24NativeLinearDiskQuotientChart
+import CannasHarness.CodexAIGCChapter24NativeRegularLevelQuotientChart
+set_option autoImplicit false
+open CannasHarness.Smooth.Ch24FiniteSlice
+#print axioms momentLinear_mfderiv_eq_zero_of_level
+#print axioms NativeSmoothOverlapDisk.levelFace
+#print axioms NativeSmoothOverlapDisk.levelFace_tangent
+#print axioms native_inv_mfderiv_one_injective
+#print axioms NativeSmoothGaugeCorrection.mfderiv_move_on_orbit
+#print axioms NativeSmoothOverlapDisk.sliceTangent
+#print axioms NativeSmoothOverlapDisk.sliceTangent_injective
+#print axioms NativeSmoothOverlapDisk.move_mfderiv_sliceTangent
+#print axioms NativeSmoothOverlapDisk.sliceTangent_eq_orbit_only_zero
+#print axioms NativeSmoothOverlapDisk.tangentInMomentKernel
+#print axioms NativeSmoothOverlapDisk.tangentInMomentKernel_injective
+#print axioms NativeSmoothOverlapDisk.actual_tangent_splitting
+#print axioms nativeLevelAmbientBilin
+#print axioms nativeLevelAmbientBilin_eval
+#print axioms nativeLevelAmbientBilin_skew
+#print axioms nativeLevelAmbientBilin_nondegenerate
+#print axioms nativeLevelAmbientBilin_dMoment
+#print axioms nativeLevel_orthogonal_pair
+#print axioms nativeLevel_pairing_vertical_zero
+#print axioms nativeLevel_restricted_radical
+#print axioms nativeFixedAction_momentLinear_eq
+#print axioms nativeOrbit_mfderiv_mem_vertical
+#print axioms nativeVariableAction_mfderiv_apply
+#print axioms nativeForm_pullback_eval₂
+#print axioms nativeForm_pullback_comp_at
+#print axioms nativeEuclideanPullback
+#print axioms nativeLevel_basic_pullback_variable_move
+#print axioms nativeLevel_basic_pullback_of_eqOn_move
+#print axioms NativeSmoothOverlapDisk.restrictedForm
+#print axioms NativeSmoothOverlapDisk.restrictedForm_eval
+#print axioms NativeSmoothOverlapDisk.restrictedForm_nondegenerate
+#print axioms NativeSmoothOverlapDisk.restrictedForm_stabilizer_invariant
+#print axioms NativeOverlapLiftPatch.smooth_move
+#print axioms NativeOverlapLiftPatch.restrictedForm_pullback
+#print axioms nativeAlt₂_comp_contDiffAt
+#print axioms nativeEuclideanPullback_smooth_closed
+#print axioms NativeSmoothOverlapDisk.restrictedForm_smooth_closed
+#print axioms NativeRegularDiskChart.local_reduced_form
+#print axioms exists_nativeSmoothGaugeCorrection
+#print axioms momentRegular_exists_nativeSmoothOverlapDisk
+#print axioms exists_nativeOverlapLiftPatch
+#print axioms exists_nativeCommonDiskRefinement_at_overlap
+#print axioms nativeRegularDiskAtlas_of_regular
+#print axioms NativeRegularDiskChart.finrank_model

@@ -1,0 +1,3 @@
+import CannasHarness.NativeFixedPointCharacters
+#print axioms CannasHarness.NativeDelzant.unitaryCore_jointEigenvalue_character
+#print axioms CannasHarness.NativeDelzant.torusFixedPointRepresentation_unitaryCharacters

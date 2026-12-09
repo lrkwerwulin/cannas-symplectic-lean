@@ -1,0 +1,6 @@
+import CannasHarness.NativeConnectedSingularFibers
+set_option format.width 2000
+#print axioms CannasHarness.Smooth.Ch27NativeConnectedSingularFibers.ConnectedMomentFibers
+#print axioms CannasHarness.Smooth.Ch27NativeConnectedSingularFibers.connectedMomentFibers_zero
+#print axioms CannasHarness.Smooth.Ch27NativeConnectedSingularFibers.connectedMomentFibers_succ
+#print axioms CannasHarness.Smooth.Ch27NativeConnectedSingularFibers.actualMomentMap_all_fibers_preconnected_infinitesimal

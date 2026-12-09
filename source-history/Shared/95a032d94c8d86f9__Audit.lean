@@ -1,0 +1,6 @@
+import CannasHarness.NativeDelzantReindexQuotient
+#print axioms CannasHarness.Delzant.nativeReindex_torusProjection
+#print axioms CannasHarness.Delzant.nativeReindex_zeroLevel
+#print axioms CannasHarness.Delzant.nativeReindex_quotient
+#print axioms CannasHarness.Delzant.nativeReindex_quotient_moment
+#print axioms CannasHarness.Delzant.nativeReindex_quotient_residual

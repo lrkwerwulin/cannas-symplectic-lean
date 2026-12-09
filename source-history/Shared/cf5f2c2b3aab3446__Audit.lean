@@ -1,0 +1,2 @@
+import CannasHarness.ActualRegularPartialMomentChart
+#print axioms CannasHarness.Smooth.Ch27ActualRegularPartialMomentChart.actual_regular_partial_moment_critical_slice

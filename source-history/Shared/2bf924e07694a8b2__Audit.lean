@@ -1,0 +1,18 @@
+import CannasHarness.IntegralPivot
+set_option format.width 2000
+#print axioms CannasHarness.Smooth.Ch27IntegralPivot.pivotPrefix
+#print axioms CannasHarness.Smooth.Ch27IntegralPivot.pivotFull
+#print axioms CannasHarness.Smooth.Ch27IntegralPivot.pivotPrefix_nonpivot
+#print axioms CannasHarness.Smooth.Ch27IntegralPivot.pivotFull_nonpivot
+#print axioms CannasHarness.Smooth.Ch27IntegralPivot.pivotFull_atPivot
+#print axioms CannasHarness.Smooth.Ch27IntegralPivot.pivotPrefix_injective
+#print axioms CannasHarness.Smooth.Ch27IntegralPivot.pivotFull_bijective
+#print axioms CannasHarness.Smooth.Ch27IntegralPivot.pivotDual
+#print axioms CannasHarness.Smooth.Ch27IntegralPivot.pivotDual_zero_iff
+#print axioms CannasHarness.Smooth.Ch27IntegralPivot.pivotFull_torus_surjective
+#print axioms CannasHarness.Smooth.Ch27IntegralPivot.dualCoords
+#print axioms CannasHarness.Smooth.Ch27IntegralPivot.matrixCLM_single
+#print axioms CannasHarness.Smooth.Ch27IntegralPivot.pivotPrefix_column
+#print axioms CannasHarness.Smooth.Ch27IntegralPivot.pivotPrefix_dualCoords
+#print axioms CannasHarness.Smooth.Ch27IntegralPivot.pivotFull_dualCoords_prefix
+#print axioms CannasHarness.Smooth.Ch27IntegralPivot.pivotFull_dualCoords_last

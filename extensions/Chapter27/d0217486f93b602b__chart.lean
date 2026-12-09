@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27AutomaticMorseChart
+#print axioms CannasHarness.Smooth.Ch27AutomaticMorseChart.exists_frechet_quadratic_chart_of_local_lipschitz

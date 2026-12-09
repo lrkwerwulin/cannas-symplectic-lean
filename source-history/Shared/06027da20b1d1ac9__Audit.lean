@@ -1,0 +1,4 @@
+import CannasHarness.NativeFiniteManifoldChartBridge
+#print axioms CannasHarness.NativeDelzant.finiteCoordinateAction
+#print axioms CannasHarness.NativeDelzant.finiteCoordinateAction_eventually_mul
+#print axioms CannasHarness.NativeDelzant.finiteManifoldAction_eventuallyEq_id

@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27AmbientKernelProduct
+#print axioms CannasHarness.Smooth.Ch27AmbientKernelProduct.exists_criticalKernelProductChart_of_ambient

@@ -1,0 +1,8 @@
+import CannasHarness.CodexAIGCChapter10GrayNativeAtlas
+
+#print axioms CannasHarness.Smooth.Ch10GrayNativeAtlas.chartCovector_eval
+#print axioms CannasHarness.Smooth.Ch10GrayNativeAtlas.chartDerivative_left_inv
+#print axioms CannasHarness.Smooth.Ch10GrayNativeAtlas.chartInverseDerivative_left_inv
+#print axioms CannasHarness.Smooth.Ch10GrayNativeAtlas.inChart_exteriorDerivative
+#print axioms CannasHarness.Smooth.Ch10GrayNativeAtlas.chartExterior_eval
+#print axioms CannasHarness.Smooth.Ch10GrayNativeAtlas.chartCovector_contact_regular

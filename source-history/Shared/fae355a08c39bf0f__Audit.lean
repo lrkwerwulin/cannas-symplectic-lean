@@ -1,0 +1,5 @@
+import CannasHarness.NativeFiniteChartAverage
+#print axioms CannasHarness.NativeDelzant.finiteChartAverage
+#print axioms CannasHarness.NativeDelzant.finiteChartAverage_apply
+#print axioms CannasHarness.NativeDelzant.finiteChartAverage_hasStrictFDerivAt
+#print axioms CannasHarness.NativeDelzant.finiteChartAction_eventuallyEq_id

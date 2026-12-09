@@ -1,0 +1,6 @@
+import CannasHarness.CannasSix.Ch18.PointwiseCompleteArnoldLiouvilleCounterexample
+#print axioms CannasHarness.Smooth.Ch18PointwiseComplete.openSubtypeInclusion_hasMFDerivAt
+#print axioms CannasHarness.Smooth.Ch18PointwiseComplete.symplectic
+#print axioms CannasHarness.Smooth.Ch18PointwiseComplete.momentum_hamiltonian
+#print axioms CannasHarness.Smooth.Ch18PointwiseComplete.regular_zero
+#print axioms CannasHarness.Smooth.Ch18PointwiseComplete.integrable

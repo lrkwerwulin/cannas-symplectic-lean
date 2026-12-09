@@ -1,0 +1,2 @@
+import CannasHarness.CorrectedPartialHessian
+#print axioms CannasHarness.Smooth.Ch27CorrectedPartialHessian.corrected_regular_partial_moment_c2_hessian

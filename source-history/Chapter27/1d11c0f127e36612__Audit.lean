@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27ManifoldFlatteningCalculus
+#print axioms CannasHarness.Smooth.Ch27ManifoldFlatteningCalculus.coordinate_flattening_calculus

@@ -1,0 +1,6 @@
+import CannasHarness.NativeHaarChart
+#print axioms CannasHarness.NativeHaarChart.chartIntegrand_translate
+#print axioms CannasHarness.NativeHaarChart.averagedCoordinate_equivariant
+#print axioms CannasHarness.NativeHaarChart.averagedCoordinate_fixed_zero
+#print axioms CannasHarness.NativeHaarChart.averagedCenteredChart_equivariant
+#print axioms CannasHarness.NativeHaarChart.averagedCenteredChart_at_fixed

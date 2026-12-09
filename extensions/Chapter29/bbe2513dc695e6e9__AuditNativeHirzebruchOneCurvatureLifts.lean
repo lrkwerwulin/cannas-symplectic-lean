@@ -1,0 +1,42 @@
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchOneLiouville
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchOneLiftCurvature
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchOnePivotCurvature
+
+open CannasHarness.Delzant.Ch29Hirzebruch
+
+#print axioms hirzComplexPairing_product
+#print axioms hirzComplexPairing_realRadial
+#print axioms hirzLiouvilleComplex
+#print axioms hirzLiouvilleComplex_eval
+#print axioms hirzLiouvilleComplex_pullback_eval
+#print axioms hirzOneTripleFamily_contDiff
+#print axioms hirzOneRadialFamily_contDiff
+#print axioms hirzOneTripleFamily_fderiv
+#print axioms hirzOneRadialFamily_fderiv
+#print axioms hirzOneLiouville_lifts
+#print axioms hirzFlatCoeff
+#print axioms hirzFlat_pullbackValue
+#print axioms hirzFlat_pullback_contDiff
+#print axioms hirzFlat_pullback_differentiableAt
+#print axioms hirzFlat_extDeriv_pullback
+#print axioms hirzLiouvilleComplex_contDiff
+#print axioms hirzComplexCurvature
+#print axioms hirzComplexCurvature_eval
+#print axioms hirzOneCurvature_lifts
+#print axioms hirzAmbient_pullback_pair
+#print axioms hirzOneUnitPivotU
+#print axioms hirzOneUnitPivotV
+#print axioms hirzOneUnitPivotX
+#print axioms hirzOneUnitPivotU_unit
+#print axioms hirzOneUnitPivotV_unit
+#print axioms hirzOneUnitPivotX_unit
+#print axioms hirzOneUnitPivotU_contDiff
+#print axioms hirzOneUnitPivotV_contDiff
+#print axioms hirzOneUnitPivotX_contDiff
+#print axioms hirzOnePivotRadius
+#print axioms hirzOnePivotRadius_contDiff
+#print axioms hirzOnePivotRadius_squared
+#print axioms hirzOneUnitPivotX_ne_zero
+#print axioms hirzOneUnitPivotV_ne_zero
+#print axioms hirzOneIncidence_pivot_lifts
+#print axioms hirzOneIntrinsic_pivot_curvature

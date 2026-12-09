@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27FrechetMorseChart
+#print axioms CannasHarness.Smooth.Ch27FrechetMorseChart.exists_frechet_quadratic_chart

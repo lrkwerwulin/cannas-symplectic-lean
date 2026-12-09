@@ -1,0 +1,37 @@
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchFSAffineDifferential
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchFSAffineKernel
+import CannasHarness.CodexAIGCChapter29NativeHirzebruchFSEuclideanBridge
+
+open CannasHarness.Delzant.Ch29Hirzebruch
+
+#print axioms hirzFSNormDen
+#print axioms hirzFSCoeff
+#print axioms hirzFSNormDen_pos
+#print axioms hirzFSCoeff_pos
+#print axioms hirzFSCoeff_contDiff
+#print axioms hirzFSAffine_section_scaling
+#print axioms hirzFSAffineHom_energy
+#print axioms hirzFSCoeff_unit_equation
+#print axioms hirzFSCoeff_sq
+#print axioms hirzFSMetric
+#print axioms hirzFSNormDen_differentiable
+#print axioms hirzFSNormDen_fderiv
+#print axioms hirzFSCoeff_fderiv
+#print axioms hirzFSRawSection_fderiv_pivot
+#print axioms hirzFSRawSection_fderiv_succAbove
+#print axioms hirzFSSymplecticPair
+#print axioms hirzFSSymplecticPair_skew
+#print axioms hirzFSAffineCurvature_real_kernel
+#print axioms hirzFSPiEuclidean
+#print axioms hirzFSPiEuclidean_apply
+#print axioms hirzFSPiEuclidean_representative
+#print axioms hirzFSPiEuclidean_read_mk
+#print axioms hirzFSPiEuclidean_normDen
+#print axioms hirzFSPiEuclidean_inner_re
+#print axioms hirzFSPiEuclidean_inner_im
+#print axioms hirzFSMetric_symm
+#print axioms hirzFSEuclideanKernel
+#print axioms hirzFSAffineCurvature_hermitian_kernel
+#print axioms hirzFSNative_fromAffine_pullback
+#print axioms hirzFSEuclideanProjectiveChart
+#print axioms hirzFSEuclideanProjectiveChart_kernel

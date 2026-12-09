@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27SkewNormalComplement
+#print axioms CannasHarness.Smooth.Ch27SkewNormalComplement.isCompl_range_ker_of_inner_skew
+#print axioms CannasHarness.Smooth.Ch27SkewNormalComplement.restricted_range_injective_of_inner_skew

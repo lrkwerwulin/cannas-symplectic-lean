@@ -1,0 +1,8 @@
+import CannasHarness.CodexAIGCChapter30NativeMoserEquivariant
+
+open CannasHarness.Smooth.Ch30CartanPrincipal
+
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserSolvedOn_translate_Ioo
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserSolvedOn_center_Ioo
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserComparisonCurves_equivariant
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripMoserComparisonCurves_fixes_center

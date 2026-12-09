@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter06DirectionalTimeJets
+
+#print axioms CannasHarness.Smooth.Ch06DirectionalTimeJets.repeatedWithin_directionalWithin
+#print axioms CannasHarness.Smooth.Ch06DirectionalTimeJets.repeatedWithin_eq_iteratedFDerivWithin

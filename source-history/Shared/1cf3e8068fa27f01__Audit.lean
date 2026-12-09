@@ -1,0 +1,3 @@
+import CannasHarness.NativeCompactParametric
+#print axioms CannasHarness.NativeCompactParametric.compact_parameter_bound
+#print axioms CannasHarness.NativeCompactParametric.hasFDerivAt_compact_parameter_average

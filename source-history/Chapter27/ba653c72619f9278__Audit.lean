@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter27SignedCentralGerms
+#print axioms CannasHarness.Chapter27SignedCentralGerms.signedChart_central_iff_intrinsic
+#print axioms CannasHarness.Chapter27SignedCentralGerms.linearChart_intrinsic_both

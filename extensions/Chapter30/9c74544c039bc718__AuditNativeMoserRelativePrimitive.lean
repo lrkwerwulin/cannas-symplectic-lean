@@ -1,0 +1,21 @@
+import CannasHarness.CodexAIGCChapter30NativeMoserRelativePrimitive
+
+open CannasHarness.Smooth.Ch30CartanPrincipal
+
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserStrip
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.NativeMoserStripType
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripZero
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripRadial
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripZero_smooth
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripRadial_smooth
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripRadial_one
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripRadial_zero
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripRelativePrimitive
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripRelativePrimitive_smooth
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripRelativePrimitive_derivative
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripRelativePrimitive_eval_integral
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripRelativePrimitive_value_zero
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeMoserStripAction
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripRadial_equivariant
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripRelativePrimitive_horizontal
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeStripRelativePrimitive_invariant

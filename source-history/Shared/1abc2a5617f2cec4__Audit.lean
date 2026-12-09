@@ -1,0 +1,3 @@
+import CannasHarness.NativeFixedPointEigenframe
+#print axioms CannasHarness.NativeDelzant.unitaryCore_weightFrame
+#print axioms CannasHarness.NativeDelzant.torusFixedPointRepresentation_weightEigenframe

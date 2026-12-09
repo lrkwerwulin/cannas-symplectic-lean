@@ -1,0 +1,4 @@
+import CannasHarness.BaireHyperplanes
+#print axioms CannasHarness.BaireHyperplanes.dense_complement_of_countable_cover
+#print axioms CannasHarness.BaireHyperplanes.hyperplane_interior_empty
+#print axioms CannasHarness.BaireHyperplanes.dense_compl_hyperplane_cover

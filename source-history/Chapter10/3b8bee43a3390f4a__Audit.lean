@@ -1,0 +1,3 @@
+import CannasHarness.CodexAIGCChapter10ContactDarbouxLinearNormalFrame
+#print axioms CannasHarness.Smooth.Ch10ContactDarbouxLinearNormalFrame.dCoordinate_standard_eval
+#print axioms CannasHarness.Smooth.Ch10ContactDarbouxLinearNormalFrame.exists_linear_contact_normal_frame

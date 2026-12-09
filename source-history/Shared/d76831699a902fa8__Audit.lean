@@ -1,0 +1,6 @@
+import CannasHarness.NativeDiagonalConvexity
+#print axioms CannasHarness.NativeDiagonalConvexity.finiteWeightCone_zero
+#print axioms CannasHarness.NativeDiagonalConvexity.finiteWeightCone_add
+#print axioms CannasHarness.NativeDiagonalConvexity.finiteWeightCone_smul
+#print axioms CannasHarness.NativeDiagonalConvexity.finiteWeightCone_convex
+#print axioms CannasHarness.NativeDiagonalConvexity.convex_range_and_connected_fibers_of_diagonalCharts

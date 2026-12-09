@@ -1,0 +1,8 @@
+import CannasHarness.BookSmoothMetricExhaustion
+
+#print axioms CannasHarness.Smooth.BookSmoothMetricExhaustion.shell_subset_band
+#print axioms CannasHarness.Smooth.BookSmoothMetricExhaustion.notMem_band_tail
+#print axioms CannasHarness.Smooth.BookSmoothMetricExhaustion.shellBilin_pos
+#print axioms CannasHarness.Smooth.BookSmoothMetricExhaustion.exhaustionBilin_eq_trunc
+#print axioms CannasHarness.Smooth.BookSmoothMetricExhaustion.smoothMetricOfExhaustion
+#print axioms CannasHarness.Smooth.BookSmoothMetricExhaustion.smoothMetric_exists

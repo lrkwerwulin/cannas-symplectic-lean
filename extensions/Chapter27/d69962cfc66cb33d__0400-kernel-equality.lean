@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27HorizontalKernelEquality
+#print axioms CannasHarness.Smooth.Ch27HorizontalKernelEquality.horizontal_eq_kernel

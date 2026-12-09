@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27EvenRankFence
+#print axioms CannasHarness.Smooth.Ch27EvenRankFence.subsingleton_or_one_lt_rank_of_even_finrank

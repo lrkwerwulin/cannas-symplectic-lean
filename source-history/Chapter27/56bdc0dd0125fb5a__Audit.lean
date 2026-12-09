@@ -1,0 +1,4 @@
+import CannasHarness.CodexAIGCChapter27NativeLoweringDiff
+#print axioms CannasHarness.Smooth.Ch27NativeLoweringDiff.chartSymplecticLower_contDiffOn
+#print axioms CannasHarness.Smooth.Ch27NativeLoweringDiff.chartSymplecticLower_hasFDerivAt_chart_center
+#print axioms CannasHarness.Smooth.Ch27NativeLoweringDiff.fundamentalInChart_hasFDerivAt_chart_center

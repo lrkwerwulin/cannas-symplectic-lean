@@ -1,0 +1,6 @@
+import NativeCoisotropicMoserPencil
+set_option format.width 1000
+#print axioms NativeCoisotropicMoserPencil.pencil_skew
+#print axioms NativeCoisotropicMoserPencil.pencil_common_moment
+#print axioms NativeCoisotropicMoserPencil.pencil_injective_of_common_level
+#print axioms NativeCoisotropicMoserPencil.pencil_bijective_of_common_level

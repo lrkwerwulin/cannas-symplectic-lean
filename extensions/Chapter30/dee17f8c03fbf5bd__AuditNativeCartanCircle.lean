@@ -1,0 +1,86 @@
+import CannasHarness.CodexAIGCChapter30NativeCartanCircleAngular
+import CannasHarness.CodexAIGCChapter30NativeCartanCircleForms
+import CannasHarness.CodexAIGCChapter30NativeCartanCircleTensor
+import CannasHarness.CodexAIGCChapter30NativeCartanCircleCohomology
+import CannasHarness.CodexAIGCChapter30NativeCartanCircleGrading
+
+open CannasHarness.Smooth.Ch30CartanCircle
+
+#print axioms CircleModel
+#print axioms CircleForm
+#print axioms circleLeft
+#print axioms circleLeft_contMDiff
+#print axioms circleComplexInclusion
+#print axioms circleInclusionD
+#print axioms circleInclusionD_left
+#print axioms cartanCircleGenerator
+#print axioms cartanCircleGenerator_left
+#print axioms cartanCircleGenerator_ambient
+#print axioms cartanCircleThetaLine
+#print axioms cartanCircleTheta
+#print axioms cartanCircleTheta_eval
+#print axioms cartanCircleTheta_generator
+#print axioms cartanCircleTheta_invariant
+#print axioms cartanCircleGenerator_ne_zero
+#print axioms cartanCircleGenerator_spans
+#print axioms cartanCircleTheta_isSmooth
+#print axioms cartanCircle_highForm_zero
+#print axioms cartanCircleConstant
+#print axioms cartanCircleZeroValue
+#print axioms cartanCircleConstant_value
+#print axioms cartanCircleConstant_invariant
+#print axioms cartanCircleConstant_isSmooth
+#print axioms cartanCircleConstant_exteriorDerivative
+#print axioms CartanCircleInvariant
+#print axioms cartanCircleInvariant_zero
+#print axioms cartanCircleOneValue
+#print axioms cartanCircleInvariant_one
+#print axioms cartanCircleTheta_exteriorDerivative
+#print axioms cartanCircleInvariantForms
+#print axioms cartanCircleInvariantForms_smooth
+#print axioms cartanCircleZeroInvariantEquiv
+#print axioms cartanCircleOneInvariantEquiv
+#print axioms cartanCircleInvariant_d_zero0
+#print axioms cartanCircleInvariant_d_zero1
+#print axioms cartanCircleContraction
+#print axioms cartanCircleContraction_eval
+#print axioms cartanCircleNormalizedTheta
+#print axioms cartanCircleContraction_theta
+#print axioms CartanCircleEvenTensor
+#print axioms CartanCircleOddTensor
+#print axioms cartanCircleEvenTensorEquiv
+#print axioms cartanCircleOddTensorEquiv
+#print axioms cartanCircleEvenTensor_tmul
+#print axioms cartanCircleOddTensor_tmul
+#print axioms CircleCartanCoefficients
+#print axioms cartanCircleD
+#print axioms cartanCircleD_even_tensor
+#print axioms cartanCircleD_odd_tensor
+#print axioms cartanCircleD_theta
+#print axioms cartanCircleD_squared
+#print axioms cartanCirclePolynomialCycles
+#print axioms cartanCircleCycle_iff
+#print axioms cartanCircleCyclesEquiv
+#print axioms cartanCircleDToCycles
+#print axioms cartanCircleMappedBoundary
+#print axioms cartanCirclePolynomialBoundaries
+#print axioms cartanCircleBoundary_iff
+#print axioms cartanCircleConstantTerm
+#print axioms cartanCircleConstantTerm_surjective
+#print axioms cartanCircleBoundary_eq_constantTerm_kernel
+#print axioms CircleCartanH
+#print axioms cartanCircleHEquiv
+#print axioms cartanCircleHEquiv_mk
+#print axioms cartanCircleEvenMonomial
+#print axioms cartanCircleOddMonomial
+#print axioms cartanCircleEvenMonomial_degree
+#print axioms cartanCircleOddMonomial_degree
+#print axioms cartanCircleD_evenMonomial
+#print axioms cartanCircleD_oddMonomial
+#print axioms cartanCircleOddMonomial_cycle_zero
+#print axioms cartanCircle_positiveEven_class_zero
+#print axioms cartanCircle_constantClass
+#print axioms cartanCircleHomogeneousStep
+#print axioms cartanCircleHomogeneousStep_exact
+#print axioms cartanCircleHomogeneousOdd_kernel
+#print axioms cartanCircleHomogeneousPositiveEven_boundaries

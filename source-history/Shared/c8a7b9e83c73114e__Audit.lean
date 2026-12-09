@@ -1,0 +1,4 @@
+import CannasHarness.NativeDelzantPresentedRealization
+#print axioms CannasHarness.Delzant.nativePeriodOneCoordinates
+#print axioms CannasHarness.Delzant.nativePeriodOneCoordinates_moment
+#print axioms CannasHarness.Delzant.nativeDelzantPresented_realization

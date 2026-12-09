@@ -1,0 +1,3 @@
+import CannasHarness.NativeDelzantEffective
+#print axioms CannasHarness.Delzant.native_exists_strict_delzant_point
+#print axioms CannasHarness.Delzant.nativeResidual_effective_of_delzant

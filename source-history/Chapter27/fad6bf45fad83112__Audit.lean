@@ -1,0 +1,2 @@
+import CannasHarness.CodexAIGCChapter27SectionImpliesSideGerm
+#print axioms CannasHarness.Smooth.Ch27CriticalHeight.sidePresent_of_continuous_section
