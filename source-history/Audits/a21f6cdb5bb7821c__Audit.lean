@@ -1,0 +1,4 @@
+import CannasHarness.NativeHaarMoserComposition
+set_option format.width 1000
+#print axioms CannasHarness.NativeHaarMoserComposition.coordinate_at_fixed_point
+#print axioms CannasHarness.NativeHaarMoserComposition.haar_moser_actual_chart

@@ -1,0 +1,3 @@
+import CannasHarness.NativeHaarTransportedForm
+set_option format.width 1000
+#print axioms CannasHarness.NativeHaarTransportedForm.haar_equivariant_transportedForm

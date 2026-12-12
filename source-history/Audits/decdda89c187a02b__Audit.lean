@@ -1,0 +1,5 @@
+import CannasHarness.NativeFixedPointMomentVector
+set_option format.width 1000
+#print axioms CannasHarness.NativeFixedPointMomentVector.actual_center_preservation
+#print axioms CannasHarness.NativeFixedPointMomentVector.quadraticDual
+#print axioms CannasHarness.NativeFixedPointMomentVector.simultaneous_moment_in_chart

@@ -1,0 +1,9 @@
+import CannasHarness.CodexAIGCChapter17NativeHopfNoSymplectic
+#print axioms CannasHarness.Smooth.Ch17Hopf.hopfSurface_no_symplectic
+#print axioms CannasHarness.Smooth.Ch17Hopf.hopf_closed_two_has_primitive
+#print axioms CannasHarness.Smooth.Ch17Hopf.hopfToCircleSphereDiffeomorph
+#print axioms CannasHarness.Smooth.Ch17SymplecticPowers.native_compactSymplecticPowersNonzero
+#print axioms CannasHarness.Smooth.Ch17SymplecticPowers.nativeSignedTopIntegral_exact
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeSymplecticForm_pullback_diffeomorph
+#print axioms CannasHarness.Smooth.Ch30NativeMoser.nativeActualDiffeomorph_derivative_injective
+#print axioms CannasHarness.Smooth.Ch15ChartNaturality.realForm_inChart_transition

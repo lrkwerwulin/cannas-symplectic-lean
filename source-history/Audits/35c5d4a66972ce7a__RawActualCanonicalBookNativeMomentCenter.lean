@@ -1,0 +1,32 @@
+import CannasHarness.Chapter29ActualBookNativeCoordinateRead
+set_option autoImplicit false
+set_option quotPrecheck false
+set_option warningAsError true
+set_option maxHeartbeats 2200000
+noncomputable section
+open Module
+namespace RawActualCanonicalBookNativeMomentCenter
+open CannasHarness.Chapter29ActualBookNativeCoordinateRead
+open CannasHarness.Chapter29ActualCanonicalBookNativeMomentCenter
+open CannasHarness.Chapter28ActualStockPeriodExponentialJet
+open CannasHarness.Chapter29StandardCircleProductManifold
+open CannasHarness.Chapter29BookFixedStockAction
+
+theorem raw_actual_rank_two_distinguished_period_jet (η : CircleProductModel (Fin 2)→L[ℝ]ℝ) :
+    actualBookNativeCoordinateRead 2 η 1=η (actualStockPeriodExponentialJet (Pi.single 1 (1:ℝ))) := by
+  let B := Pi.basisFun ℝ (Fin 2)
+  have h : B.equivFun (B 1)=Pi.single 1 (1:ℝ) := by
+    funext i
+    fin_cases i <;> simp [Basis.equivFun_self]
+  rw [actualBookNativeCoordinateRead_eval B,actualFixedBookStockGenerator_periodization,h]
+
+end RawActualCanonicalBookNativeMomentCenter
+#print axioms CannasHarness.Chapter29ActualCanonicalBookNativeMomentCenter.actualCanonicalBookMixedPartial_moment_center
+#print axioms CannasHarness.Chapter29ActualCanonicalBookNativeMomentCenter.actualCanonicalBookMixedPartial_native_center_eval
+#print axioms CannasHarness.Chapter29ActualCanonicalBookNativeMomentCenter.actualFixedBookStockGenerator_periodization
+#print axioms CannasHarness.Chapter29ActualBookNativeCoordinateRead.actualBookNativeCoordinateRead
+#print axioms CannasHarness.Chapter29ActualBookNativeCoordinateRead.actualBookNativeCoordinateRead_eval
+#print axioms CannasHarness.Chapter29ActualBookNativeCoordinateRead.actualBookNativeCoordinateRead_moment
+#print axioms CannasHarness.Chapter29ActualBookNativeCoordinateRead.actualBookNativeToOriginalDual
+#print axioms CannasHarness.Chapter29ActualBookNativeCoordinateRead.actualBookNativeToOriginalDual_eval
+#print axioms RawActualCanonicalBookNativeMomentCenter.raw_actual_rank_two_distinguished_period_jet

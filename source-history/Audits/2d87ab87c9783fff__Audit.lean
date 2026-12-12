@@ -1,0 +1,7 @@
+import CannasHarness.NativeFixedPointMoment
+set_option format.width 1000
+#print axioms CannasHarness.NativeFixedPointMoment.infinitesimal_preservation
+#print axioms CannasHarness.NativeFixedPointMoment.hasFDerivAt_quadratic
+#print axioms CannasHarness.NativeFixedPointMoment.orbit_derivative
+#print axioms CannasHarness.NativeFixedPointMoment.moment_on_chart
+#print axioms CannasHarness.NativeFixedPointMoment.moment_in_haar_moser_chart

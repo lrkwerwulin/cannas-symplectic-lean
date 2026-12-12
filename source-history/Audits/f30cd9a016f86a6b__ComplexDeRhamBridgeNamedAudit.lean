@@ -1,0 +1,13 @@
+import CannasHarness.CodexAIGCChapter17NativeComplexDeRhamSplit
+import CannasHarness.CodexAIGCChapter17NativeDegreeOneHodgeParity
+open CannasHarness.Smooth.Ch17CoefficientComparison
+#print axioms coefficientPostcompose
+#print axioms coefficientPostcompose_extDerivWithin
+#print axioms complexToRealForm_smooth
+#print axioms realToComplexForm_smooth
+#print axioms complexToRealForm_exteriorDerivative
+#print axioms realToComplexForm_exteriorDerivative
+#print axioms realImagFormEquiv
+#print axioms realImagFormEquiv_smooth_iff
+#print axioms realImagFormEquiv_exteriorDerivative
+#print axioms CannasHarness.Smooth.Ch17DegreeOneHodgeParity.complexDegreeOne_even_of_hodgeDecomposition

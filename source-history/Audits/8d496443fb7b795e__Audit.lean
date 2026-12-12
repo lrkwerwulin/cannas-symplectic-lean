@@ -1,0 +1,6 @@
+import CannasHarness.NativeCommonWeightLines
+set_option format.width 1000
+#print axioms CannasHarness.NativeCommonWeightLines.eigenSubspace_invariant
+#print axioms CannasHarness.NativeCommonWeightLines.skew_eigenvalue_real_zero
+#print axioms CannasHarness.NativeCommonWeightLines.actual_generators_preserve_eigenspaces
+#print axioms CannasHarness.NativeCommonWeightLines.actual_common_eigenline_weight

@@ -1,0 +1,3 @@
+import CannasHarness.Chapter28RawOriginalFiniteMomentHalfspaces
+set_option autoImplicit false
+set_option warningAsError true

@@ -1,0 +1,7 @@
+import CannasHarness.NativeEquivariantFormPullback
+set_option format.width 1000
+#print axioms CannasHarness.NativeEquivariantFormPullback.pullback_contDiffOn
+#print axioms CannasHarness.NativeEquivariantFormPullback.pullback_fderiv_apply
+#print axioms CannasHarness.NativeEquivariantFormPullback.pullback_closed
+#print axioms CannasHarness.NativeEquivariantFormPullback.pullback_covariant
+#print axioms CannasHarness.NativeEquivariantFormPullback.pullback_covariant_nonlinear

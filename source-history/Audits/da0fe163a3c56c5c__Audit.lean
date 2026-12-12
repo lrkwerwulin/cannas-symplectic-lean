@@ -1,0 +1,4 @@
+import CannasHarness.NativeTorusWeightOrthogonality
+set_option format.width 1000
+#print axioms CannasHarness.NativeTorusWeightOrthogonality.period_weight_integral
+#print axioms CannasHarness.NativeTorusWeightOrthogonality.distinct_compatible_weight_planes

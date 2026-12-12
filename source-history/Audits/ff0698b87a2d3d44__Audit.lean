@@ -1,0 +1,5 @@
+import CannasHarness.NativeTorusWeightReadout
+set_option format.width 1000
+#print axioms CannasHarness.NativeTorusWeightReadout.phase_derivative
+#print axioms CannasHarness.NativeTorusWeightReadout.generator_on_weight_plane
+#print axioms CannasHarness.NativeTorusWeightReadout.quadraticDual_on_weight_family

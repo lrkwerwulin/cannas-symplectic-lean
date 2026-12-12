@@ -1,0 +1,12 @@
+import CannasHarness.CodexAIGCChapter17NativeRealDegreeOneHodgeParity
+open CannasHarness.Smooth.Ch17CoefficientComparison
+#print axioms mem_nativeComplexCocycles_iff
+#print axioms mem_nativeComplexBoundaries_iff
+#print axioms complexCycle_iff_realImag
+#print axioms complexBoundary_iff_realImag
+#print axioms complexCocyclesRealEquiv
+#print axioms quotientOfCoefficientPair
+#print axioms complexDeRhamRealEquivPair
+#print axioms complexDeRham_finrank_eq_real
+#print axioms realDegreeOne_even_of_actual_hodgeDecomposition
+#print axioms noKahler_of_hodgeDecomposition_finrank_three

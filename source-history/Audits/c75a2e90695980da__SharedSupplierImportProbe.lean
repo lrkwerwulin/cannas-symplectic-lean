@@ -1,0 +1,5 @@
+import CannasHarness.Chapter28ContinuousIntegralMomentSection
+import CannasHarness.Chapter28OriginalIntegralMomentConeGerm
+import CannasHarness.Chapter28RawBookLocalIntegralMomentCone
+set_option autoImplicit false
+set_option warningAsError true

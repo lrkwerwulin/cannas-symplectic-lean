@@ -1,0 +1,5 @@
+import CannasHarness.NativeIntegratedWeightLines
+set_option format.width 1000
+#print axioms CannasHarness.NativeIntegratedWeightLines.angle_line_derivative
+#print axioms CannasHarness.NativeIntegratedWeightLines.angle_on_eigenvector
+#print axioms CannasHarness.NativeIntegratedWeightLines.actual_common_line_character

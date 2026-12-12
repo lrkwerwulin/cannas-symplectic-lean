@@ -1,0 +1,7 @@
+import CannasHarness.NativeTorusInfinitesimal
+set_option format.width 1000
+#print axioms CannasHarness.NativeTorusInfinitesimal.angleOperator_add_apply
+#print axioms CannasHarness.NativeTorusInfinitesimal.generator_commutes_with_operator
+#print axioms CannasHarness.NativeTorusInfinitesimal.generators_commute
+#print axioms CannasHarness.NativeTorusInfinitesimal.infinitesimal_symplectic
+#print axioms CannasHarness.NativeTorusInfinitesimal.quadraticDual_invariant

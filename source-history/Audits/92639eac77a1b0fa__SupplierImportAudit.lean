@@ -1,0 +1,4 @@
+import CannasHarness.Chapter06NativeHomotopyCharts
+set_option warningAsError true
+#print axioms CannasHarness.Smooth.Ch06NativeHomotopyCharts.chartPrimitive_smoothOn
+#print axioms CannasHarness.Smooth.Ch06NativeHomotopyCharts.chartPrimitive_exterior

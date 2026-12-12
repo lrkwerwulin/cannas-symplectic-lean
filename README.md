@@ -4,6 +4,14 @@ Ana Cannas da Silva《Lectures on Symplectic Geometry》相关的 Lean 4 研究�
 
 **全书形式化尚未完成。** 当前发布是源码和关系索引整理，不是一次新的全库内核验收。`kernel_proof_checked` 等标签来自历史索引与验证记录；定义和命题的类型检查不等于定理证明。
 
+## 2026-12-12 源码更新
+
+本次核对 31 份备份，按 SHA-256 去重后新增 **3,274 份待整合源码**和 **758 份审计脚本**。其中 12 个增量包贡献了 3,229 份源码和 742 份审计脚本，历史补包另有 45 份源码和 16 份审计脚本。共计收录 **6,305 份不同的 Lean 文件**，包括 4,227 份待整合源码。
+
+[本次更新的章节导航](docs/recovery-20261212.md) · [来源归档哈希与分类统计](data/recovery-20261212.json) · [源码校验表](SOURCE-SHA256SUMS)
+
+保留原始源码字节。主库入口和教材编号证明状态保持不变。审计脚本供后续重放，本次未运行全库 Lean 验证。
+
 ## 当前覆盖
 
 编号清单有 **163 个不同条目、164 次出现**。合并历史索引中明确记录的编号证明升级后：**19 项记为已证明、69 项为定义类型检查、75 项为命题类型检查**。此外，补充索引有 **259 行**（166 行记为已证明、27 行定义、66 行命题），部分结果索引有 **362 行**。这些口径互有交叉，不能相加为完成的定理数量，也不能据此给出全书证明百分比。
@@ -16,34 +24,34 @@ Ana Cannas da Silva《Lectures on Symplectic Geometry》相关的 Lean 4 研究�
 |---|---:|---:|---:|---:|---:|---|
 | [01 · Symplectic Forms](docs/chapters/01.md) | 7 | 1 / 6 / 0 | 1 / 1 | 0 | 2 | 部分完成 |
 | [02 · Symplectic Form on the Cotangent Bundle](docs/chapters/02.md) | 2 | 2 / 0 / 0 | 3 / 4 | 0 | 0 | 部分完成 |
-| [03 · Lagrangian Submanifolds](docs/chapters/03.md) | 8 | 0 / 4 / 4 | 1 / 4 | 0 | 0 | 部分完成 |
+| [03 · Lagrangian Submanifolds](docs/chapters/03.md) | 8 | 0 / 4 / 4 | 1 / 4 | 0 | 17 | 部分完成 |
 | [04 · Generating Functions](docs/chapters/04.md) | 3 | 0 / 3 / 0 | 2 / 5 | 5 | 19 | 部分完成 |
-| [05 · Recurrence](docs/chapters/05.md) | 4 | 1 / 0 / 3 | 2 / 2 | 0 | 28 | 部分完成 |
-| [06 · Preparation for the Local Theory](docs/chapters/06.md) | 8 | 0 / 3 / 5 | 1 / 4 | 0 | 13 | 部分完成 |
-| [07 · Moser Theorems](docs/chapters/07.md) | 4 | 0 / 1 / 3 | 0 / 1 | 0 | 5 | 部分完成 |
-| [08 · Darboux-Moser-Weinstein Theory](docs/chapters/08.md) | 6 | 0 / 0 / 6 | 0 / 0 | 0 | 0 | 部分完成 |
-| [09 · Weinstein Tubular Neighborhood Theorem](docs/chapters/09.md) | 7 | 0 / 2 / 5 | 1 / 17 | 4 | 0 | 部分完成 |
-| [10 · Contact Geometry](docs/chapters/10.md) | 5 | 1 / 2 / 2 | 2 / 3 | 3 | 13 | 部分完成 |
-| [11 · Contact Dynamics](docs/chapters/11.md) | 3 | 0 / 1 / 2 | 3 / 12 | 10 | 8 | 部分完成 |
-| [12 · Almost Complex Structures](docs/chapters/12.md) | 9 | 1 / 4 / 4 | 3 / 6 | 0 | 0 | 部分完成 |
-| [13 · Compatible Triples](docs/chapters/13.md) | 4 | 1 / 1 / 2 | 5 / 13 | 0 | 2 | 部分完成 |
-| [14 · Dolbeault Theory](docs/chapters/14.md) | 4 | 0 / 4 / 0 | 4 / 5 | 5 | 0 | 部分完成 |
-| [15 · Complex Manifolds](docs/chapters/15.md) | 4 | 0 / 2 / 2 | 6 / 7 | 12 | 0 | 部分完成 |
-| [16 · Kähler Forms](docs/chapters/16.md) | 8 | 0 / 3 / 5 | 7 / 11 | 5 | 1 | 部分完成 |
-| [17 · Compact Kähler Manifolds](docs/chapters/17.md) | 4 | 0 / 1 / 3 | 7 / 16 | 23 | 30 | 部分完成 |
-| [18 · Hamiltonian Vector Fields](docs/chapters/18.md) | 12 | 0 / 6 / 6 | 7 / 13 | 4 | 29 | 部分完成 |
-| [19 · Variational Principles](docs/chapters/19.md) | 3 | 0 / 1 / 2 | 8 / 17 | 4 | 0 | 部分完成 |
-| [20 · Legendre Transform](docs/chapters/20.md) | 10 | 5 / 5 / 0 | 9 / 9 | 12 | 0 | 部分完成 |
-| [21 · Actions](docs/chapters/21.md) | 6 | 0 / 5 / 1 | 6 / 9 | 5 | 0 | 部分完成 |
-| [22 · Hamiltonian Actions](docs/chapters/22.md) | 3 | 0 / 3 / 0 | 8 / 9 | 5 | 18 | 部分完成 |
-| [23 · The Marsden-Weinstein-Meyer Theorem](docs/chapters/23.md) | 8 | 2 / 1 / 5 | 0 / 0 | 28 | 0 | 部分完成 |
-| [24 · Reduction](docs/chapters/24.md) | 2 | 0 / 1 / 1 | 15 / 16 | 38 | 69 | 部分完成 |
-| [25 · Moment Map in Gauge Theory](docs/chapters/25.md) | 6 | 0 / 6 / 0 | 25 / 27 | 38 | 18 | 部分完成 |
-| [26 · Existence and Uniqueness of Moment Maps](docs/chapters/26.md) | 5 | 0 / 0 / 5 | 18 / 24 | 33 | 4 | 部分完成 |
-| [27 · Convexity](docs/chapters/27.md) | 4 | 0 / 1 / 3 | 4 / 4 | 12 | 237 | 部分完成 |
-| [28 · Classification of Symplectic Toric Manifolds](docs/chapters/28.md) | 2 | 0 / 1 / 1 | 6 / 6 | 24 | 1 | 部分完成 |
-| [29 · Delzant Construction](docs/chapters/29.md) | 4 | 4 / 0 / 0 | 9 / 9 | 10 | 86 | 部分完成 |
-| [30 · Duistermaat-Heckman Theorems](docs/chapters/30.md) | 8 | 1 / 2 / 5 | 3 / 5 | 82 | 209 | 部分完成 |
+| [05 · Recurrence](docs/chapters/05.md) | 4 | 1 / 0 / 3 | 2 / 2 | 0 | 161 | 部分完成 |
+| [06 · Preparation for the Local Theory](docs/chapters/06.md) | 8 | 0 / 3 / 5 | 1 / 4 | 0 | 156 | 部分完成 |
+| [07 · Moser Theorems](docs/chapters/07.md) | 4 | 0 / 1 / 3 | 0 / 1 | 0 | 79 | 部分完成 |
+| [08 · Darboux-Moser-Weinstein Theory](docs/chapters/08.md) | 6 | 0 / 0 / 6 | 0 / 0 | 0 | 24 | 部分完成 |
+| [09 · Weinstein Tubular Neighborhood Theorem](docs/chapters/09.md) | 7 | 0 / 2 / 5 | 1 / 17 | 4 | 96 | 部分完成 |
+| [10 · Contact Geometry](docs/chapters/10.md) | 5 | 1 / 2 / 2 | 2 / 3 | 3 | 50 | 部分完成 |
+| [11 · Contact Dynamics](docs/chapters/11.md) | 3 | 0 / 1 / 2 | 3 / 12 | 10 | 498 | 部分完成 |
+| [12 · Almost Complex Structures](docs/chapters/12.md) | 9 | 1 / 4 / 4 | 3 / 6 | 0 | 11 | 部分完成 |
+| [13 · Compatible Triples](docs/chapters/13.md) | 4 | 1 / 1 / 2 | 5 / 13 | 0 | 60 | 部分完成 |
+| [14 · Dolbeault Theory](docs/chapters/14.md) | 4 | 0 / 4 / 0 | 4 / 5 | 5 | 5 | 部分完成 |
+| [15 · Complex Manifolds](docs/chapters/15.md) | 4 | 0 / 2 / 2 | 6 / 7 | 12 | 2 | 部分完成 |
+| [16 · Kähler Forms](docs/chapters/16.md) | 8 | 0 / 3 / 5 | 7 / 11 | 5 | 40 | 部分完成 |
+| [17 · Compact Kähler Manifolds](docs/chapters/17.md) | 4 | 0 / 1 / 3 | 7 / 16 | 23 | 49 | 部分完成 |
+| [18 · Hamiltonian Vector Fields](docs/chapters/18.md) | 12 | 0 / 6 / 6 | 7 / 13 | 4 | 100 | 部分完成 |
+| [19 · Variational Principles](docs/chapters/19.md) | 3 | 0 / 1 / 2 | 8 / 17 | 4 | 45 | 部分完成 |
+| [20 · Legendre Transform](docs/chapters/20.md) | 10 | 5 / 5 / 0 | 9 / 9 | 12 | 7 | 部分完成 |
+| [21 · Actions](docs/chapters/21.md) | 6 | 0 / 5 / 1 | 6 / 9 | 5 | 36 | 部分完成 |
+| [22 · Hamiltonian Actions](docs/chapters/22.md) | 3 | 0 / 3 / 0 | 8 / 9 | 5 | 53 | 部分完成 |
+| [23 · The Marsden-Weinstein-Meyer Theorem](docs/chapters/23.md) | 8 | 2 / 1 / 5 | 0 / 0 | 28 | 8 | 部分完成 |
+| [24 · Reduction](docs/chapters/24.md) | 2 | 0 / 1 / 1 | 15 / 16 | 38 | 151 | 部分完成 |
+| [25 · Moment Map in Gauge Theory](docs/chapters/25.md) | 6 | 0 / 6 / 0 | 25 / 27 | 38 | 41 | 部分完成 |
+| [26 · Existence and Uniqueness of Moment Maps](docs/chapters/26.md) | 5 | 0 / 0 / 5 | 18 / 24 | 33 | 38 | 部分完成 |
+| [27 · Convexity](docs/chapters/27.md) | 4 | 0 / 1 / 3 | 4 / 4 | 12 | 439 | 部分完成 |
+| [28 · Classification of Symplectic Toric Manifolds](docs/chapters/28.md) | 2 | 0 / 1 / 1 | 6 / 6 | 24 | 933 | 部分完成 |
+| [29 · Delzant Construction](docs/chapters/29.md) | 4 | 4 / 0 / 0 | 9 / 9 | 10 | 217 | 部分完成 |
+| [30 · Duistermaat-Heckman Theorems](docs/chapters/30.md) | 8 | 1 / 2 / 5 | 3 / 5 | 82 | 726 | 部分完成 |
 
 ## 使用
 

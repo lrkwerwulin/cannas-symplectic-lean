@@ -1,0 +1,28 @@
+import CannasHarness.CodexAIGCChapter17NativeCircleSphereExact
+open CannasHarness.Smooth.Ch17Sphere
+open CannasHarness.Smooth.Ch17NativeTwoOpen
+#print axioms cylinder_homotopy
+#print axioms cylinder_closed_has_primitive
+#print axioms sphereThreeCylinder_closed_two_has_primitive
+#print axioms local_pullback_eq
+#print axioms local_scalar_d_eq
+#print axioms signExpLine_smooth
+#print axioms punctureLogLine_smooth
+#print axioms signExpLine_punctureLogLine_pos
+#print axioms signExpLine_punctureLogLine_neg
+#print axioms puncturedLineCylinder_closed_one_exact
+#print axioms circlePoleRealDiffeo
+#print axioms circleBothPuncturedDiffeo
+#print axioms circleProductOpenDiffeo
+#print axioms circlePoleProductDiffeo
+#print axioms circleOverlapProductDiffeo
+#print axioms native_closed_two_of_two_opens
+#print axioms closed_primitive_of_diffeo
+#print axioms closed_one_scalar_of_diffeo
+#print axioms circleProductOpen_closed_two_has_primitive
+#print axioms circleProductOverlap_closed_one_exact
+#print axioms sphereCircle_closed_two_has_primitive
+#print axioms circleSphere_closed_two_has_primitive
+#print axioms circleSphere_deRhamTwo_cocycles_le_boundaries
+#print axioms circleSphere_realDeRhamTwo_subsingleton
+#print axioms standardCircleSphere_realDeRhamTwo_zero

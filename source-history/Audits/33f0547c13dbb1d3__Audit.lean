@@ -1,0 +1,5 @@
+import CannasHarness.NativeFixedPointAngleGenerators
+set_option format.width 1000
+#print axioms CannasHarness.NativeFixedPointAngleGenerators.linear_orbit_derivative
+#print axioms CannasHarness.NativeFixedPointAngleGenerators.nonlinear_orbit_derivative
+#print axioms CannasHarness.NativeFixedPointAngleGenerators.moment_from_angle_derivatives

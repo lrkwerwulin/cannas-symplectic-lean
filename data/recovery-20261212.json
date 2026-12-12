@@ -1,0 +1,265 @@
+{
+  "previous_commit": "91ba9739574a14a22d29c77a58fb2af09c7ef614",
+  "counts": {
+    "daily_audit": 742,
+    "daily_source": 3229,
+    "recovered_audit": 16,
+    "recovered_source": 45
+  },
+  "archives": [
+    {
+      "archive": "Cannas_Drive_Daily_20261212_045926Z.zip",
+      "sha256": "0ea84108c8ac60c523b7f630702c202fc6d8dc54d2f4a726fe5a025c683e46ba",
+      "group": "daily",
+      "new_sources_by_role": {
+        "daily_audit": 74,
+        "daily_source": 326
+      }
+    },
+    {
+      "archive": "Cannas_27_1_Fixed_Point_Vector_Moment_20261206.zip",
+      "sha256": "136e2a4a7e3c7a4badf1c7148daf44b536150b2b87c613b88e286f02a33a67bd",
+      "group": "history",
+      "new_sources_by_role": {
+        "recovered_audit": 1,
+        "recovered_source": 1
+      }
+    },
+    {
+      "archive": "Cannas_27_1_Orbit_Moment_Tangent_20261206.zip",
+      "sha256": "16671375ffdcc873cb26f8ba116a07e649fd427176895954712083275474edae",
+      "group": "history",
+      "new_sources_by_role": {
+        "recovered_audit": 1,
+        "recovered_source": 1
+      }
+    },
+    {
+      "archive": "Cannas_27_1_Fixed_Point_Common_Weight_Lines_20261206.zip",
+      "sha256": "314b4ae9bfa0bbd7e627bcf3c11934d3dde33ba56475cfd77da6a69d10d43a37",
+      "group": "history",
+      "new_sources_by_role": {
+        "recovered_audit": 1,
+        "recovered_source": 1
+      }
+    },
+    {
+      "archive": "CodexAIGC.Cannas.Vultr-Recovery-Delta.20261208.361c70e582b4.zip",
+      "sha256": "361c70e582b457cab02b5a321e462458bd4ee9fd1a70e2f44b28f4c238b5eb05",
+      "group": "history",
+      "new_sources_by_role": {}
+    },
+    {
+      "archive": "Cannas_Drive_Daily_20261209_045500Z.zip",
+      "sha256": "425fdcd96058c579676e5caf2dd547d47ef9c15a768058a3e1545b42aede3224",
+      "group": "daily",
+      "new_sources_by_role": {
+        "daily_source": 350
+      }
+    },
+    {
+      "archive": "Cannas_Delzant_Chart_Spatial_Derivative_20261204.zip",
+      "sha256": "438f3b888bbc39e26ac95f5b77dc876efb81d6f2bcc250c68033716d0cf09704",
+      "group": "history",
+      "new_sources_by_role": {}
+    },
+    {
+      "archive": "Cannas_Fukaya_Historical_Research_And_Lean_Delta_20261208.zip",
+      "sha256": "4bb2ba18695b0258ed9fd25d31be989f8571425066a3800601475bb497545973",
+      "group": "history",
+      "new_sources_by_role": {
+        "recovered_source": 33,
+        "recovered_audit": 4
+      }
+    },
+    {
+      "archive": "Cannas_27_1_Fixed_Point_Integrated_Weight_Lines_20261206.zip",
+      "sha256": "4d55e036a99d7668d8b7e27752af925e63e7643d92edc4dd7d1fe09662ca51c4",
+      "group": "history",
+      "new_sources_by_role": {
+        "recovered_audit": 1,
+        "recovered_source": 1
+      }
+    },
+    {
+      "archive": "Cannas_Delzant_Fixed_Point_Chart_Derivative_20261204.zip",
+      "sha256": "4d7b78a5705af2e28a2ed9a0f15e9e9ee11f70e209e1fa11791a8a6c0963f5a5",
+      "group": "history",
+      "new_sources_by_role": {}
+    },
+    {
+      "archive": "Cannas_Drive_Daily_20261212_005656Z.zip",
+      "sha256": "55c0cf54ee5660a4e9b7ecd2924f6f7842a8e3cc7929db1d5be0c980c1833c8d",
+      "group": "daily",
+      "new_sources_by_role": {
+        "daily_audit": 87,
+        "daily_source": 364
+      }
+    },
+    {
+      "archive": "Cannas_27_1_Actual_Equivariant_Haar_Moser_Composition_20261206.zip",
+      "sha256": "592a345f7b9c9ff829f19b9e7d9428cd9108a294cf57bbf5fa8e6391897b7ae5",
+      "group": "history",
+      "new_sources_by_role": {
+        "recovered_audit": 3,
+        "recovered_source": 3
+      }
+    },
+    {
+      "archive": "Cannas_Drive_Increment_20261209_120958Z.zip",
+      "sha256": "5b78219d7d49eab55f4cff31ddb36ea4b6bb115b75999364aa17f7b666fadbf1",
+      "group": "daily",
+      "new_sources_by_role": {
+        "daily_audit": 31,
+        "daily_source": 188
+      }
+    },
+    {
+      "archive": "Cannas_Delzant_Compact_Group_Bochner_Chart_20261204.zip",
+      "sha256": "62b4357651beaa899d5f782ae0a0ad31edffeac9469211f32718891273dfaa10",
+      "group": "history",
+      "new_sources_by_role": {}
+    },
+    {
+      "archive": "Cannas_27_1_Fixed_Point_Weight_Period_Orthogonality_20261206.zip",
+      "sha256": "741e8070d9b36131fe1b314b12a899a05d045d1ba8dfd15406cba000965342f2",
+      "group": "history",
+      "new_sources_by_role": {
+        "recovered_audit": 1,
+        "recovered_source": 1
+      }
+    },
+    {
+      "archive": "Cannas_Drive_Daily_20261210_125811Z.zip",
+      "sha256": "753b2f1b36d9d8d9d79c9b0ca799b93354d76fda51b54cb715ac35fdc4e95b91",
+      "group": "daily",
+      "new_sources_by_role": {
+        "daily_audit": 182,
+        "daily_source": 697
+      }
+    },
+    {
+      "archive": "Cannas_Drive_Daily_20261211_130005Z.zip",
+      "sha256": "8548b7bdcc03d62348981e39bcdf698df68358ac918b8093426f8b6eb2ad6b5f",
+      "group": "daily",
+      "new_sources_by_role": {
+        "daily_audit": 91,
+        "daily_source": 245
+      }
+    },
+    {
+      "archive": "CodexAIGC.Cannas.Lean-Recovered.20261208.86fcc3c9056b.zip",
+      "sha256": "86fcc3c9056bf0e682bb1096e5de9f1e02b92784bbc02e463f8d2ef0df693f7a",
+      "group": "baseline",
+      "new_sources_by_role": {}
+    },
+    {
+      "archive": "Cannas_27_1_Fixed_Point_Weight_Readout_20261206.zip",
+      "sha256": "8ffdda7aba5822511595408f8f8e37c12cb2aedd3f66c109ff91e57626f7aafe",
+      "group": "history",
+      "new_sources_by_role": {
+        "recovered_audit": 1,
+        "recovered_source": 1
+      }
+    },
+    {
+      "archive": "Cannas_Drive_Daily_20261210_170148Z.zip",
+      "sha256": "93a470474d19495cc3c4d83af20e3e9093b2347ab87c0fec116718c96e35599f",
+      "group": "daily",
+      "new_sources_by_role": {
+        "daily_audit": 92,
+        "daily_source": 346
+      }
+    },
+    {
+      "archive": "Cannas_Drive_Daily_20261211_210002Z.zip",
+      "sha256": "94039061f7526f9af8aa70a69004633eb2a29accaa6b6cd7845c056eff76766c",
+      "group": "daily",
+      "new_sources_by_role": {
+        "daily_audit": 68,
+        "daily_source": 265
+      }
+    },
+    {
+      "archive": "Cannas_Drive_Daily_20261211_080019Z.zip",
+      "sha256": "9d833eba2a48b375212faa4acfacd31e53f49e8341f0c8feb0295426b9968924",
+      "group": "daily",
+      "new_sources_by_role": {
+        "daily_audit": 40,
+        "daily_source": 143
+      }
+    },
+    {
+      "archive": "Cannas_27_1_Fixed_Point_Torus_Infinitesimal_Symplectic_Action_20261206.zip",
+      "sha256": "9e9e48ae8b89a081b94fda0d27597d8628239c60f422eb2ffdfaba4ccb34551e",
+      "group": "history",
+      "new_sources_by_role": {
+        "recovered_audit": 1,
+        "recovered_source": 1
+      }
+    },
+    {
+      "archive": "Cannas_Research_Data_20261208.zip",
+      "sha256": "abadecb4c96d1d58958abd50b06ece21326fa5f9c9b82c49dacb1ee1990e0dd9",
+      "group": "history",
+      "new_sources_by_role": {}
+    },
+    {
+      "archive": "Cannas_27_1_Fixed_Point_Angle_Generators_20261206.zip",
+      "sha256": "b1de86bbb0b5b7c8f039dd02785cbb44d54127f0184e466b96ad03dc8eeb84aa",
+      "group": "history",
+      "new_sources_by_role": {
+        "recovered_audit": 1,
+        "recovered_source": 1
+      }
+    },
+    {
+      "archive": "Cannas_Delzant_Joint_Action_Derivative_20261204.zip",
+      "sha256": "bdfe33bf24dfb138dffa9467cbcb43a4e9e4d1e0190285418152d27e026a2d41",
+      "group": "history",
+      "new_sources_by_role": {}
+    },
+    {
+      "archive": "Cannas_Drive_Daily_20261211_170303Z.zip",
+      "sha256": "e2c80f2e6ee288a6799a93fab4bca8ac41d2bf1fb0ad8b087f959eb79e20c2c1",
+      "group": "daily",
+      "new_sources_by_role": {
+        "daily_audit": 54,
+        "daily_source": 201
+      }
+    },
+    {
+      "archive": "Cannas_27_1_Fixed_Point_Quadratic_Moment_Component_20261206.zip",
+      "sha256": "e2cc97701e9f507afc47590ea0eda608b2b9a30ec905b6a483ec1cd8808f5e86",
+      "group": "history",
+      "new_sources_by_role": {
+        "recovered_audit": 1,
+        "recovered_source": 1
+      }
+    },
+    {
+      "archive": "CodexAIGC.cannas-da-silva.MergedLatest.20261201.zip",
+      "sha256": "ea475a1749db4c1ea53b2eaa6adec5f0f7fa471c489d34827b2f8fc002015872",
+      "group": "baseline",
+      "new_sources_by_role": {}
+    },
+    {
+      "archive": "Cannas_Drive_Daily_20261211_085548Z.zip",
+      "sha256": "ed54ad1628ae5453eb97f5ba53d8bfbf9c512d2b2334fb281b6de98aa866a60c",
+      "group": "daily",
+      "new_sources_by_role": {
+        "daily_audit": 17,
+        "daily_source": 76
+      }
+    },
+    {
+      "archive": "Cannas_Drive_Daily_20261209_131716Z.zip",
+      "sha256": "fcf5fc7e1aabc9a116ec0144472c61a5ce16a25dcc2bde9a84e5bbfeb7f0f025",
+      "group": "daily",
+      "new_sources_by_role": {
+        "daily_audit": 6,
+        "daily_source": 28
+      }
+    }
+  ]
+}

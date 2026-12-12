@@ -1,0 +1,7 @@
+import CannasHarness.NativeOrbitMomentTangent
+set_option format.width 1000
+#print axioms CannasHarness.NativeOrbitMomentTangent.ker_eq_perp_orbit
+#print axioms CannasHarness.NativeOrbitMomentTangent.infinitesimal_orbit_in_moment_kernel
+#print axioms CannasHarness.NativeOrbitMomentTangent.actual_orbit_isotropic
+#print axioms CannasHarness.NativeOrbitMomentTangent.perp_perp
+#print axioms CannasHarness.NativeOrbitMomentTangent.moment_kernel_radical_is_orbit

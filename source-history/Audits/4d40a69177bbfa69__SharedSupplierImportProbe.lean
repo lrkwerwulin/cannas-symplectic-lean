@@ -1,0 +1,4 @@
+import CannasHarness.Chapter28RawOriginalAmbientPeriodData
+import CannasHarness.Chapter28NativeOneParameterUniqueness
+set_option autoImplicit false
+set_option warningAsError true
