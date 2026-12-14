@@ -1,0 +1,143 @@
+{
+  "previous_commit": "1a6ece12fd94dfce2a4b6bc06a609a08ab8afa1a",
+  "counts": {
+    "daily_audit": 1183,
+    "daily_source": 2921
+  },
+  "archives": [
+    {
+      "archive": "Cannas_Drive_Daily_20261212_090423Z.zip",
+      "sha256": "b653c4830a9f147b8ef52364d000341b7ec4dc7883025c36a5384bbc5a67db46",
+      "group": "daily",
+      "new_sources_by_role": {
+        "daily_audit": 71,
+        "daily_source": 312
+      },
+      "verified_sha256_entries": 1541
+    },
+    {
+      "archive": "Cannas_Drive_Daily_20261212_130937Z.zip",
+      "sha256": "872004fb2d2c1ce1af155009072c937c45c0201865cceaf48a2216457d967219",
+      "group": "daily",
+      "new_sources_by_role": {
+        "daily_audit": 120,
+        "daily_source": 352
+      },
+      "verified_sha256_entries": 2089
+    },
+    {
+      "archive": "Cannas_Drive_Daily_20261212_170232Z.zip",
+      "sha256": "20518104d144a3a44518092b7879b8d3240dd8f9fb10787286d2641fb1572784",
+      "group": "daily",
+      "new_sources_by_role": {
+        "daily_audit": 72,
+        "daily_source": 230
+      },
+      "verified_sha256_entries": 1324
+    },
+    {
+      "archive": "Cannas_Drive_Daily_20261212_205906Z.zip",
+      "sha256": "9cb0a8179dd1a6c1130b7995071bb123f55abfb4ccda77c62e9b6fcadb7f1569",
+      "group": "daily",
+      "new_sources_by_role": {
+        "daily_audit": 87,
+        "daily_source": 247
+      },
+      "verified_sha256_entries": 1496
+    },
+    {
+      "archive": "Cannas_Drive_Daily_20261213_010155Z.zip",
+      "sha256": "a746c90bc3608ace703cd6c6c5f9560670dc5d6e492d1e806815bb26cd3cab81",
+      "group": "daily",
+      "new_sources_by_role": {
+        "daily_audit": 92,
+        "daily_source": 190
+      },
+      "verified_sha256_entries": 1018
+    },
+    {
+      "archive": "Cannas_Drive_Daily_20261213_050449Z.zip",
+      "sha256": "39de3d041d13576ded1a8a2cf9d455904219e62ef3224298b4e5698099ebce8e",
+      "group": "daily",
+      "new_sources_by_role": {
+        "daily_audit": 111,
+        "daily_source": 203
+      },
+      "verified_sha256_entries": 1080
+    },
+    {
+      "archive": "Cannas_Drive_Daily_20261213_090119Z.zip",
+      "sha256": "f51f2ec607d25960ffcc6cfc2301895016993da1de0e5a3085bde82d560c7898",
+      "group": "daily",
+      "new_sources_by_role": {
+        "daily_audit": 138,
+        "daily_source": 328
+      },
+      "verified_sha256_entries": 1575
+    },
+    {
+      "archive": "Cannas_Drive_Daily_20261213_125707Z.zip",
+      "sha256": "b987948d4fcf9b8b28f98b0e5131856c9f2fd920f28c9490b553a056cdd91661",
+      "group": "daily",
+      "new_sources_by_role": {
+        "daily_audit": 103,
+        "daily_source": 228
+      },
+      "verified_sha256_entries": 1131
+    },
+    {
+      "archive": "Cannas_Drive_Daily_20261213_170102Z.zip",
+      "sha256": "df8aa32f6560952f07536ceea62bdb20f404a795534f1b14181741bedc6680d4",
+      "group": "daily",
+      "new_sources_by_role": {
+        "daily_audit": 100,
+        "daily_source": 224
+      },
+      "verified_sha256_entries": 1129
+    },
+    {
+      "archive": "Cannas_Drive_Daily_20261213_210424Z.zip",
+      "sha256": "2fc83bca97e1dad5f9440600efd9db9f608b536089a40a3f399e7a880f7b7906",
+      "group": "daily",
+      "new_sources_by_role": {
+        "daily_audit": 140,
+        "daily_source": 301
+      },
+      "verified_sha256_entries": 1554
+    },
+    {
+      "archive": "Cannas_Drive_Daily_20261214_010251Z.zip",
+      "sha256": "c06f16650b362db2050c454a690b06ba21bdb0f5750549dbac505b63741c6b8c",
+      "group": "daily",
+      "new_sources_by_role": {
+        "daily_audit": 86,
+        "daily_source": 205
+      },
+      "verified_sha256_entries": 1003
+    },
+    {
+      "archive": "Cannas_Drive_Daily_20261214_050346Z.zip",
+      "sha256": "2d089eb6cf56f6f210e83db1dd8736a00c3bdd39c8441cbdec5c6ce59056cfb0",
+      "group": "daily",
+      "new_sources_by_role": {
+        "daily_audit": 39,
+        "daily_source": 67
+      },
+      "verified_sha256_entries": 412
+    },
+    {
+      "archive": "Cannas_Drive_Daily_20261214_085744Z.zip",
+      "sha256": "36fc7a6406af82bd8b40c19ac17215e295c8b3fa8690e216d55471fa33d77082",
+      "group": "daily",
+      "new_sources_by_role": {
+        "daily_audit": 24,
+        "daily_source": 34
+      },
+      "verified_sha256_entries": 253
+    }
+  ],
+  "verified_sha256_entries": 15605,
+  "upstream_checked_until_utc": "2026-12-12T20:59:06.738301Z",
+  "upstream_pending_count": 1,
+  "homework_sources": 285
+}

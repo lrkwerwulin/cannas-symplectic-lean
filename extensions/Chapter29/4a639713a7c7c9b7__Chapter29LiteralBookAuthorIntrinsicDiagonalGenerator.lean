@@ -1,0 +1,112 @@
+import CannasHarness.Chapter29LiteralBookAuthorNativeJointPhaseAction
+
+set_option autoImplicit false
+set_option quotPrecheck false
+set_option warningAsError true
+set_option maxHeartbeats 2050000
+noncomputable section
+
+open Set Function Topology Complex
+open scoped ContDiff Manifold
+namespace CannasHarness.Chapter29LiteralBookAuthorIntrinsicDiagonalGenerator
+open CannasHarness.Chapter29LiteralBookCylinderSphere
+open CannasHarness.Chapter29LiteralBookAuthorLevelSphere
+open CannasHarness.Chapter29LiteralBookRoundSphereNativeAtlas
+open CannasHarness.Chapter29LiteralBookSpherePeriodRotation
+open CannasHarness.Chapter29LiteralBookSphereNativePhase
+open CannasHarness.Chapter29LiteralBookAuthorLevelPhaseRatio
+open CannasHarness.Chapter29LiteralBookAuthorLevelNativeAtlas
+open CannasHarness.Chapter29LiteralBookAuthorLevelTangent
+open CannasHarness.Chapter29LiteralBookAuthorLevelNativeProjection
+open CannasHarness.Chapter29LiteralBookAuthorSphereProjectionRank
+open CannasHarness.Chapter29LiteralBookAuthorSphereDiagonalClock
+open CannasHarness.Chapter29LiteralBookAuthorNativeDiagonalCircle
+open CannasHarness.Chapter29LiteralBookAuthorNativeJointPhaseAction
+
+local notation "IR" => 𝓘(ℝ,ℝ)
+local notation "IS" => 𝓘(ℝ,ℂ)
+local notation "IW" => 𝓘(ℝ,C2)
+local notation "IZ" => 𝓘(ℝ,BookAuthorLevelModel)
+local instance : ChartedSpace ℂ BookRoundSphere := bookRoundSphereChartedSpace
+local instance : ChartedSpace ℝ BookUnitPhase := bookNativeUnitPhaseChartedSpace
+local instance : ChartedSpace BookAuthorLevelModel BookAuthorIntervalLevel := bookAuthorLevelChartedSpace
+
+/-- The intrinsic period-one infinitesimal generator is the derivative
+of the actual jointly smooth circle orbit, not an assigned ambient vector. -/
+def bookAuthorIntrinsicDiagonalGenerator (w : BookAuthorIntervalLevel) : TangentSpace IZ w :=
+  (show ℝ →L[ℝ] BookAuthorLevelModel from mfderiv IR IZ (bookAuthorNativeDiagonalTimeOrbit w) 0) (1 : ℝ)
+
+theorem bookAuthorNativeDiagonalTimeOrbit_mfderiv_zero (w : BookAuthorIntervalLevel) :
+    mfderiv IR IZ (bookAuthorNativeDiagonalTimeOrbit w) 0 =
+      ContinuousLinearMap.toSpanSingleton ℝ (bookAuthorIntrinsicDiagonalGenerator w) := by
+  let L : ℝ →L[ℝ] BookAuthorLevelModel := mfderiv IR IZ (bookAuthorNativeDiagonalTimeOrbit w) (0 : ℝ)
+  change L = (ContinuousLinearMap.toSpanSingleton ℝ (bookAuthorIntrinsicDiagonalGenerator w) :
+    ℝ →L[ℝ] BookAuthorLevelModel)
+  apply ContinuousLinearMap.ext
+  intro t
+  change L t = t • L (1 : ℝ)
+  calc
+    L t = L (t • (1 : ℝ)) := by rw [smul_eq_mul,mul_one]
+    _ = t • L 1 := map_smul L t 1
+
+theorem bookAuthorNativeDiagonalTimeOrbit_hasMFDerivAt (w : BookAuthorIntervalLevel) :
+    HasMFDerivAt IR IZ (bookAuthorNativeDiagonalTimeOrbit w) (0 : ℝ)
+      (ContinuousLinearMap.toSpanSingleton ℝ (bookAuthorIntrinsicDiagonalGenerator w)) := by
+  have h : MDifferentiableAt IR IZ (bookAuthorNativeDiagonalTimeOrbit w) (0 : ℝ) :=
+    ((bookAuthorNativeDiagonalTimeOrbit_contMDiff w).mdifferentiable (by simp)) (0 : ℝ)
+  exact h.hasMFDerivAt.congr_mfderiv (bookAuthorNativeDiagonalTimeOrbit_mfderiv_zero w)
+
+/-- This compares the intrinsic derivative of the actual action with
+the literal ambient period-one vector (2π i)w. -/
+theorem bookAuthorIntrinsicDiagonalGenerator_inclusion (w : BookAuthorIntervalLevel) :
+    bookLevelInclusionJet w (bookAuthorIntrinsicDiagonalGenerator w) = bookAuthorPeriodVertical w.val := by
+  have hh := ((bookLevelInclusion_hasMFDerivAt (bookAuthorNativeDiagonalTimeOrbit w 0)).comp 0
+    (bookAuthorNativeDiagonalTimeOrbit_hasMFDerivAt w)).mfderiv
+  have hf : (Subtype.val : BookAuthorIntervalLevel → C2) ∘ bookAuthorNativeDiagonalTimeOrbit w =
+      fun t : ℝ => (bookAuthorDiagonalPeriodOrbit w t).val :=
+    funext fun t => congrArg Subtype.val (bookAuthorNativeDiagonalAct_period t w)
+  rw [hf,bookAuthorNativeDiagonalTimeOrbit_zero w] at hh
+  have ha := (bookAuthorDiagonalPeriodOrbit_hasFDerivAt w).hasMFDerivAt.mfderiv
+  have hv := congrArg (fun (L : ℝ →L[ℝ] C2) => L 1) (hh.symm.trans ha)
+  change bookLevelInclusionJet w ((1 : ℝ) • bookAuthorIntrinsicDiagonalGenerator w) =
+    (1 : ℝ) • bookAuthorPeriodVertical w.val at hv
+  simpa only [one_smul] using hv
+
+theorem bookAuthorIntrinsicDiagonalGenerator_ne_zero (w : BookAuthorIntervalLevel) :
+    bookAuthorIntrinsicDiagonalGenerator w ≠ 0 := by
+  obtain ⟨b,hb⟩ : ∃ b : Bool, w ∈ bookLevelWindow b := by
+    rcases bookLevelWindow_cover w with h|h
+    · exact ⟨false,h⟩
+    · exact ⟨true,h⟩
+  have hRate : bookAuthorPeriodRate ≠ 0 := by
+    unfold bookAuthorPeriodRate
+    exact mul_ne_zero (Complex.ofReal_ne_zero.mpr (mul_ne_zero (by norm_num : (2 : ℝ) ≠ 0)
+      Real.pi_ne_zero)) Complex.I_ne_zero
+  intro h
+  have hv := bookAuthorIntrinsicDiagonalGenerator_inclusion w
+  rw [h,map_zero] at hv
+  have hs := congrArg (fun z : C2 => z (bookLevelBase b)) hv.symm
+  change bookAuthorPeriodRate * w.val (bookLevelBase b) = 0 at hs
+  exact (mul_ne_zero hRate hb) hs
+
+/-- The known intrinsic kernel is exactly the line generated by the
+native differentiated physical action, at every w, not just on the band. -/
+theorem bookAuthorNativeProjection_kernel_iff_intrinsic_action (w : BookAuthorIntervalLevel)
+    (v : TangentSpace IZ w) :
+    mfderiv IZ IS bookAuthorNativeProjection w v = 0 ↔
+      ∃ a : ℝ, v = a • bookAuthorIntrinsicDiagonalGenerator w := by
+  rw [bookAuthorNativeProjection_kernel_iff]
+  constructor
+  · rintro ⟨a,ha⟩
+    refine ⟨a,bookLevelInclusionJet_injective w ?_⟩
+    rw [map_smul,bookAuthorIntrinsicDiagonalGenerator_inclusion]
+    exact ha
+  · rintro ⟨a,rfl⟩
+    exact ⟨a,by rw [map_smul,bookAuthorIntrinsicDiagonalGenerator_inclusion]⟩
+
+#print axioms bookAuthorNativeDiagonalTimeOrbit_mfderiv_zero
+#print axioms bookAuthorNativeDiagonalTimeOrbit_hasMFDerivAt
+#print axioms bookAuthorIntrinsicDiagonalGenerator_inclusion
+#print axioms bookAuthorIntrinsicDiagonalGenerator_ne_zero
+#print axioms bookAuthorNativeProjection_kernel_iff_intrinsic_action
+end CannasHarness.Chapter29LiteralBookAuthorIntrinsicDiagonalGenerator

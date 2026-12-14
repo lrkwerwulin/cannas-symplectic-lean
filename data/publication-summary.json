@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-14",
   "selected_library_archive": "Cannas-Lean4-Deduplicated-2026-11-25.zip",
   "selected_library_archive_sha256": "8fb7714a19f31f54114ae650d7036ff22891892b9104327e200e1abe86cf4dbe",
   "merged_source_archive_sha256": "f2f151718e3e5956e4a600b53164d6c6a723a251a6f0ef61bf817eb007351a00",
-  "unique_existing_lean_contents": 6305,
-  "existing_lean_lines": 695052,
+  "unique_existing_lean_contents": 10409,
+  "existing_lean_lines": 1176463,
   "library_modules": 659,
   "source_categories": {
-    "extension_snapshot": 4227,
+    "extension_snapshot": 7148,
     "historical_snapshot": 660,
-    "audit_snapshot": 758,
+    "audit_snapshot": 1941,
     "library": 659,
     "audit": 1
   },
@@ -35,14 +35,12 @@
   },
   "status_scope": "Historical index labels, not a new kernel verification or whole-book completion claim.",
   "latest_recovery": {
-    "previous_commit": "91ba9739574a14a22d29c77a58fb2af09c7ef614",
-    "new_unique_files": 4032,
-    "archives_checked": 31,
+    "previous_commit": "1a6ece12fd94dfce2a4b6bc06a609a08ab8afa1a",
+    "new_unique_files": 4104,
+    "archives_checked": 13,
     "counts": {
-      "daily_audit": 742,
-      "daily_source": 3229,
-      "recovered_audit": 16,
-      "recovered_source": 45
+      "daily_audit": 1183,
+      "daily_source": 2921
     },
     "integrated_into_library": false
   }
